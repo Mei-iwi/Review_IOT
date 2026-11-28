@@ -1,0 +1,2614 @@
+{
+  "schemaVersion": "1.0.0",
+  "language": "vi-VN",
+  "courseCode": "IT4735",
+  "chapter": {
+    "id": "chuong-03",
+    "number": 3,
+    "title": "Lập trình IoT"
+  },
+  "sources": [
+    {
+      "id": "chuong-03",
+      "type": "pptx",
+      "file": "3. Lập trình IoT (1).pptx",
+      "slideCount": 68
+    }
+  ],
+  "topics": [
+    {
+      "id": "chuong-03-muc-01",
+      "title": "Arduino và ESP32"
+    },
+    {
+      "id": "chuong-03-muc-02",
+      "title": "Raspberry Pi và lập trình GPIO"
+    },
+    {
+      "id": "chuong-03-muc-03",
+      "title": "Web server Flask và truyền dữ liệu ESP32 – Raspberry Pi"
+    },
+    {
+      "id": "chuong-03-muc-04",
+      "title": "Dịch vụ máy chủ và hệ thống thủy canh"
+    }
+  ],
+  "questions": [
+    {
+      "id": "chuong-03-cau-001",
+      "number": 1,
+      "topicId": "chuong-03-muc-01",
+      "type": "single_choice",
+      "difficulty": "nhan-biet",
+      "prompt": "Arduino Uno trong bài giảng sử dụng vi điều khiển nào?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "ATmega2560, 32 bit"
+        },
+        {
+          "id": "B",
+          "text": "ESP32 với FreeRTOS"
+        },
+        {
+          "id": "C",
+          "text": "Broadcom của Raspberry Pi 3"
+        },
+        {
+          "id": "D",
+          "text": "ATmega328, 8 bit"
+        }
+      ],
+      "correctChoiceId": "D",
+      "explanation": "Slide minh họa Uno với ATmega328 và mô hình chương trình chạy trực tiếp trên vi điều khiển.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 4,
+          "end": 4
+        }
+      ]
+    },
+    {
+      "id": "chuong-03-cau-002",
+      "number": 2,
+      "topicId": "chuong-03-muc-01",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Quan sát hình Arduino Uno. Cặp chân số nào được chú thích cho cổng nối tiếp và ký hiệu nào đánh dấu chân hỗ trợ PWM?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Chân A0 và A1, ký hiệu Rx"
+        },
+        {
+          "id": "B",
+          "text": "Chân 5V và GND, ký hiệu USB"
+        },
+        {
+          "id": "C",
+          "text": "Chân 0 và 1, ký hiệu ~"
+        },
+        {
+          "id": "D",
+          "text": "Chân Vin và RESET, ký hiệu LED"
+        }
+      ],
+      "correctChoiceId": "C",
+      "explanation": "Sơ đồ gắn serial với chân số 0/1. Dấu ~ chỉ một số chân digital có PWM.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 4,
+          "end": 4
+        }
+      ],
+      "image": {
+        "path": "images/chuong-03-slide-04.png",
+        "alt": "Sơ đồ chú thích các chân và cổng trên bo Arduino Uno",
+        "sourceRef": {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 4,
+          "end": 4
+        }
+      }
+    },
+    {
+      "id": "chuong-03-cau-003",
+      "number": 3,
+      "topicId": "chuong-03-muc-01",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Cần lấy mẫu điện áp từ đầu ra analog của một cảm biến bằng Arduino Uno. Nhóm chân nào có chức năng phù hợp?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Analog input"
+        },
+        {
+          "id": "B",
+          "text": "Digital serial 0/1"
+        },
+        {
+          "id": "C",
+          "text": "Power input"
+        },
+        {
+          "id": "D",
+          "text": "In-circuit serial programming"
+        }
+      ],
+      "correctChoiceId": "A",
+      "explanation": "Các chân analog input dùng để đọc điện áp qua bộ chuyển đổi ADC theo giới hạn của bo.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 4,
+          "end": 4
+        }
+      ]
+    },
+    {
+      "id": "chuong-03-cau-004",
+      "number": 4,
+      "topicId": "chuong-03-muc-01",
+      "type": "single_choice",
+      "difficulty": "nhan-biet",
+      "prompt": "Trong một sketch Arduino, setup() và loop() được gọi như thế nào?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "setup() chạy một lần khi khởi động, loop() chạy lặp lại sau đó"
+        },
+        {
+          "id": "B",
+          "text": "Cả hai đều chạy đúng một lần khi nạp code"
+        },
+        {
+          "id": "C",
+          "text": "setup() lặp liên tục, loop() chỉ chạy khi mất nguồn"
+        },
+        {
+          "id": "D",
+          "text": "loop() chạy một lần trước setup()"
+        }
+      ],
+      "correctChoiceId": "A",
+      "explanation": "setup() thường dùng để khởi tạo và loop() thực hiện phần việc lặp.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 5,
+          "end": 5
+        }
+      ]
+    },
+    {
+      "id": "chuong-03-cau-005",
+      "number": 5,
+      "topicId": "chuong-03-muc-01",
+      "type": "single_choice",
+      "difficulty": "van-dung",
+      "prompt": "Chương trình Arduino phải cấu hình chân ra một lần và sau đó đọc cảm biến định kỳ. Nên đặt hai phần việc ở đâu?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Chỉ khai báo chân trong phần chú thích, đọc ở ngoài mọi hàm"
+        },
+        {
+          "id": "B",
+          "text": "Cả hai trong setup(), để loop() trống"
+        },
+        {
+          "id": "C",
+          "text": "Cấu hình trong setup(), đọc trong loop()"
+        },
+        {
+          "id": "D",
+          "text": "Đọc trong setup(), cấu hình trong loop()"
+        }
+      ],
+      "correctChoiceId": "C",
+      "explanation": "Cấu hình thuộc khởi tạo, còn tác vụ đọc định kỳ thuộc vòng lặp.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 5,
+          "end": 5
+        }
+      ]
+    },
+    {
+      "id": "chuong-03-cau-006",
+      "number": 6,
+      "topicId": "chuong-03-muc-01",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Cặp mô tả nào đúng về Arduino IDE và Arduino Language Reference?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "IDE dùng sửa, biên dịch và nạp sketch. Reference tra cấu trúc, biến và hàm"
+        },
+        {
+          "id": "B",
+          "text": "IDE thay cổng serial vật lý. Reference cung cấp nguồn điện cho bo"
+        },
+        {
+          "id": "C",
+          "text": "IDE chỉ để lưu PDF. Reference là một MQTT broker"
+        },
+        {
+          "id": "D",
+          "text": "IDE chỉ xem kết quả mạng. Reference tạo driver GPIO cho Raspberry Pi"
+        }
+      ],
+      "correctChoiceId": "A",
+      "explanation": "IDE phục vụ quy trình phát triển, Reference tra cứu ngôn ngữ.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 6,
+          "end": 7
+        }
+      ]
+    },
+    {
+      "id": "chuong-03-cau-007",
+      "number": 7,
+      "topicId": "chuong-03-muc-01",
+      "type": "single_choice",
+      "difficulty": "nhan-biet",
+      "prompt": "Hệ điều hành thời gian thực nào được bài giảng nêu khi lập trình ESP32?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Raspbian"
+        },
+        {
+          "id": "B",
+          "text": "Android"
+        },
+        {
+          "id": "C",
+          "text": "FreeRTOS"
+        },
+        {
+          "id": "D",
+          "text": "Windows CE"
+        }
+      ],
+      "correctChoiceId": "C",
+      "explanation": "FreeRTOS hỗ trợ tổ chức tác vụ trên ESP32.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 8,
+          "end": 9
+        }
+      ]
+    },
+    {
+      "id": "chuong-03-cau-008",
+      "number": 8,
+      "topicId": "chuong-03-muc-01",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Trong quy trình cài hỗ trợ ESP32 bằng Arduino IDE ở slide, thứ tự nào đúng?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Mở Examples, chọn port trước, rồi cài gói ESP32 bằng trình duyệt"
+        },
+        {
+          "id": "B",
+          "text": "Thêm URL gói vào Additional Boards Manager URLs, rồi tìm và cài ESP32 trong Boards Manager"
+        },
+        {
+          "id": "C",
+          "text": "Mở Device Manager, bấm Upload, rồi cài Flask"
+        },
+        {
+          "id": "D",
+          "text": "Cài thư viện RPi.GPIO, rồi chọn URL trong Serial Monitor"
+        }
+      ],
+      "correctChoiceId": "B",
+      "explanation": "Preferences khai báo nguồn gói. Boards Manager dùng để cài gói bo.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 10,
+          "end": 13
+        }
+      ]
+    },
+    {
+      "id": "chuong-03-cau-009",
+      "number": 9,
+      "topicId": "chuong-03-muc-01",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Sau khi cài gói ESP32 và cắm bo, thao tác trong Tools → Board nhằm chọn gì?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Đường dẫn URL của web server"
+        },
+        {
+          "id": "B",
+          "text": "Giá trị SSID của router"
+        },
+        {
+          "id": "C",
+          "text": "Cấu hình biên dịch và nạp phù hợp với mẫu bo đang dùng"
+        },
+        {
+          "id": "D",
+          "text": "Tốc độ lấy mẫu cảm biến"
+        }
+      ],
+      "correctChoiceId": "C",
+      "explanation": "Tools → Board chọn đích phần cứng, ví dụ DOIT ESP32 DEVKIT V1 hoặc ESP32 Dev Module theo bài thực hành.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 14,
+          "end": 17
+        }
+      ]
+    },
+    {
+      "id": "chuong-03-cau-010",
+      "number": 10,
+      "topicId": "chuong-03-muc-01",
+      "type": "single_choice",
+      "difficulty": "nhan-biet",
+      "prompt": "Ví dụ nào trong IDE dùng để kiểm tra phát hiện các mạng không dây xung quanh?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "File → Examples → WiFi (ESP32) → WiFi Scan"
+        },
+        {
+          "id": "B",
+          "text": "Sketch → Include Library → RabbitMQ Scan"
+        },
+        {
+          "id": "C",
+          "text": "File → Examples → Flask → WiFi Scan"
+        },
+        {
+          "id": "D",
+          "text": "Tools → Port → GPIO Scan"
+        }
+      ],
+      "correctChoiceId": "A",
+      "explanation": "WiFi Scan là sketch mẫu cho tính năng quét mạng.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 15,
+          "end": 15
+        }
+      ]
+    },
+    {
+      "id": "chuong-03-cau-011",
+      "number": 11,
+      "topicId": "chuong-03-muc-01",
+      "type": "single_choice",
+      "difficulty": "van-dung",
+      "prompt": "Máy tính đã cấp nguồn cho ESP32 qua micro-USB, nhưng người học chưa biết cổng nạp. Cần làm gì tiếp?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Đổi SSID trong sketch cho trùng tên cổng USB"
+        },
+        {
+          "id": "B",
+          "text": "Xem cổng COM của bo trong Device Manager, chọn cổng tương ứng trong Tools → Port, rồi Upload"
+        },
+        {
+          "id": "C",
+          "text": "Giữ cổng cũ và chỉ chỉnh PWM"
+        },
+        {
+          "id": "D",
+          "text": "Chọn COM8 ở mọi máy, không cần kiểm tra"
+        }
+      ],
+      "correctChoiceId": "B",
+      "explanation": "Số COM phụ thuộc máy. Board và port phải khớp trước khi nạp.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 16,
+          "end": 16
+        },
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 18,
+          "end": 21
+        }
+      ]
+    },
+    {
+      "id": "chuong-03-cau-012",
+      "number": 12,
+      "topicId": "chuong-03-muc-01",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Ví dụ ESP32 LED Blinky đặt GPIO 2 ở chế độ nào và đổi trạng thái theo chu kỳ nào?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "INPUT, đọc mức mỗi 1 mili giây"
+        },
+        {
+          "id": "B",
+          "text": "OUTPUT, giữ HIGH liên tục"
+        },
+        {
+          "id": "C",
+          "text": "INPUT_PULLUP, giữ LOW 2 giây rồi ngắt chương trình"
+        },
+        {
+          "id": "D",
+          "text": "OUTPUT, giữ HIGH 1 giây rồi LOW 1 giây"
+        }
+      ],
+      "correctChoiceId": "D",
+      "explanation": "Ví dụ dùng pinMode và hai khoảng delay(1000) để tạo chu kỳ sáng tắt 2 giây.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 20,
+          "end": 20
+        }
+      ]
+    },
+    {
+      "id": "chuong-03-cau-013",
+      "number": 13,
+      "topicId": "chuong-03-muc-01",
+      "type": "single_choice",
+      "difficulty": "van-dung",
+      "prompt": "Đổi cả hai lần delay(1000) của ví dụ LED Blinky thành delay(250), mỗi lần giữ một mức. Chu kỳ và duty cycle của mức HIGH là bao nhiêu?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "0,5 giây và 50%"
+        },
+        {
+          "id": "B",
+          "text": "0,5 giây và 25%"
+        },
+        {
+          "id": "C",
+          "text": "2 giây và 50%"
+        },
+        {
+          "id": "D",
+          "text": "0,25 giây và 25%"
+        }
+      ],
+      "correctChoiceId": "A",
+      "explanation": "Chu kỳ là 250 ms HIGH cộng 250 ms LOW. Tỉ lệ HIGH là 250/500.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 20,
+          "end": 20
+        }
+      ]
+    },
+    {
+      "id": "chuong-03-cau-014",
+      "number": 14,
+      "topicId": "chuong-03-muc-01",
+      "type": "single_choice",
+      "difficulty": "nhan-biet",
+      "prompt": "Ví dụ ESP32 nối Wi-Fi gọi hàm nào với tên mạng và mật khẩu?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "WiFi.status(ssid, password)"
+        },
+        {
+          "id": "B",
+          "text": "GPIO.setup(ssid, password)"
+        },
+        {
+          "id": "C",
+          "text": "WiFi.begin(ssid, password)"
+        },
+        {
+          "id": "D",
+          "text": "Serial.begin(ssid, password)"
+        }
+      ],
+      "correctChoiceId": "C",
+      "explanation": "Sau khi include WiFi.h, WiFi.begin bắt đầu quá trình kết nối.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 22,
+          "end": 22
+        }
+      ]
+    },
+    {
+      "id": "chuong-03-cau-015",
+      "number": 15,
+      "topicId": "chuong-03-muc-01",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Serial Monitor hiển thị ký tự không đọc được mặc dù ESP32 đã nạp chương trình Wi-Fi. Tốc độ hiển thị nào cần đối chiếu với Serial.begin trong ví dụ?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "500 baud"
+        },
+        {
+          "id": "B",
+          "text": "9600 baud"
+        },
+        {
+          "id": "C",
+          "text": "115200 baud"
+        },
+        {
+          "id": "D",
+          "text": "1000 baud"
+        }
+      ],
+      "correctChoiceId": "C",
+      "explanation": "Sketch gọi Serial.begin(115200). Tốc độ Serial Monitor phải khớp để hiển thị đúng.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 22,
+          "end": 22
+        }
+      ]
+    },
+    {
+      "id": "chuong-03-cau-016",
+      "number": 16,
+      "topicId": "chuong-03-muc-01",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Quan sát log Serial. Điều kiện nào làm chương trình thoát vòng lặp in “Connecting to WiFi..”?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Serial.begin() trả về 500"
+        },
+        {
+          "id": "B",
+          "text": "WiFi.h tự đổi SSID sau mỗi lần in"
+        },
+        {
+          "id": "C",
+          "text": "WiFi.status() trả về WL_CONNECTED"
+        },
+        {
+          "id": "D",
+          "text": "GPIO 2 chuyển sang LOW"
+        }
+      ],
+      "correctChoiceId": "C",
+      "explanation": "Vòng while tiếp tục khi trạng thái còn khác WL_CONNECTED và thử kiểm tra lại sau delay(500).",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 22,
+          "end": 23
+        }
+      ],
+      "image": {
+        "path": "images/chuong-03-slide-23.png",
+        "alt": "Log Serial Monitor trong quá trình ESP32 kết nối Wi-Fi",
+        "sourceRef": {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 23,
+          "end": 23
+        }
+      }
+    },
+    {
+      "id": "chuong-03-cau-017",
+      "number": 17,
+      "topicId": "chuong-03-muc-01",
+      "type": "single_choice",
+      "difficulty": "van-dung",
+      "prompt": "ESP32 tiếp tục in “Connecting to WiFi..” trong ví dụ. Có thể kết luận gì từ mã, và cần kiểm tra gì trước?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Ứng dụng đã kết nối thành công và đã bắt đầu lưu MySQL"
+        },
+        {
+          "id": "B",
+          "text": "Điều kiện WL_CONNECTED chưa đạt, nên kiểm tra cấu hình mạng và khả năng kết nối"
+        },
+        {
+          "id": "C",
+          "text": "Cổng GPIO chắc chắn hỏng vì vòng lặp vẫn in"
+        },
+        {
+          "id": "D",
+          "text": "Phản hồi HTTP_OK đã tới nhưng serial chưa giải mã"
+        }
+      ],
+      "correctChoiceId": "B",
+      "explanation": "Dòng “Connected” chỉ chạy sau khi vòng lặp kết nối kết thúc.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 22,
+          "end": 23
+        }
+      ]
+    },
+    {
+      "id": "chuong-03-cau-018",
+      "number": 18,
+      "topicId": "chuong-03-muc-02",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Tổ hợp nào phân biệt đúng hai hướng thực hành Raspberry Pi trong chương?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Flask tạo PWM vật lý, RPi.GPIO soạn HTML"
+        },
+        {
+          "id": "B",
+          "text": "RPi.GPIO cung cấp anten Wi-Fi, Flask là vi điều khiển"
+        },
+        {
+          "id": "C",
+          "text": "Arduino IDE chạy web server, RPi.GPIO nạp firmware ESP32"
+        },
+        {
+          "id": "D",
+          "text": "RPi.GPIO thao tác chân I/O, Flask xây web server bằng Python"
+        }
+      ],
+      "correctChoiceId": "D",
+      "explanation": "RPi.GPIO làm việc với phần cứng. Flask phục vụ các yêu cầu web.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 24,
+          "end": 26
+        }
+      ]
+    },
+    {
+      "id": "chuong-03-cau-019",
+      "number": 19,
+      "topicId": "chuong-03-muc-02",
+      "type": "single_choice",
+      "difficulty": "nhan-biet",
+      "prompt": "Trên Raspberry Pi 3 Model B, đầu cắm nào dùng để nối nhiều tín hiệu I/O số như ví dụ LED và nút bấm?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Jack âm thanh 3,5 mm"
+        },
+        {
+          "id": "B",
+          "text": "Khe thẻ microSD"
+        },
+        {
+          "id": "C",
+          "text": "Cổng HDMI"
+        },
+        {
+          "id": "D",
+          "text": "Header GPIO 40 chân"
+        }
+      ],
+      "correctChoiceId": "D",
+      "explanation": "Header GPIO đưa các chân tín hiệu và chân nguồn ra đầu cắm.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 24,
+          "end": 24
+        }
+      ]
+    },
+    {
+      "id": "chuong-03-cau-020",
+      "number": 20,
+      "topicId": "chuong-03-muc-02",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Quan sát sơ đồ hai LED và một nút. Theo ký hiệu BCM của ví dụ, LED và nút lần lượt được nối vào đâu?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "LED ở GPIO18 và GPIO23, nút ở GPIO17"
+        },
+        {
+          "id": "B",
+          "text": "LED ở GPIO17 và GPIO23, nút ở GPIO18"
+        },
+        {
+          "id": "C",
+          "text": "LED ở GPIO11 và GPIO12, nút ở GPIO16"
+        },
+        {
+          "id": "D",
+          "text": "LED ở GPIO12 và GPIO16, nút ở GPIO11"
+        }
+      ],
+      "correctChoiceId": "A",
+      "explanation": "BCM 18 và 23 tương ứng chân vật lý 12 và 16. BCM 17 tương ứng chân vật lý 11.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 26,
+          "end": 27
+        }
+      ],
+      "image": {
+        "path": "images/chuong-03-slide-27.png",
+        "alt": "Sơ đồ và chú thích đấu hai LED và một nút bấm với Raspberry Pi",
+        "sourceRef": {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 27,
+          "end": 27
+        }
+      }
+    },
+    {
+      "id": "chuong-03-cau-021",
+      "number": 21,
+      "topicId": "chuong-03-muc-02",
+      "type": "single_choice",
+      "difficulty": "nhan-biet",
+      "prompt": "Thư viện Python nào hỗ trợ cấu hình chế độ chân, đọc, ghi và phát hiện cạnh trên Raspberry Pi trong bài giảng?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "RPi.GPIO"
+        },
+        {
+          "id": "B",
+          "text": "RabbitMQ Java Client"
+        },
+        {
+          "id": "C",
+          "text": "Arduino Wire"
+        },
+        {
+          "id": "D",
+          "text": "WiFi.h"
+        }
+      ],
+      "correctChoiceId": "A",
+      "explanation": "RPi.GPIO cung cấp cả thao tác I/O số và phát hiện sự kiện.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 28,
+          "end": 28
+        }
+      ]
+    },
+    {
+      "id": "chuong-03-cau-022",
+      "number": 22,
+      "topicId": "chuong-03-muc-02",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Khi chuyển mã từ GPIO.BCM sang GPIO.BOARD nhưng giữ nguyên dây ở BCM18, nên đổi đối số chân thành bao nhiêu theo sơ đồ?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "23"
+        },
+        {
+          "id": "B",
+          "text": "12"
+        },
+        {
+          "id": "C",
+          "text": "16"
+        },
+        {
+          "id": "D",
+          "text": "18"
+        }
+      ],
+      "correctChoiceId": "B",
+      "explanation": "GPIO.BOARD dùng vị trí vật lý trên header. BCM18 nằm ở chân vật lý 12.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 29,
+          "end": 29
+        }
+      ]
+    },
+    {
+      "id": "chuong-03-cau-023",
+      "number": 23,
+      "topicId": "chuong-03-muc-02",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Sau khi chọn GPIO.BCM, lời gọi nào cấu hình BCM18 làm đầu ra và đặt lên mức cao?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "GPIO.output(12, GPIO.HIGH), sau đó GPIO.setwarnings(False)"
+        },
+        {
+          "id": "B",
+          "text": "GPIO.setup(18, GPIO.OUT), sau đó GPIO.output(18, GPIO.HIGH)"
+        },
+        {
+          "id": "C",
+          "text": "GPIO.setup(18, GPIO.IN), sau đó GPIO.input(18)"
+        },
+        {
+          "id": "D",
+          "text": "GPIO.setmode(18), sau đó GPIO.cleanup()"
+        }
+      ],
+      "correctChoiceId": "B",
+      "explanation": "setup khai báo hướng của chân. output ghi mức logic ra chân.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 29,
+          "end": 30
+        }
+      ]
+    },
+    {
+      "id": "chuong-03-cau-024",
+      "number": 24,
+      "topicId": "chuong-03-muc-02",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Với RPi.GPIO, cặp nào diễn giải đúng mức logic khi đọc input?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "HIGH và LOW luôn trả cùng giá trị"
+        },
+        {
+          "id": "B",
+          "text": "HIGH tương ứng True hoặc 1, LOW tương ứng False hoặc 0"
+        },
+        {
+          "id": "C",
+          "text": "HIGH tương ứng False hoặc 0, LOW tương ứng True hoặc 1"
+        },
+        {
+          "id": "D",
+          "text": "HIGH luôn trả chuỗi “HIGH”, LOW luôn trả chuỗi “LOW”"
+        }
+      ],
+      "correctChoiceId": "B",
+      "explanation": "Giá trị đọc biểu diễn trạng thái logic của chân.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 30,
+          "end": 30
+        },
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 32,
+          "end": 32
+        }
+      ]
+    },
+    {
+      "id": "chuong-03-cau-025",
+      "number": 25,
+      "topicId": "chuong-03-muc-02",
+      "type": "single_choice",
+      "difficulty": "nhan-biet",
+      "prompt": "Trong GPIO.PWM(18, 1000) rồi pwm.start(50), hai giá trị 1000 và 50 lần lượt biểu thị gì?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Duty cycle 1000% và tần số 50 Hz"
+        },
+        {
+          "id": "B",
+          "text": "1000 mili giây và 50 chân GPIO"
+        },
+        {
+          "id": "C",
+          "text": "Tần số 1000 kHz và độ rộng 50 giây"
+        },
+        {
+          "id": "D",
+          "text": "Tần số 1000 Hz và duty cycle 50%"
+        }
+      ],
+      "correctChoiceId": "D",
+      "explanation": "PWM nhận chân và tần số. start nhận giá trị phần trăm duty cycle.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 31,
+          "end": 31
+        }
+      ]
+    },
+    {
+      "id": "chuong-03-cau-026",
+      "number": 26,
+      "topicId": "chuong-03-muc-02",
+      "type": "single_choice",
+      "difficulty": "van-dung",
+      "prompt": "Một xung PWM có tần số 1000 Hz. Sau pwm.ChangeDutyCycle(75), mỗi chu kỳ ở mức HIGH trong khoảng bao lâu với PWM mức cao chủ động?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "0,75 ms"
+        },
+        {
+          "id": "B",
+          "text": "0,25 ms"
+        },
+        {
+          "id": "C",
+          "text": "7,5 ms"
+        },
+        {
+          "id": "D",
+          "text": "75 ms"
+        }
+      ],
+      "correctChoiceId": "A",
+      "explanation": "Chu kỳ 1000 Hz là 1 ms. Mức HIGH chiếm 75% chu kỳ.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 31,
+          "end": 31
+        }
+      ]
+    },
+    {
+      "id": "chuong-03-cau-027",
+      "number": 27,
+      "topicId": "chuong-03-muc-02",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Cặp lời gọi nào dừng PWM rồi giải phóng cấu hình GPIO khi thoát?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "pwm.start(0) rồi GPIO.input(18)"
+        },
+        {
+          "id": "B",
+          "text": "pwm.ChangeDutyCycle(0) rồi GPIO.setmode(GPIO.BOARD)"
+        },
+        {
+          "id": "C",
+          "text": "GPIO.setwarnings(False) rồi pwm.start(50)"
+        },
+        {
+          "id": "D",
+          "text": "pwm.stop() rồi GPIO.cleanup()"
+        }
+      ],
+      "correctChoiceId": "D",
+      "explanation": "stop dừng PWM và cleanup trả GPIO về trạng thái phù hợp để tránh xung đột khi dùng lại.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 31,
+          "end": 31
+        },
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 33,
+          "end": 33
+        }
+      ]
+    },
+    {
+      "id": "chuong-03-cau-028",
+      "number": 28,
+      "topicId": "chuong-03-muc-02",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Điểm khác nhau giữa GPIO.cleanup() và GPIO.setwarnings(False) là gì?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Hai hàm đều dừng mọi luồng Python"
+        },
+        {
+          "id": "B",
+          "text": "cleanup tắt cảnh báo, setwarnings(False) giải phóng cấu hình chân"
+        },
+        {
+          "id": "C",
+          "text": "cleanup giải phóng cấu hình chân đã dùng. setwarnings(False) chỉ tắt cảnh báo"
+        },
+        {
+          "id": "D",
+          "text": "Hai hàm cùng đặt các chân GPIO lên mức HIGH"
+        }
+      ],
+      "correctChoiceId": "C",
+      "explanation": "Tắt cảnh báo chỉ ảnh hưởng thông báo, còn cleanup xử lý trạng thái GPIO.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 33,
+          "end": 33
+        }
+      ]
+    },
+    {
+      "id": "chuong-03-cau-029",
+      "number": 29,
+      "topicId": "chuong-03-muc-02",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Trong Python, time.sleep(0.25) chờ bao lâu? Trong ví dụ Blink, hai lệnh sleep(1) có vai trò gì?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Chờ 0,25 ms. Hai lệnh điều chỉnh duty cycle qua GPIO.PWM"
+        },
+        {
+          "id": "B",
+          "text": "Chờ 250 giây. Hai lệnh dừng hẳn vòng lặp"
+        },
+        {
+          "id": "C",
+          "text": "Chờ 0,25 giây. Hai lệnh giữ mỗi trạng thái LED khoảng 1 giây"
+        },
+        {
+          "id": "D",
+          "text": "Chờ 25 giây. Hai lệnh đổi số hiệu chân BCM"
+        }
+      ],
+      "correctChoiceId": "C",
+      "explanation": "sleep của Python nhận thời lượng tính bằng giây.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 33,
+          "end": 34
+        }
+      ]
+    },
+    {
+      "id": "chuong-03-cau-030",
+      "number": 30,
+      "topicId": "chuong-03-muc-02",
+      "type": "single_choice",
+      "difficulty": "van-dung",
+      "prompt": "Ví dụ dùng chân BOARD 11, đưa LOW trong 1 giây rồi HIGH trong 2 giây và lặp. Với LED sáng ở HIGH, chu kỳ và phần thời gian sáng là bao nhiêu?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "3 giây và khoảng 66,7%"
+        },
+        {
+          "id": "B",
+          "text": "2 giây và 50%"
+        },
+        {
+          "id": "C",
+          "text": "3 giây và khoảng 33,3%"
+        },
+        {
+          "id": "D",
+          "text": "1 giây và 33,3%"
+        }
+      ],
+      "correctChoiceId": "A",
+      "explanation": "Một vòng mất 1 + 2 = 3 giây, trong đó LED sáng 2 giây.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 35,
+          "end": 35
+        }
+      ]
+    },
+    {
+      "id": "chuong-03-cau-031",
+      "number": 31,
+      "topicId": "chuong-03-muc-02",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Trong ví dụ nút ở chân vật lý 7 dùng PUD_DOWN, khi thả nút chân có mức mặc định nào?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Chân luôn trôi vì điện trở kéo bị vô hiệu"
+        },
+        {
+          "id": "B",
+          "text": "HIGH, và chuyển LOW khi nút nối tới mức cao"
+        },
+        {
+          "id": "C",
+          "text": "Chân tự tạo xung PWM khi thả"
+        },
+        {
+          "id": "D",
+          "text": "LOW, và chuyển HIGH khi nút nối đầu vào tới mức cao"
+        }
+      ],
+      "correctChoiceId": "D",
+      "explanation": "Điện trở kéo xuống giữ mức 0 khi nút mở.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 36,
+          "end": 36
+        }
+      ]
+    },
+    {
+      "id": "chuong-03-cau-032",
+      "number": 32,
+      "topicId": "chuong-03-muc-02",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Polling và xử lý theo ngắt khác nhau ở đâu?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Hai cách đều cần giữ CPU ở mức sử dụng 100%"
+        },
+        {
+          "id": "B",
+          "text": "Polling chỉ đọc một lần, ngắt luôn đọc mỗi mili giây"
+        },
+        {
+          "id": "C",
+          "text": "Polling chỉ hoạt động với PWM. Ngắt chỉ hoạt động khi có Wi-Fi"
+        },
+        {
+          "id": "D",
+          "text": "Polling đọc chân theo chu kỳ. Cơ chế sự kiện gọi callback khi phát hiện cạnh đã đăng ký"
+        }
+      ],
+      "correctChoiceId": "D",
+      "explanation": "Polling kiểm tra định kỳ. Event detection phản ứng với chuyển mức tín hiệu.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 36,
+          "end": 37
+        }
+      ]
+    },
+    {
+      "id": "chuong-03-cau-033",
+      "number": 33,
+      "topicId": "chuong-03-muc-02",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Muốn bắt cả chuyển mức thấp lên cao và cao xuống thấp bằng add_event_detect, chọn chế độ nào?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "GPIO.RISING"
+        },
+        {
+          "id": "B",
+          "text": "GPIO.OUT"
+        },
+        {
+          "id": "C",
+          "text": "GPIO.BOTH"
+        },
+        {
+          "id": "D",
+          "text": "GPIO.FALLING"
+        }
+      ],
+      "correctChoiceId": "C",
+      "explanation": "BOTH nhận hai loại cạnh. RISING nhận cạnh lên và FALLING nhận cạnh xuống.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 37,
+          "end": 37
+        }
+      ]
+    },
+    {
+      "id": "chuong-03-cau-034",
+      "number": 34,
+      "topicId": "chuong-03-muc-02",
+      "type": "single_choice",
+      "difficulty": "van-dung",
+      "prompt": "Cần phát hiện cạnh lên của nút để gọi hàm xử lý trong khi phần chính vẫn làm việc khác. Tổ hợp nào phù hợp?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Khai báo output, đặt GPIO.HIGH rồi gọi pwm.stop()"
+        },
+        {
+          "id": "B",
+          "text": "Đọc một lần trước vòng lặp và giữ nguyên kết quả"
+        },
+        {
+          "id": "C",
+          "text": "Chỉ gọi GPIO.cleanup() mỗi khi muốn đọc nút"
+        },
+        {
+          "id": "D",
+          "text": "Khai báo input, đăng ký GPIO.RISING và cung cấp callback"
+        }
+      ],
+      "correctChoiceId": "D",
+      "explanation": "Đăng ký sự kiện cạnh lên giúp kích hoạt callback mà không phải thăm dò trong vòng chính.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 28,
+          "end": 28
+        },
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 36,
+          "end": 38
+        }
+      ]
+    },
+    {
+      "id": "chuong-03-cau-035",
+      "number": 35,
+      "topicId": "chuong-03-muc-02",
+      "type": "single_choice",
+      "difficulty": "van-dung",
+      "prompt": "Nút cơ tạo nhiều cạnh gần nhau trong một lần nhấn. Tham số nào trong ví dụ giúp bỏ qua những sự kiện quá sát nhau?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "duty cycle, tính theo phần trăm"
+        },
+        {
+          "id": "B",
+          "text": "bouncetime, tính theo mili giây"
+        },
+        {
+          "id": "C",
+          "text": "ssid, khai báo tên mạng"
+        },
+        {
+          "id": "D",
+          "text": "autoAck, tự xác nhận bản tin"
+        }
+      ],
+      "correctChoiceId": "B",
+      "explanation": "bouncetime tạo khoảng chống dội giữa các sự kiện đã phát hiện.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 37,
+          "end": 38
+        }
+      ]
+    },
+    {
+      "id": "chuong-03-cau-036",
+      "number": 36,
+      "topicId": "chuong-03-muc-02",
+      "type": "single_choice",
+      "difficulty": "van-dung",
+      "prompt": "Trong ví dụ ngắt, callback đảo ledstate rồi ghi ra LED. Chương trình sẽ làm gì khi xảy ra một cạnh hợp lệ ở nút?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Đảo trạng thái hiện tại của LED"
+        },
+        {
+          "id": "B",
+          "text": "Đặt LED luôn HIGH sau mọi cạnh"
+        },
+        {
+          "id": "C",
+          "text": "Dừng chương trình ngay sau cạnh đầu tiên"
+        },
+        {
+          "id": "D",
+          "text": "Đổi từ BOARD sang BCM"
+        }
+      ],
+      "correctChoiceId": "A",
+      "explanation": "callback thực hiện phép đảo logic trạng thái LED. sleep trong vòng chính tránh chờ bận.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 38,
+          "end": 38
+        }
+      ]
+    },
+    {
+      "id": "chuong-03-cau-037",
+      "number": 37,
+      "topicId": "chuong-03-muc-02",
+      "type": "single_choice",
+      "difficulty": "van-dung",
+      "prompt": "Ví dụ tổng hợp bắt đầu với duty cycle 95% và nút dùng PUD_UP. Khi nút được nhấn về mức thấp, duty cycle PWM trở thành bao nhiêu?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "95%"
+        },
+        {
+          "id": "B",
+          "text": "100%"
+        },
+        {
+          "id": "C",
+          "text": "5%"
+        },
+        {
+          "id": "D",
+          "text": "50%"
+        }
+      ],
+      "correctChoiceId": "C",
+      "explanation": "Nhánh nút nhấn dùng 100 − dc, nên duty cycle chuyển từ 95% xuống 5%.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 39,
+          "end": 39
+        }
+      ]
+    },
+    {
+      "id": "chuong-03-cau-038",
+      "number": 38,
+      "topicId": "chuong-03-muc-02",
+      "type": "single_choice",
+      "difficulty": "van-dung",
+      "prompt": "Khi nút ở trạng thái thả trong ví dụ tổng hợp, LED digital và LED PWM được điều khiển thế nào?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "LED digital chớp và PWM ở 5%"
+        },
+        {
+          "id": "B",
+          "text": "PWM dừng hoàn toàn, LED digital luôn HIGH"
+        },
+        {
+          "id": "C",
+          "text": "Cả hai đổi sang chế độ input"
+        },
+        {
+          "id": "D",
+          "text": "LED digital ở LOW, PWM dùng duty cycle ban đầu 95%"
+        }
+      ],
+      "correctChoiceId": "D",
+      "explanation": "PUD_UP làm chân đọc mức cao khi thả. Nhánh này khôi phục dc và đặt LED digital LOW.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 39,
+          "end": 39
+        }
+      ]
+    },
+    {
+      "id": "chuong-03-cau-039",
+      "number": 39,
+      "topicId": "chuong-03-muc-03",
+      "type": "single_choice",
+      "difficulty": "nhan-biet",
+      "prompt": "Trong ví dụ Raspberry Pi làm web server, Python, HTML và CSS đảm nhiệm những phần nào?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Python chỉ đặt màu, HTML đọc trực tiếp GPIO, CSS khởi động dịch vụ"
+        },
+        {
+          "id": "B",
+          "text": "Python tạo cáp, HTML xác thực Wi-Fi, CSS đọc ngắt"
+        },
+        {
+          "id": "C",
+          "text": "Python chỉ lập biểu đồ, HTML thay máy chủ, CSS làm cơ sở dữ liệu"
+        },
+        {
+          "id": "D",
+          "text": "Python chạy ứng dụng server, HTML cấu trúc trang, CSS định dạng hiển thị"
+        }
+      ],
+      "correctChoiceId": "D",
+      "explanation": "Flask là framework phía server, còn HTML và CSS tạo giao diện trình duyệt.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 40,
+          "end": 42
+        }
+      ]
+    },
+    {
+      "id": "chuong-03-cau-040",
+      "number": 40,
+      "topicId": "chuong-03-muc-03",
+      "type": "single_choice",
+      "difficulty": "nhan-biet",
+      "prompt": "Theo môi trường ví dụ trong slide, lệnh nào cài Flask bằng gói Python 3 của hệ thống?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "sudo pip install RPi.GPIO"
+        },
+        {
+          "id": "B",
+          "text": "sudo apt-get install mqttbox"
+        },
+        {
+          "id": "C",
+          "text": "sudo apt-get install python3-flask"
+        },
+        {
+          "id": "D",
+          "text": "python3 app.py"
+        }
+      ],
+      "correctChoiceId": "C",
+      "explanation": "Slide sử dụng gói python3-flask thông qua trình quản lý gói của Raspberry Pi.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 43,
+          "end": 43
+        }
+      ]
+    },
+    {
+      "id": "chuong-03-cau-041",
+      "number": 41,
+      "topicId": "chuong-03-muc-03",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Biểu thức app = Flask(__name__) và decorator @app.route('/') có chức năng gì?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Tạo bảng MySQL và gắn đường dẫn gốc với một cổng GPIO cố định"
+        },
+        {
+          "id": "B",
+          "text": "Nạp sketch và gắn root với Serial Monitor"
+        },
+        {
+          "id": "C",
+          "text": "Tạo một queue mặc định rồi đăng ký callback MQTT"
+        },
+        {
+          "id": "D",
+          "text": "Tạo ứng dụng Flask và gắn đường dẫn gốc với hàm ngay dưới decorator"
+        }
+      ],
+      "correctChoiceId": "D",
+      "explanation": "Ứng dụng giữ cấu hình Flask. Route ánh xạ URL với hàm xử lý.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 44,
+          "end": 45
+        }
+      ]
+    },
+    {
+      "id": "chuong-03-cau-042",
+      "number": 42,
+      "topicId": "chuong-03-muc-03",
+      "type": "single_choice",
+      "difficulty": "van-dung",
+      "prompt": "Route / trả “Hello world” và route /cakes trả “Yummy cakes!”. Khi truy cập /cakes, trình duyệt nhận gì?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Yummy cakes!"
+        },
+        {
+          "id": "B",
+          "text": "Tên file app.py"
+        },
+        {
+          "id": "C",
+          "text": "Hello world"
+        },
+        {
+          "id": "D",
+          "text": "Một trang trống do /cakes bị hiểu là cổng mạng"
+        }
+      ],
+      "correctChoiceId": "A",
+      "explanation": "Flask chọn hàm theo đường dẫn request.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 44,
+          "end": 48
+        }
+      ]
+    },
+    {
+      "id": "chuong-03-cau-043",
+      "number": 43,
+      "topicId": "chuong-03-muc-03",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Sự khác nhau giữa URL 127.0.0.1:5000 trên Pi và URL dùng địa chỉ LAN của Pi từ máy khác là gì?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Địa chỉ LAN của Pi chỉ dùng được trên chính Pi"
+        },
+        {
+          "id": "B",
+          "text": "Cả hai chỉ dùng được khi máy khác ở ngoài LAN"
+        },
+        {
+          "id": "C",
+          "text": "127.0.0.1 trỏ về máy đang truy cập. Máy khác dùng IP LAN của Pi"
+        },
+        {
+          "id": "D",
+          "text": "127.0.0.1 luôn trỏ tới Raspberry Pi trên mọi máy"
+        }
+      ],
+      "correctChoiceId": "C",
+      "explanation": "Loopback chỉ chỉ tới máy hiện tại. Truy cập từ máy khác cần địa chỉ của Pi và cấu hình mạng phù hợp.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 45,
+          "end": 46
+        },
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 53,
+          "end": 53
+        }
+      ]
+    },
+    {
+      "id": "chuong-03-cau-044",
+      "number": 44,
+      "topicId": "chuong-03-muc-03",
+      "type": "single_choice",
+      "difficulty": "van-dung",
+      "prompt": "Server chạy trên Pi nhưng laptop cùng LAN không vào được khi server chỉ lắng nghe loopback. Cấu hình nào khớp ví dụ để cho phép thử qua LAN?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Đổi GPIO.BCM sang GPIO.BOARD ở laptop"
+        },
+        {
+          "id": "B",
+          "text": "Lắng nghe trên 0.0.0.0, dùng IP LAN của Pi và cổng 5000 từ laptop"
+        },
+        {
+          "id": "C",
+          "text": "Lắng nghe trên 127.0.0.1 và gõ 127.0.0.1 trên laptop"
+        },
+        {
+          "id": "D",
+          "text": "Đổi tên index.html thành app.py và giữ loopback"
+        }
+      ],
+      "correctChoiceId": "B",
+      "explanation": "Bind 0.0.0.0 cho phép lắng nghe trên các giao diện IPv4 của Pi nếu mạng cho phép kết nối.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 45,
+          "end": 45
+        },
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 53,
+          "end": 53
+        }
+      ]
+    },
+    {
+      "id": "chuong-03-cau-045",
+      "number": 45,
+      "topicId": "chuong-03-muc-03",
+      "type": "single_choice",
+      "difficulty": "nhan-biet",
+      "prompt": "Chạy ứng dụng mẫu từ thư mục myFirstApp bằng lệnh nào?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "ping style.css"
+        },
+        {
+          "id": "B",
+          "text": "python3 app.py"
+        },
+        {
+          "id": "C",
+          "text": "python3 index.html"
+        },
+        {
+          "id": "D",
+          "text": "sudo apt-get app.py"
+        }
+      ],
+      "correctChoiceId": "B",
+      "explanation": "Python thực thi app.py để khởi động web server mẫu.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 46,
+          "end": 46
+        },
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 50,
+          "end": 50
+        }
+      ]
+    },
+    {
+      "id": "chuong-03-cau-046",
+      "number": 46,
+      "topicId": "chuong-03-muc-03",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Cấu trúc nào đúng cho index.html, style.css và lệnh trả về template?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Đặt cả hai trong một queue và dùng basicConsume"
+        },
+        {
+          "id": "B",
+          "text": "index.html trong templates, style.css trong static, dùng render_template('index.html')"
+        },
+        {
+          "id": "C",
+          "text": "Đặt cả hai cạnh app.py rồi gọi WiFi.begin"
+        },
+        {
+          "id": "D",
+          "text": "index.html trong static, style.css trong templates, dùng GPIO.output để trả trang"
+        }
+      ],
+      "correctChoiceId": "B",
+      "explanation": "Flask tìm template trong templates và phục vụ tài nguyên tĩnh dưới static theo mặc định.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 49,
+          "end": 52
+        }
+      ]
+    },
+    {
+      "id": "chuong-03-cau-047",
+      "number": 47,
+      "topicId": "chuong-03-muc-03",
+      "type": "single_choice",
+      "difficulty": "van-dung",
+      "prompt": "HTML đã hiển thị nhưng giao diện thiếu nền đỏ và chữ vàng của ví dụ. Thay đổi nào cần kiểm tra trước?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Giá trị duty cycle đúng 95% trước khi trả HTML"
+        },
+        {
+          "id": "B",
+          "text": "Tệp style.css nằm trong static và đường dẫn của thẻ link trỏ tới đúng tài nguyên"
+        },
+        {
+          "id": "C",
+          "text": "Tệp style.css nằm trong templates và được gọi bằng GPIO.setup"
+        },
+        {
+          "id": "D",
+          "text": "JSON phải đổi sang UTF-16 để CSS tải được"
+        }
+      ],
+      "correctChoiceId": "B",
+      "explanation": "Trình duyệt phải tải được bảng kiểu được khai báo trong thẻ link.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 51,
+          "end": 52
+        }
+      ]
+    },
+    {
+      "id": "chuong-03-cau-048",
+      "number": 48,
+      "topicId": "chuong-03-muc-03",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Trong ví dụ điều khiển ba đèn, vì sao trang có sáu thao tác và ba chân GPIO được khởi tạo LOW?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Mỗi đèn cần hai chân đầu vào, nên tất cả bắt đầu ở HIGH"
+        },
+        {
+          "id": "B",
+          "text": "Ba thao tác cập nhật cơ sở dữ liệu và ba thao tác đổi địa chỉ Wi-Fi"
+        },
+        {
+          "id": "C",
+          "text": "Sáu thao tác ánh xạ vào sáu cổng mạng và không thay đổi GPIO"
+        },
+        {
+          "id": "D",
+          "text": "Mỗi đèn có một thao tác bật và một thao tác tắt, ba đầu ra bắt đầu ở trạng thái tắt theo ví dụ"
+        }
+      ],
+      "correctChoiceId": "D",
+      "explanation": "Ba đầu ra màu đỏ, vàng, xanh có hai hành động on/off cho mỗi đèn.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 54,
+          "end": 55
+        }
+      ]
+    },
+    {
+      "id": "chuong-03-cau-049",
+      "number": 49,
+      "topicId": "chuong-03-muc-03",
+      "type": "single_choice",
+      "difficulty": "nhan-biet",
+      "prompt": "Trong mã Flask cho ba LED, các số BCM 13, 19, 26 lần lượt tương ứng màu nào?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Xanh, vàng, đỏ"
+        },
+        {
+          "id": "B",
+          "text": "Vàng, đỏ, xanh"
+        },
+        {
+          "id": "C",
+          "text": "Đỏ, xanh, vàng"
+        },
+        {
+          "id": "D",
+          "text": "Đỏ, vàng, xanh"
+        }
+      ],
+      "correctChoiceId": "D",
+      "explanation": "Ví dụ khai báo ledRed = 13, ledYellow = 19, ledGreen = 26.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 55,
+          "end": 55
+        }
+      ]
+    },
+    {
+      "id": "chuong-03-cau-050",
+      "number": 50,
+      "topicId": "chuong-03-muc-03",
+      "type": "single_choice",
+      "difficulty": "van-dung",
+      "prompt": "Khi người dùng mở /ledYellow/off, hai tham số route là gì và chân đèn vàng được ghi thế nào?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "deviceName là deviceName, action là action, ghi GPIO.LOW cho cả ba đèn"
+        },
+        {
+          "id": "B",
+          "text": "deviceName là ledYellow, action là off, ghi GPIO.LOW"
+        },
+        {
+          "id": "C",
+          "text": "deviceName là off, action là ledYellow, ghi GPIO.HIGH"
+        },
+        {
+          "id": "D",
+          "text": "deviceName là ledRed, action là off, ghi GPIO.HIGH"
+        }
+      ],
+      "correctChoiceId": "B",
+      "explanation": "Route trích hai đoạn từ URL, chọn đèn rồi chuyển LOW với action off.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 56,
+          "end": 59
+        }
+      ]
+    },
+    {
+      "id": "chuong-03-cau-051",
+      "number": 51,
+      "topicId": "chuong-03-muc-03",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Các biểu thức {{ledRed}}, {{ledYellow}} và {{ledGreen}} trên trang lấy giá trị từ đâu?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Từ màu nền trong style.css"
+        },
+        {
+          "id": "B",
+          "text": "Từ địa chỉ IP của laptop"
+        },
+        {
+          "id": "C",
+          "text": "Từ dữ liệu Python chuyển vào template sau khi đọc trạng thái GPIO"
+        },
+        {
+          "id": "D",
+          "text": "Từ tên chương trình upload trong Arduino IDE"
+        }
+      ],
+      "correctChoiceId": "C",
+      "explanation": "Server đọc trạng thái, truyền vào render_template, template dùng chúng để hiển thị.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 56,
+          "end": 59
+        }
+      ]
+    },
+    {
+      "id": "chuong-03-cau-052",
+      "number": 52,
+      "topicId": "chuong-03-muc-03",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Sau khi đổi mức GPIO, vì sao do() đọc lại trạng thái rồi mới render trang?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Để phần Status phản ánh kết quả hiện tại của các chân"
+        },
+        {
+          "id": "B",
+          "text": "Để route tương ứng tiếp tục chạy vô hạn"
+        },
+        {
+          "id": "C",
+          "text": "Để đổi thứ tự vật lý của header GPIO"
+        },
+        {
+          "id": "D",
+          "text": "Để CSS tự đặt lại mật khẩu Wi-Fi"
+        }
+      ],
+      "correctChoiceId": "A",
+      "explanation": "Việc đọc lại giúp dữ liệu đưa vào trang nhất quán với giá trị GPIO sau thao tác.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 57,
+          "end": 60
+        }
+      ]
+    },
+    {
+      "id": "chuong-03-cau-053",
+      "number": 53,
+      "topicId": "chuong-03-muc-03",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Các liên kết /ledRed/on và /ledRed/off cùng mang class button. Vai trò của class button là gì?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Thực hiện ghi GPIO trực tiếp từ trình duyệt"
+        },
+        {
+          "id": "B",
+          "text": "Định dạng các liên kết điều khiển theo quy tắc trong CSS"
+        },
+        {
+          "id": "C",
+          "text": "Mở kết nối MySQL riêng cho mỗi lần nhấn"
+        },
+        {
+          "id": "D",
+          "text": "Xác định chính xác chân BCM của đèn đỏ"
+        }
+      ],
+      "correctChoiceId": "B",
+      "explanation": "CSS quản lý cách hiển thị. Đường dẫn URL kích hoạt hàm server.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 58,
+          "end": 60
+        }
+      ]
+    },
+    {
+      "id": "chuong-03-cau-054",
+      "number": 54,
+      "topicId": "chuong-03-muc-03",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Theo sơ đồ ESP32 gửi dữ liệu lên LAMP server trên Raspberry Pi, thành phần nào làm cầu nối giữa HTTP POST từ ESP32 và MySQL?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Script PHP phía Raspberry Pi"
+        },
+        {
+          "id": "B",
+          "text": "Trang hiển thị chỉ chạy trong trình duyệt"
+        },
+        {
+          "id": "C",
+          "text": "Nút nhấn của người dùng"
+        },
+        {
+          "id": "D",
+          "text": "GPIO header trên Pi"
+        }
+      ],
+      "correctChoiceId": "A",
+      "explanation": "ESP32 gửi số đo qua POST. Script PHP phía server nhận và ghi dữ liệu vào MySQL.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 61,
+          "end": 61
+        }
+      ],
+      "image": {
+        "path": "images/chuong-03-slide-61.png",
+        "alt": "Sơ đồ ESP32 gửi dữ liệu đến Raspberry Pi chạy LAMP qua HTTP",
+        "sourceRef": {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 61,
+          "end": 61
+        }
+      }
+    },
+    {
+      "id": "chuong-03-cau-055",
+      "number": 55,
+      "topicId": "chuong-03-muc-03",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Theo sơ đồ LAMP, ESP32 đọc BME280 và gửi những đại lượng nào theo chu kỳ minh họa nào?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "CO₂ và PM2.5, mỗi lần nhấn nút trên giao diện"
+        },
+        {
+          "id": "B",
+          "text": "Vị trí và mức sáng, đúng một lần khi nạp chương trình"
+        },
+        {
+          "id": "C",
+          "text": "Nhiệt độ, độ ẩm và áp suất, cứ 30 giây một lần"
+        },
+        {
+          "id": "D",
+          "text": "pH, EC và TDS, cứ 5 giây một lần"
+        }
+      ],
+      "correctChoiceId": "C",
+      "explanation": "Hình mô tả BME280 đo nhiệt độ, độ ẩm và áp suất. HTTP POST được gửi theo chu kỳ 30 giây.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 61,
+          "end": 61
+        }
+      ]
+    },
+    {
+      "id": "chuong-03-cau-056",
+      "number": 56,
+      "topicId": "chuong-03-muc-03",
+      "type": "single_choice",
+      "difficulty": "nhan-biet",
+      "prompt": "Tổ hợp nào giải nghĩa LAMP trong ví dụ?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Linux, Apache, MySQL, PHP"
+        },
+        {
+          "id": "B",
+          "text": "Linux, Android, Modbus, PWM"
+        },
+        {
+          "id": "C",
+          "text": "LoRa, Arduino, MQTT, Python"
+        },
+        {
+          "id": "D",
+          "text": "LTE, Apache, MQTT, PHP"
+        }
+      ],
+      "correctChoiceId": "A",
+      "explanation": "Mô hình trong slide dùng Raspberry Pi cài LAMP để tiếp nhận và lưu số đo.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 61,
+          "end": 61
+        }
+      ]
+    },
+    {
+      "id": "chuong-03-cau-057",
+      "number": 57,
+      "topicId": "chuong-03-muc-04",
+      "type": "single_choice",
+      "difficulty": "nhan-biet",
+      "prompt": "Ba nhóm dịch vụ cần thiết cho ứng dụng IoT trên máy chủ theo bài giảng là gì?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Chỉ lấy mẫu, điều tiết nước, in tài liệu"
+        },
+        {
+          "id": "B",
+          "text": "Lưu trữ, trình bày và giám sát, phân tích dữ liệu"
+        },
+        {
+          "id": "C",
+          "text": "Chỉ cấp nguồn, chọn bo, chọn cổng COM"
+        },
+        {
+          "id": "D",
+          "text": "Mã hóa CSS, nạp sketch, đọc tín hiệu USB"
+        }
+      ],
+      "correctChoiceId": "B",
+      "explanation": "Cơ sở dữ liệu lưu số đo, dashboard hiển thị và phân tích tạo thông tin sử dụng được.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 62,
+          "end": 62
+        }
+      ]
+    },
+    {
+      "id": "chuong-03-cau-058",
+      "number": 58,
+      "topicId": "chuong-03-muc-04",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Hai hướng triển khai dịch vụ IoT nêu trong slide là gì?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Tự xây phần mềm trên máy chủ hoặc sử dụng dịch vụ nền tảng IoT cloud"
+        },
+        {
+          "id": "B",
+          "text": "Chỉ được chọn giữa GPIO input và GPIO output"
+        },
+        {
+          "id": "C",
+          "text": "Chỉ được lưu vào tệp HTML hoặc CSS"
+        },
+        {
+          "id": "D",
+          "text": "Chỉ được dùng board ESP32 hoặc Arduino Uno"
+        }
+      ],
+      "correctChoiceId": "A",
+      "explanation": "Hệ thống có thể tự triển khai dịch vụ hoặc dùng nền tảng cloud phù hợp.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 62,
+          "end": 62
+        }
+      ]
+    },
+    {
+      "id": "chuong-03-cau-059",
+      "number": 59,
+      "topicId": "chuong-03-muc-04",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Nhóm nào gồm đại lượng được đưa vào khâu thu thập trong thủy canh?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "GPIO, COM, PWM, HTML"
+        },
+        {
+          "id": "B",
+          "text": "Bơm, đèn, quạt, bộ gia nhiệt"
+        },
+        {
+          "id": "C",
+          "text": "Database, dashboard, broker, relay"
+        },
+        {
+          "id": "D",
+          "text": "pH, TDS/EC, nhiệt độ, độ ẩm"
+        }
+      ],
+      "correctChoiceId": "D",
+      "explanation": "pH, TDS/EC, nhiệt độ và độ ẩm là số đo. Bơm, đèn, quạt và bộ gia nhiệt là cơ cấu chấp hành.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 63,
+          "end": 63
+        }
+      ]
+    },
+    {
+      "id": "chuong-03-cau-060",
+      "number": 60,
+      "topicId": "chuong-03-muc-04",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Luồng nào đúng khi ESP32 gửi số đo đến dashboard của hệ thống thủy canh?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Broker gửi vào cảm biến để cảm biến tạo số đo"
+        },
+        {
+          "id": "B",
+          "text": "Dashboard publish thông số giả, ESP32 ghi thẳng vào CSS"
+        },
+        {
+          "id": "C",
+          "text": "Server lấy số đo trực tiếp từ bơm bằng thẻ HTML"
+        },
+        {
+          "id": "D",
+          "text": "Thiết bị publish vào MQTT broker, server subscribe và lưu hoặc cung cấp cho dashboard"
+        }
+      ],
+      "correctChoiceId": "D",
+      "explanation": "Broker chuyển telemetry tới dịch vụ subscribe. Server lưu và cung cấp dữ liệu hiển thị.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 64,
+          "end": 64
+        }
+      ]
+    },
+    {
+      "id": "chuong-03-cau-061",
+      "number": 61,
+      "topicId": "chuong-03-muc-04",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Trong luồng authentication của ví dụ thủy canh, hai bên trao đổi gì?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Server thu thập pH trước rồi tự đổi SSID thiết bị"
+        },
+        {
+          "id": "B",
+          "text": "Thiết bị gửi thông tin nhận dạng và xác thực, server publish kết quả PASS/FAIL"
+        },
+        {
+          "id": "C",
+          "text": "Dashboard cấp nguồn cho ESP32 và đặt PWM"
+        },
+        {
+          "id": "D",
+          "text": "Thiết bị gửi CSS, server trả số chân GPIO"
+        }
+      ],
+      "correctChoiceId": "B",
+      "explanation": "Dịch vụ authentication nhận yêu cầu và chuyển kết quả qua các topic quy định.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 65,
+          "end": 65
+        }
+      ]
+    },
+    {
+      "id": "chuong-03-cau-062",
+      "number": 62,
+      "topicId": "chuong-03-muc-04",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Bản tin collect trong ví dụ kiến trúc chứa những dữ liệu nào?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "topic, màu nền và số cổng USB"
+        },
+        {
+          "id": "B",
+          "text": "id, dữ liệu cảm biến và KEY"
+        },
+        {
+          "id": "C",
+          "text": "deviceName, action và style.css"
+        },
+        {
+          "id": "D",
+          "text": "chỉ PASS hoặc FAIL"
+        }
+      ],
+      "correctChoiceId": "B",
+      "explanation": "Sơ đồ ghi id, sensors data và KEY ở luồng publish dữ liệu.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 65,
+          "end": 65
+        }
+      ]
+    },
+    {
+      "id": "chuong-03-cau-063",
+      "number": 63,
+      "topicId": "chuong-03-muc-04",
+      "type": "single_choice",
+      "difficulty": "van-dung",
+      "prompt": "Dashboard yêu cầu bật bơm thủy canh. Chuỗi xử lý nào phù hợp?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Broker ghi trực tiếp vào cảm biến pH để tạo điện áp cho bơm"
+        },
+        {
+          "id": "B",
+          "text": "Dịch vụ phía server publish lệnh lên control topic, ESP32 subscribe và điều khiển cơ cấu chấp hành"
+        },
+        {
+          "id": "C",
+          "text": "MySQL tự điều chế PWM và không dùng thiết bị điều khiển"
+        },
+        {
+          "id": "D",
+          "text": "ESP32 publish lệnh tới dashboard rồi dashboard ghi vật lý vào relay từ xa"
+        }
+      ],
+      "correctChoiceId": "B",
+      "explanation": "Server gửi lệnh qua topic điều khiển. ESP32 nhận lệnh và tác động qua phần cứng.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 65,
+          "end": 65
+        }
+      ]
+    },
+    {
+      "id": "chuong-03-cau-064",
+      "number": 64,
+      "topicId": "chuong-03-muc-04",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Keep_alive tách khỏi bản tin collect để phục vụ mục tiêu nào?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Đổi nội dung đo độ ẩm thành mật khẩu"
+        },
+        {
+          "id": "B",
+          "text": "Thay toàn bộ lệnh điều khiển máy bơm"
+        },
+        {
+          "id": "C",
+          "text": "Báo thiết bị vẫn hoạt động ngay cả khi không có số đo mới"
+        },
+        {
+          "id": "D",
+          "text": "Đặt dữ liệu lên CSS của dashboard"
+        }
+      ],
+      "correctChoiceId": "C",
+      "explanation": "Tín hiệu hiện diện giúp phía server theo dõi trạng thái kết nối của thiết bị.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 65,
+          "end": 65
+        }
+      ]
+    },
+    {
+      "id": "chuong-03-cau-065",
+      "number": 65,
+      "topicId": "chuong-03-muc-04",
+      "type": "single_choice",
+      "difficulty": "van-dung",
+      "prompt": "Nhóm phát triển muốn xem đồ thị lịch sử và giảm điện tiêu thụ ở nút đo. Cách phân công nào khớp kiến trúc?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Bộ cảm biến lưu toàn bộ lịch sử, dashboard làm nhiệm vụ cấp nguồn"
+        },
+        {
+          "id": "B",
+          "text": "Relay truy vấn MySQL, cảm biến trực tiếp xuất đồ thị"
+        },
+        {
+          "id": "C",
+          "text": "Broker dựng CSS và duy trì ESP32 ở chế độ phát liên tục"
+        },
+        {
+          "id": "D",
+          "text": "Web server truy vấn cơ sở dữ liệu để dựng đồ thị, firmware cân nhắc light sleep hoặc power save"
+        }
+      ],
+      "correctChoiceId": "D",
+      "explanation": "Web app phụ trách dữ liệu và giao diện. Chế độ tiết kiệm năng lượng thuộc thiết kế firmware.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 65,
+          "end": 65
+        }
+      ]
+    },
+    {
+      "id": "chuong-03-cau-066",
+      "number": 66,
+      "topicId": "chuong-03-muc-04",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Thiết bị thu thập và điều khiển ghép cảm biến và cơ cấu chấp hành như thế nào?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Relay làm đầu đo pH, ESP32 làm bơm"
+        },
+        {
+          "id": "B",
+          "text": "ESP32 giao tiếp với đầu đo pH và TDS/EC, điều khiển thiết bị chấp hành qua relay"
+        },
+        {
+          "id": "C",
+          "text": "Dashboard kết nối trực tiếp dây công suất, ESP32 chỉ hiển thị"
+        },
+        {
+          "id": "D",
+          "text": "Cảm biến lấy lệnh qua CSS rồi thay vai trò của MySQL"
+        }
+      ],
+      "correctChoiceId": "B",
+      "explanation": "ESP32 có giao tiếp cảm biến và khối điều khiển relay riêng.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 66,
+          "end": 66
+        }
+      ]
+    },
+    {
+      "id": "chuong-03-cau-067",
+      "number": 67,
+      "topicId": "chuong-03-muc-04",
+      "type": "single_choice",
+      "difficulty": "van-dung",
+      "prompt": "Theo sơ đồ firmware, cấu trúc nào chuyển số đo giữa khâu đọc và khâu publish, và cấu trúc nào chuyển lệnh tới khâu điều khiển?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Sensors data buffer cho số đo, command queue cho lệnh"
+        },
+        {
+          "id": "B",
+          "text": "Command queue cho số đo, sensors data buffer cho lệnh"
+        },
+        {
+          "id": "C",
+          "text": "CSS cho số đo, MySQL cho lệnh điều khiển nội bộ"
+        },
+        {
+          "id": "D",
+          "text": "Cùng một chân PWM cho số đo và cho lệnh"
+        }
+      ],
+      "correctChoiceId": "A",
+      "explanation": "Buffer và queue tách các tác vụ lấy mẫu, truyền và điều khiển trong firmware.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 67,
+          "end": 67
+        }
+      ],
+      "image": {
+        "path": "images/chuong-03-slide-67.png",
+        "alt": "Sơ đồ tác vụ và luồng dữ liệu trong firmware ESP32",
+        "sourceRef": {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 67,
+          "end": 67
+        }
+      }
+    },
+    {
+      "id": "chuong-03-cau-068",
+      "number": 68,
+      "topicId": "chuong-03-muc-04",
+      "type": "single_choice",
+      "difficulty": "van-dung",
+      "prompt": "Khi thiết bị chưa được xác thực trong sơ đồ firmware, nhánh xử lý nào phù hợp?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Gửi yêu cầu xác thực trước, sau khi xác thực mới đi tới nhánh trao đổi dữ liệu và lệnh"
+        },
+        {
+          "id": "B",
+          "text": "Dừng Wi-Fi và luôn bật bơm"
+        },
+        {
+          "id": "C",
+          "text": "Chuyển ngay số đo sang HTML nội bộ"
+        },
+        {
+          "id": "D",
+          "text": "Luôn publish bản tin như đã xác thực"
+        }
+      ],
+      "correctChoiceId": "A",
+      "explanation": "Sơ đồ có bước kiểm tra Authenticated? trước khi hoạt động bình thường.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 67,
+          "end": 67
+        }
+      ]
+    },
+    {
+      "id": "chuong-03-cau-069",
+      "number": 69,
+      "topicId": "chuong-03-muc-04",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Các nhóm nghiệp vụ nào là trọng tâm triển khai firmware theo cả sơ đồ và slide tóm tắt?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Giao tiếp qua MQTT, đọc số đo, publish dữ liệu và xử lý lệnh khi cần"
+        },
+        {
+          "id": "B",
+          "text": "Tạo trang web, in tài liệu, phát lại video và nạp font"
+        },
+        {
+          "id": "C",
+          "text": "Chỉ đổi màu LED và đọc dữ liệu đã phân tích trên máy chủ"
+        },
+        {
+          "id": "D",
+          "text": "Soạn CSS, chạy MySQL, cấu hình cửa WMS trên mọi ESP32"
+        }
+      ],
+      "correctChoiceId": "A",
+      "explanation": "Slide tóm tắt nhấn mạnh MQTT, đọc và publish số đo. Sơ đồ bổ sung luồng điều khiển và keep-alive.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-03",
+          "unit": "slide",
+          "start": 67,
+          "end": 68
+        }
+      ]
+    }
+  ]
+}

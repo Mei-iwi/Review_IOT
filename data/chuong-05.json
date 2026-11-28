@@ -1,0 +1,1634 @@
+{
+  "schemaVersion": "1.0.0",
+  "language": "vi-VN",
+  "courseCode": "IT4735",
+  "chapter": {
+    "id": "chuong-05",
+    "number": 5,
+    "title": "Xây dựng ứng dụng IoT"
+  },
+  "sources": [
+    {
+      "id": "chuong-05",
+      "type": "pptx",
+      "file": "5. Xây dựng ứng dụng IoT.pptx",
+      "slideCount": 21
+    },
+    {
+      "id": "huong-dan-de-tai",
+      "type": "pdf",
+      "file": "Hướng dẫn - đề tài IoT.pdf",
+      "pageCount": 4
+    }
+  ],
+  "topics": [
+    {
+      "id": "chuong-05-muc-01",
+      "title": "Quy trình xây dựng dự án IoT"
+    },
+    {
+      "id": "chuong-05-muc-02",
+      "title": "Nông nghiệp và nhà thông minh"
+    },
+    {
+      "id": "chuong-05-muc-03",
+      "title": "Cấp nước, điện, giao thông và môi trường"
+    },
+    {
+      "id": "chuong-05-muc-04",
+      "title": "Tình huống vận dụng từ tài liệu hướng dẫn đề tài"
+    }
+  ],
+  "questions": [
+    {
+      "id": "chuong-05-cau-001",
+      "number": 1,
+      "topicId": "chuong-05-muc-01",
+      "type": "single_choice",
+      "difficulty": "nhan-biet",
+      "prompt": "Project-Based Learning trong chương 5 được tổ chức quanh hoạt động nào?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Chỉ lắp sẵn một bộ mạch theo mẫu mà không xác định bài toán"
+        },
+        {
+          "id": "B",
+          "text": "Giải quyết một bài toán hoặc dự án IoT cụ thể"
+        },
+        {
+          "id": "C",
+          "text": "Chỉ học thuộc danh sách tên bo mạch"
+        },
+        {
+          "id": "D",
+          "text": "Chỉ so sánh giao thức bằng bảng lý thuyết"
+        }
+      ],
+      "correctChoiceId": "B",
+      "explanation": "Quá trình học đi từ tình huống cụ thể đến phân tích, xây dựng và báo cáo giải pháp.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-05",
+          "unit": "slide",
+          "start": 3,
+          "end": 3
+        }
+      ]
+    },
+    {
+      "id": "chuong-05-cau-002",
+      "number": 2,
+      "topicId": "chuong-05-muc-01",
+      "type": "single_choice",
+      "difficulty": "nhan-biet",
+      "prompt": "Số thành viên mỗi nhóm dự án theo slide là bao nhiêu?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "6–8 thành viên"
+        },
+        {
+          "id": "B",
+          "text": "1–2 thành viên"
+        },
+        {
+          "id": "C",
+          "text": "Đúng 10 thành viên"
+        },
+        {
+          "id": "D",
+          "text": "3–5 thành viên"
+        }
+      ],
+      "correctChoiceId": "D",
+      "explanation": "Bài giảng yêu cầu lập nhóm từ 3 đến 5 người.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-05",
+          "unit": "slide",
+          "start": 4,
+          "end": 4
+        }
+      ]
+    },
+    {
+      "id": "chuong-05-cau-003",
+      "number": 3,
+      "topicId": "chuong-05-muc-01",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Trình tự nào phù hợp sau khi lập nhóm?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Báo cáo → mua thiết bị → xác định bài toán → thiết kế"
+        },
+        {
+          "id": "B",
+          "text": "Xây dựng → báo cáo → xác định bài toán → phân tích"
+        },
+        {
+          "id": "C",
+          "text": "Xác định bài toán → phân tích và thiết kế → xây dựng → thuyết trình và báo cáo"
+        },
+        {
+          "id": "D",
+          "text": "Lập trình tất cả thành phần → lập bài toán → chọn công nghệ"
+        }
+      ],
+      "correctChoiceId": "C",
+      "explanation": "Bài toán định hướng thiết kế. Nhóm xây dựng theo thiết kế và trình bày kết quả.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-05",
+          "unit": "slide",
+          "start": 4,
+          "end": 4
+        }
+      ]
+    },
+    {
+      "id": "chuong-05-cau-004",
+      "number": 4,
+      "topicId": "chuong-05-muc-01",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Điểm khác biệt giữa thiết kế kiến trúc tổng quan và thiết kế chi tiết là gì?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Kiến trúc tổng quan lập trình giao diện, thiết kế chi tiết chỉ vẽ cảm biến"
+        },
+        {
+          "id": "B",
+          "text": "Cả hai chỉ thực hiện sau khi đã nộp báo cáo"
+        },
+        {
+          "id": "C",
+          "text": "Kiến trúc tổng quan chỉ chọn hình thức báo cáo, thiết kế chi tiết chỉ chọn tên nhóm"
+        },
+        {
+          "id": "D",
+          "text": "Kiến trúc tổng quan xác định khối và luồng dữ liệu, thiết kế chi tiết xác định giao tiếp và cách từng khối hoạt động"
+        }
+      ],
+      "correctChoiceId": "D",
+      "explanation": "Slide yêu cầu cả sơ đồ tổng thể và thiết kế từng thành phần trước khi triển khai.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-05",
+          "unit": "slide",
+          "start": 4,
+          "end": 4
+        }
+      ]
+    },
+    {
+      "id": "chuong-05-cau-005",
+      "number": 5,
+      "topicId": "chuong-05-muc-01",
+      "type": "single_choice",
+      "difficulty": "van-dung",
+      "prompt": "Nhóm đã có một bộ ESP32 nhưng chưa xác định mục tiêu theo dõi. Việc nào nên làm trước khi chọn thêm cảm biến và nền tảng?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Tạo mọi topic trước rồi mới hỏi hệ thống phải làm gì"
+        },
+        {
+          "id": "B",
+          "text": "Mua tất cả cảm biến có thể nối với ESP32"
+        },
+        {
+          "id": "C",
+          "text": "Xác định bài toán, biến cần đo và hành động hệ thống phải hỗ trợ"
+        },
+        {
+          "id": "D",
+          "text": "Chọn màu dashboard rồi bỏ qua yêu cầu đo"
+        }
+      ],
+      "correctChoiceId": "C",
+      "explanation": "Yêu cầu đo, điều khiển và vận hành quyết định cách chọn phần cứng và phần mềm.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-05",
+          "unit": "slide",
+          "start": 4,
+          "end": 4
+        }
+      ]
+    },
+    {
+      "id": "chuong-05-cau-006",
+      "number": 6,
+      "topicId": "chuong-05-muc-01",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Công việc nào đúng với giai đoạn xây dựng hệ thống sau khi có thiết kế?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Lập lại nhóm để thay toàn bộ yêu cầu đã xác định"
+        },
+        {
+          "id": "B",
+          "text": "Lập trình và tích hợp các thành phần, vận dụng dịch vụ và công nghệ IoT đã chọn"
+        },
+        {
+          "id": "C",
+          "text": "Chỉ liệt kê tên dự án và tên thành viên"
+        },
+        {
+          "id": "D",
+          "text": "Chỉ quyết định cỡ chữ của báo cáo"
+        }
+      ],
+      "correctChoiceId": "B",
+      "explanation": "Giai đoạn xây dựng biến thiết kế thành hệ thống chạy được.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-05",
+          "unit": "slide",
+          "start": 4,
+          "end": 4
+        }
+      ]
+    },
+    {
+      "id": "chuong-05-cau-007",
+      "number": 7,
+      "topicId": "chuong-05-muc-02",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Trong mô hình nông nghiệp thông minh, IoT gateway nối những nhóm thành phần nào?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Nguồn điện lưới với cửa thanh toán RFID"
+        },
+        {
+          "id": "B",
+          "text": "Chỉ dashboard với máy in báo cáo"
+        },
+        {
+          "id": "C",
+          "text": "Thiết bị đo và điều khiển tại hiện trường với dịch vụ nền tảng"
+        },
+        {
+          "id": "D",
+          "text": "Chỉ tấm quang điện với bóng đèn trong nhà"
+        }
+      ],
+      "correctChoiceId": "C",
+      "explanation": "Gateway hỗ trợ trao đổi dữ liệu giữa hiện trường và các dịch vụ giám sát, lưu trữ, phân tích.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-05",
+          "unit": "slide",
+          "start": 5,
+          "end": 6
+        }
+      ]
+    },
+    {
+      "id": "chuong-05-cau-008",
+      "number": 8,
+      "topicId": "chuong-05-muc-02",
+      "type": "single_choice",
+      "difficulty": "van-dung",
+      "prompt": "Quan sát sơ đồ nông nghiệp. Nhóm muốn kích hoạt thông gió từ trung tâm. Luồng điều khiển hợp lý là gì?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Dashboard nối dây công suất trực tiếp tới quạt ở mọi điểm"
+        },
+        {
+          "id": "B",
+          "text": "Cảm biến tự thay dashboard và luôn chạy quạt liên tục"
+        },
+        {
+          "id": "C",
+          "text": "Giao diện gửi yêu cầu qua nền tảng và gateway tới thiết bị điều khiển thông gió"
+        },
+        {
+          "id": "D",
+          "text": "Gateway đợi dữ liệu từ máy in rồi gửi lệnh cho trình duyệt"
+        }
+      ],
+      "correctChoiceId": "C",
+      "explanation": "Mô hình nối thiết bị hiện trường qua gateway. Giao diện sử dụng dịch vụ quản lý hoặc điều khiển trên nền tảng.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-05",
+          "unit": "slide",
+          "start": 6,
+          "end": 6
+        }
+      ],
+      "image": {
+        "path": "images/chuong-05-slide-06.png",
+        "alt": "Sơ đồ kết nối và quản lý trong nông nghiệp thông minh",
+        "sourceRef": {
+          "sourceId": "chuong-05",
+          "unit": "slide",
+          "start": 6,
+          "end": 6
+        }
+      }
+    },
+    {
+      "id": "chuong-05-cau-009",
+      "number": 9,
+      "topicId": "chuong-05-muc-02",
+      "type": "single_choice",
+      "difficulty": "nhan-biet",
+      "prompt": "Trong bài toán thủy canh, bộ nào gồm toàn thiết bị chấp hành?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Bơm, đèn, quạt, bộ gia nhiệt"
+        },
+        {
+          "id": "B",
+          "text": "ESP32, đầu đo pH, MySQL, MQTT"
+        },
+        {
+          "id": "C",
+          "text": "Đầu đo EC, đầu đo pH, cảm biến nhiệt độ, cảm biến độ ẩm"
+        },
+        {
+          "id": "D",
+          "text": "Broker, MySQL, dashboard, giao diện web"
+        }
+      ],
+      "correctChoiceId": "A",
+      "explanation": "Thiết bị chấp hành tác động vào môi trường. Cảm biến thu số đo.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-05",
+          "unit": "slide",
+          "start": 7,
+          "end": 7
+        }
+      ]
+    },
+    {
+      "id": "chuong-05-cau-010",
+      "number": 10,
+      "topicId": "chuong-05-muc-02",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Máy chủ trong thiết kế thủy canh tổ chức các dịch vụ MQTT nào?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Xác thực, thu số đo, điều khiển, theo dõi keep_alive"
+        },
+        {
+          "id": "B",
+          "text": "Cấp nguồn USB, điều chế PWM, canh chỉnh anten, đổi IP"
+        },
+        {
+          "id": "C",
+          "text": "Nhận diện thẻ, quét QR, mở khóa, thanh toán"
+        },
+        {
+          "id": "D",
+          "text": "Thu hình ảnh, nén video, ghi NVR, chia VLAN"
+        }
+      ],
+      "correctChoiceId": "A",
+      "explanation": "Sơ đồ phân tách bốn nhóm dịch vụ và topic theo nhiệm vụ.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-05",
+          "unit": "slide",
+          "start": 7,
+          "end": 7
+        }
+      ]
+    },
+    {
+      "id": "chuong-05-cau-011",
+      "number": 11,
+      "topicId": "chuong-05-muc-02",
+      "type": "single_choice",
+      "difficulty": "van-dung",
+      "prompt": "Trình tự nào đúng khi một ESP32 mới tham gia hệ thống và gửi số đo theo mô hình thủy canh?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Thiết bị gửi tất cả số đo vào control topic trước khi nhận kết quả xác thực"
+        },
+        {
+          "id": "B",
+          "text": "Trình duyệt tự lấy tín hiệu analog từ ESP32 mà không dùng broker"
+        },
+        {
+          "id": "C",
+          "text": "Server gửi số đo cho ESP32 rồi thiết bị thay MySQL xử lý kết quả xác thực"
+        },
+        {
+          "id": "D",
+          "text": "Thiết bị gửi yêu cầu xác thực và nhận kết quả, sau đó publish số đo tới luồng collect để server tiếp nhận"
+        }
+      ],
+      "correctChoiceId": "D",
+      "explanation": "Luồng xác thực và luồng collect tách biệt. Server nhận telemetry qua broker để quản lý dữ liệu.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-05",
+          "unit": "slide",
+          "start": 7,
+          "end": 7
+        }
+      ]
+    },
+    {
+      "id": "chuong-05-cau-012",
+      "number": 12,
+      "topicId": "chuong-05-muc-02",
+      "type": "single_choice",
+      "difficulty": "van-dung",
+      "prompt": "Nhóm muốn hiện đồ thị, truy vấn lịch sử và bật bơm từ web. Bộ phận nào phụ trách ba chức năng giao diện đó?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Module pH truy vấn lịch sử và tạo trang HTML"
+        },
+        {
+          "id": "B",
+          "text": "Firmware đọc cảm biến thay toàn bộ giao diện"
+        },
+        {
+          "id": "C",
+          "text": "Web server app, dùng cơ sở dữ liệu cho lịch sử và dịch vụ điều khiển cho lệnh"
+        },
+        {
+          "id": "D",
+          "text": "MySQL ghi thẳng mức logic vào bơm"
+        }
+      ],
+      "correctChoiceId": "C",
+      "explanation": "Web app đảm nhiệm biểu diễn, quản lý dữ liệu và GUI điều khiển.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-05",
+          "unit": "slide",
+          "start": 7,
+          "end": 7
+        }
+      ]
+    },
+    {
+      "id": "chuong-05-cau-013",
+      "number": 13,
+      "topicId": "chuong-05-muc-02",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Điện thoại điều khiển rèm, đèn, bộ điều nhiệt và cửa garage theo sơ đồ thuộc dự án nào?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "P2. Smart Home"
+        },
+        {
+          "id": "B",
+          "text": "P1. Smart Agriculture"
+        },
+        {
+          "id": "C",
+          "text": "P5. Smart Transportation"
+        },
+        {
+          "id": "D",
+          "text": "P3. Smart Water Supply Monitoring"
+        }
+      ],
+      "correctChoiceId": "A",
+      "explanation": "Smart Home kết nối thiết bị gia dụng, an ninh và môi trường trong nhà.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-05",
+          "unit": "slide",
+          "start": 8,
+          "end": 10
+        }
+      ]
+    },
+    {
+      "id": "chuong-05-cau-014",
+      "number": 14,
+      "topicId": "chuong-05-muc-02",
+      "type": "single_choice",
+      "difficulty": "van-dung",
+      "prompt": "Trong hệ thống BKAV SmartHome minh họa, nhóm muốn ghi nhận khi cửa chuyển trạng thái và bật cảnh báo tại chỗ. Cặp thiết bị nào đúng theo vai trò?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Cảm biến khói và bộ gia nhiệt"
+        },
+        {
+          "id": "B",
+          "text": "Cảm biến chuyển động và đèn RGB của board Arduino"
+        },
+        {
+          "id": "C",
+          "text": "Cảm biến mở cửa và còi báo động"
+        },
+        {
+          "id": "D",
+          "text": "Camera IP và van cấp nước"
+        }
+      ],
+      "correctChoiceId": "C",
+      "explanation": "Cảm biến mở cửa tạo sự kiện trạng thái. Còi phát cảnh báo tại chỗ.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-05",
+          "unit": "slide",
+          "start": 10,
+          "end": 11
+        }
+      ]
+    },
+    {
+      "id": "chuong-05-cau-015",
+      "number": 15,
+      "topicId": "chuong-05-muc-02",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Trong hình thiết bị BKAV SmartHome, các cảm biến chuyển động, khói và môi trường gửi thông tin để hệ thống phối hợp qua khối nào?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Bộ gia nhiệt thủy canh"
+        },
+        {
+          "id": "B",
+          "text": "Thiết bị trung tâm"
+        },
+        {
+          "id": "C",
+          "text": "Bộ điều độ phát điện"
+        },
+        {
+          "id": "D",
+          "text": "Đầu đọc thanh toán NFC"
+        }
+      ],
+      "correctChoiceId": "B",
+      "explanation": "Thiết bị trung tâm điều phối các thành phần trong hệ thống nhà thông minh.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-05",
+          "unit": "slide",
+          "start": 11,
+          "end": 11
+        }
+      ]
+    },
+    {
+      "id": "chuong-05-cau-016",
+      "number": 16,
+      "topicId": "chuong-05-muc-03",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Cách ghép nào đúng với hai đề tài Smart Utilities trong bài giảng?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "P3 nhà thông minh, P4 cấp nước"
+        },
+        {
+          "id": "B",
+          "text": "P3 giám sát cấp nước, P4 giám sát phân phối điện năng"
+        },
+        {
+          "id": "C",
+          "text": "P3 kho thông minh, P4 điều khiển giao thông"
+        },
+        {
+          "id": "D",
+          "text": "P3 giám sát điện, P4 giám sát chất lượng không khí"
+        }
+      ],
+      "correctChoiceId": "B",
+      "explanation": "Slide liệt kê riêng P3 cho cấp nước và P4 cho điện.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-05",
+          "unit": "slide",
+          "start": 12,
+          "end": 13
+        }
+      ]
+    },
+    {
+      "id": "chuong-05-cau-017",
+      "number": 17,
+      "topicId": "chuong-05-muc-03",
+      "type": "single_choice",
+      "difficulty": "van-dung",
+      "prompt": "Hệ thống cấp nước cần tổng hợp số liệu tiêu thụ và cảnh báo khi dòng nước bất thường. Kiến trúc nào phù hợp với ví dụ?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Camera và bộ mã hóa video là hai nguồn duy nhất để đo lưu lượng"
+        },
+        {
+          "id": "B",
+          "text": "Đồng hồ nước hoặc lưu lượng kế nối gateway, nền tảng xử lý và dashboard"
+        },
+        {
+          "id": "C",
+          "text": "Nút bấm GPIO đóng mọi van mỗi khi có bản ghi mới"
+        },
+        {
+          "id": "D",
+          "text": "Cảm biến pH gửi dữ liệu tới trình duyệt mà bỏ khâu xử lý"
+        }
+      ],
+      "correctChoiceId": "B",
+      "explanation": "Hình nêu đồng hồ nước, lưu lượng kế, gateway và nền tảng cho trình bày, phân tích hoặc cảnh báo.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-05",
+          "unit": "slide",
+          "start": 13,
+          "end": 13
+        }
+      ]
+    },
+    {
+      "id": "chuong-05-cau-018",
+      "number": 18,
+      "topicId": "chuong-05-muc-03",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Sơ đồ smart grid trải qua những khâu nào của hệ thống điện?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Chỉ phát điện, không có liên kết đến phụ tải"
+        },
+        {
+          "id": "B",
+          "text": "Phát điện, truyền tải, phân phối và các đối tượng tiêu thụ"
+        },
+        {
+          "id": "C",
+          "text": "Cấp nước, đo pH, bơm và xử lý rác"
+        },
+        {
+          "id": "D",
+          "text": "Chỉ đèn trong nhà và bảng điều khiển cá nhân"
+        }
+      ],
+      "correctChoiceId": "B",
+      "explanation": "Hạ tầng IoT có thể phủ nhiều phần của lưới điện và hỗ trợ trao đổi dữ liệu xuyên suốt.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-05",
+          "unit": "slide",
+          "start": 14,
+          "end": 14
+        }
+      ]
+    },
+    {
+      "id": "chuong-05-cau-019",
+      "number": 19,
+      "topicId": "chuong-05-muc-03",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Quan sát sơ đồ giám sát nguồn phát. Khối nào tiếp nhận thông tin từ nhiều dạng nhà máy điện để hỗ trợ dự báo và theo dõi?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Tấm pin mặt trời"
+        },
+        {
+          "id": "B",
+          "text": "Trung tâm điều khiển"
+        },
+        {
+          "id": "C",
+          "text": "Công tắc từng ngôi nhà"
+        },
+        {
+          "id": "D",
+          "text": "Một tua-bin gió riêng lẻ"
+        }
+      ],
+      "correctChoiceId": "B",
+      "explanation": "Control center kết nối nhiều nguồn phát và hỗ trợ dự báo nhu cầu, phát điện hoặc giá điện.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-05",
+          "unit": "slide",
+          "start": 15,
+          "end": 15
+        }
+      ],
+      "image": {
+        "path": "images/chuong-05-slide-15.png",
+        "alt": "Sơ đồ trung tâm điều khiển giám sát nhiều nguồn phát điện",
+        "sourceRef": {
+          "sourceId": "chuong-05",
+          "unit": "slide",
+          "start": 15,
+          "end": 15
+        }
+      }
+    },
+    {
+      "id": "chuong-05-cau-020",
+      "number": 20,
+      "topicId": "chuong-05-muc-03",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Trong hình tích hợp tại cấp phân phối, AMI và DMS lần lượt gắn với chức năng nào?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Hạ tầng đo đếm tiên tiến và hệ thống quản lý phân phối"
+        },
+        {
+          "id": "B",
+          "text": "Cảm biến mưa và hệ thống đỗ xe"
+        },
+        {
+          "id": "C",
+          "text": "Mã hóa video và máy chủ tệp"
+        },
+        {
+          "id": "D",
+          "text": "Báo động cháy và đo độ pH"
+        }
+      ],
+      "correctChoiceId": "A",
+      "explanation": "AMI gắn với smart meter. DMS phục vụ quản lý lưới phân phối.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-05",
+          "unit": "slide",
+          "start": 16,
+          "end": 16
+        }
+      ]
+    },
+    {
+      "id": "chuong-05-cau-021",
+      "number": 21,
+      "topicId": "chuong-05-muc-03",
+      "type": "single_choice",
+      "difficulty": "van-dung",
+      "prompt": "Đơn vị vận tải cần quan sát phương tiện và tình trạng vận hành từ xa. Nhóm thành phần nào xuất hiện trong mô hình Smart Transportation?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Thẻ phòng, rèm, đèn ngủ và bộ điều nhiệt gia đình"
+        },
+        {
+          "id": "B",
+          "text": "Lưu lượng kế nước, nhà máy điện và ổ cắm gia dụng"
+        },
+        {
+          "id": "C",
+          "text": "Cảm biến hoặc thiết bị OBD, camera, gateway, nền tảng và dashboard"
+        },
+        {
+          "id": "D",
+          "text": "Đầu đo pH, bơm, quạt, van tưới và thư viện PWM"
+        }
+      ],
+      "correctChoiceId": "C",
+      "explanation": "Slide có thiết bị hiện trường, IoT gateway, dịch vụ cloud và báo cáo hoặc điều khiển từ xa.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-05",
+          "unit": "slide",
+          "start": 17,
+          "end": 18
+        }
+      ]
+    },
+    {
+      "id": "chuong-05-cau-022",
+      "number": 22,
+      "topicId": "chuong-05-muc-03",
+      "type": "single_choice",
+      "difficulty": "nhan-biet",
+      "prompt": "Nhóm đại lượng nào thuộc các số đo ô nhiễm trong trạm đo chất lượng không khí ở slide?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "pH, EC, TDS, mức nước và góc quay"
+        },
+        {
+          "id": "B",
+          "text": "NO₂, CO₂, CO, SO₂, O₃, NH₃ và PM2.5"
+        },
+        {
+          "id": "C",
+          "text": "Điện áp USB, tốc độ COM và duty cycle"
+        },
+        {
+          "id": "D",
+          "text": "Nguồn điện, bộ nhớ, vị trí cổng mạng và kích thước JSON"
+        }
+      ],
+      "correctChoiceId": "B",
+      "explanation": "Sơ đồ liệt kê sáu loại khí và bụi mịn PM2.5.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-05",
+          "unit": "slide",
+          "start": 19,
+          "end": 20
+        }
+      ]
+    },
+    {
+      "id": "chuong-05-cau-023",
+      "number": 23,
+      "topicId": "chuong-05-muc-03",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Quan sát hình trạm đo không khí. Chọn cách ghép đúng giữa GPS, mô-đun GSM 4G/Wi-Fi và server.",
+      "choices": [
+        {
+          "id": "A",
+          "text": "GPS đo PM2.5, mô-đun mạng định lượng khí, server cấp nguồn cho GPS"
+        },
+        {
+          "id": "B",
+          "text": "GPS làm cơ sở dữ liệu, mô-đun mạng vẽ đồ thị, server trực tiếp đo khí"
+        },
+        {
+          "id": "C",
+          "text": "GPS cung cấp vị trí, mô-đun truyền dữ liệu, server lưu và cung cấp dịch vụ web"
+        },
+        {
+          "id": "D",
+          "text": "GPS xuất cảnh báo bằng còi, mô-đun mạng điều khiển PWM, server chạy trên từng đầu đo"
+        }
+      ],
+      "correctChoiceId": "C",
+      "explanation": "Trạm gắn vị trí với phép đo và dùng kết nối mạng gửi dữ liệu. Máy chủ có database và webserver.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-05",
+          "unit": "slide",
+          "start": 20,
+          "end": 20
+        }
+      ],
+      "image": {
+        "path": "images/chuong-05-slide-20.png",
+        "alt": "Sơ đồ trạm đo chất lượng không khí, máy chủ và các bên giám sát",
+        "sourceRef": {
+          "sourceId": "chuong-05",
+          "unit": "slide",
+          "start": 20,
+          "end": 20
+        }
+      }
+    },
+    {
+      "id": "chuong-05-cau-024",
+      "number": 24,
+      "topicId": "chuong-05-muc-03",
+      "type": "single_choice",
+      "difficulty": "van-dung",
+      "prompt": "Hệ thống không khí đã ghi dữ liệu nhưng chỉ hiển thị bảng thô. Cần bổ sung gì để thực hiện các mục tiêu khác trong sơ đồ?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Giám sát và cảnh báo môi trường, đồng thời bổ sung phân tích dữ liệu khi cần"
+        },
+        {
+          "id": "B",
+          "text": "Chuyển mỗi bản ghi thành lệnh bật bơm"
+        },
+        {
+          "id": "C",
+          "text": "Bỏ trạm đo và dùng mỗi GPS để phát hiện khí"
+        },
+        {
+          "id": "D",
+          "text": "Chỉ tăng số cổng USB mà không xử lý dữ liệu"
+        }
+      ],
+      "correctChoiceId": "A",
+      "explanation": "Sơ đồ tách thu thập, giám sát và cảnh báo, cùng phân tích có thể dựa trên AI.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-05",
+          "unit": "slide",
+          "start": 20,
+          "end": 20
+        }
+      ]
+    },
+    {
+      "id": "chuong-05-cau-025",
+      "number": 25,
+      "topicId": "chuong-05-muc-03",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Cặp đề tài nào ghép đúng với yêu cầu ứng dụng?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Thu gom rác theo mức đầy → Smart Garbage Monitoring. Xác định chỗ trống → Smart Parking"
+        },
+        {
+          "id": "B",
+          "text": "Thu gom rác theo mức đầy → Smart Grid. Xác định chỗ trống → Smart Agriculture"
+        },
+        {
+          "id": "C",
+          "text": "Thu gom rác theo mức đầy → Smart Home. Xác định chỗ trống → Smart Water Supply"
+        },
+        {
+          "id": "D",
+          "text": "Thu gom rác theo mức đầy → Smart Parking. Xác định chỗ trống → Smart Health Monitoring"
+        }
+      ],
+      "correctChoiceId": "A",
+      "explanation": "Hai dự án lần lượt hỗ trợ quản lý thùng rác và giám sát chỗ đỗ xe.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-05",
+          "unit": "slide",
+          "start": 21,
+          "end": 21
+        }
+      ]
+    },
+    {
+      "id": "chuong-05-cau-026",
+      "number": 26,
+      "topicId": "chuong-05-muc-03",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Hai nhu cầu theo dõi dấu hiệu sức khỏe và sử dụng robot trong kho khớp với hai đề tài nào?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Smart Home và Smart Parking"
+        },
+        {
+          "id": "B",
+          "text": "Smart Air Monitoring và Smart Utilities"
+        },
+        {
+          "id": "C",
+          "text": "Smart Transportation và Smart Water Supply Monitoring"
+        },
+        {
+          "id": "D",
+          "text": "Smart Health Monitoring và Smart Robotic Warehouse"
+        }
+      ],
+      "correctChoiceId": "D",
+      "explanation": "Slide liệt kê cả giám sát sức khỏe và nhà kho thông minh có robot.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-05",
+          "unit": "slide",
+          "start": 21,
+          "end": 21
+        }
+      ]
+    },
+    {
+      "id": "chuong-05-cau-027",
+      "number": 27,
+      "topicId": "chuong-05-muc-03",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Nếu ý tưởng IoT khác các đề tài liệt kê, slide cho phép cách nào?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Buộc đổi sang Smart Home mới được xây dựng"
+        },
+        {
+          "id": "B",
+          "text": "Nhóm tự đề xuất ứng dụng khác và xác định bài toán cụ thể"
+        },
+        {
+          "id": "C",
+          "text": "Chỉ được nêu ý tưởng và không làm báo cáo"
+        },
+        {
+          "id": "D",
+          "text": "Chỉ đổi tên một dự án có sẵn rồi bỏ bước phân tích"
+        }
+      ],
+      "correctChoiceId": "B",
+      "explanation": "Mục cuối cho phép tự đề xuất đề tài. Quy trình dự án vẫn áp dụng.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-05",
+          "unit": "slide",
+          "start": 21,
+          "end": 21
+        }
+      ]
+    },
+    {
+      "id": "chuong-05-cau-028",
+      "number": 28,
+      "topicId": "chuong-05-muc-04",
+      "type": "single_choice",
+      "difficulty": "van-dung",
+      "prompt": "Một kho có nhiều cửa cuốn, giá kệ kim loại và Wi-Fi không phủ ổn định. Yêu cầu nào đầy đủ nhất cho hệ thống giám sát?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Chỉ tăng tần suất Wi-Fi để làm lịch bốc dỡ"
+        },
+        {
+          "id": "B",
+          "text": "Chỉ xem camera và bỏ trạng thái cửa"
+        },
+        {
+          "id": "C",
+          "text": "Mỗi cửa ghi riêng, không có theo dõi tập trung hay phân loại sự kiện"
+        },
+        {
+          "id": "D",
+          "text": "Quản lý nhiều cửa, phân biệt mở hợp lệ và bất thường, truyền ổn định, tập trung giám sát"
+        }
+      ],
+      "correctChoiceId": "D",
+      "explanation": "Tài liệu đặt đồng thời yêu cầu về sự kiện, kết nối ổn định và phòng điều khiển tập trung.",
+      "sourceRefs": [
+        {
+          "sourceId": "huong-dan-de-tai",
+          "unit": "page",
+          "start": 1,
+          "end": 1
+        }
+      ]
+    },
+    {
+      "id": "chuong-05-cau-029",
+      "number": 29,
+      "topicId": "chuong-05-muc-04",
+      "type": "single_choice",
+      "difficulty": "van-dung",
+      "prompt": "Cửa cuốn có độ rơ và xe nâng thường đi qua. Cấu hình cảm biến cửa nào khớp ví dụ thiết kế?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Cảm biến ánh sáng trong phòng điều khiển, không có đầu đo ở cửa"
+        },
+        {
+          "id": "B",
+          "text": "Công tắc trong nhà không bảo vệ bụi nước và khoảng nhận rất ngắn"
+        },
+        {
+          "id": "C",
+          "text": "Nút nhấn nhựa rời đặt giữa đường xe nâng"
+        },
+        {
+          "id": "D",
+          "text": "Cảm biến từ công nghiệp vỏ chịu lực, IP67, khoảng hoạt động 5–7 cm, lắp cố định phù hợp ở nền và đáy cửa"
+        }
+      ],
+      "correctChoiceId": "D",
+      "explanation": "Ví dụ chọn công tắc từ chịu môi trường kho. Nam châm gắn phần đáy cửa, phần công tắc cố định xuống nền.",
+      "sourceRefs": [
+        {
+          "sourceId": "huong-dan-de-tai",
+          "unit": "page",
+          "start": 1,
+          "end": 1
+        },
+        {
+          "sourceId": "huong-dan-de-tai",
+          "unit": "page",
+          "start": 3,
+          "end": 3
+        }
+      ]
+    },
+    {
+      "id": "chuong-05-cau-030",
+      "number": 30,
+      "topicId": "chuong-05-muc-04",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Thiết bị nào được đề xuất để bảo vệ vùng cửa, thay cho PIR dễ gây báo sai trong tình huống tài liệu mô tả?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Đồng hồ nước"
+        },
+        {
+          "id": "B",
+          "text": "Thiết bị đeo theo dõi ECG"
+        },
+        {
+          "id": "C",
+          "text": "Cảm biến EC của dung dịch"
+        },
+        {
+          "id": "D",
+          "text": "Hàng rào tia hồng ngoại photoelectric beam"
+        }
+      ],
+      "correctChoiceId": "D",
+      "explanation": "Tài liệu đề xuất đặt hàng rào tia hồng ngoại dọc mép cửa.",
+      "sourceRefs": [
+        {
+          "sourceId": "huong-dan-de-tai",
+          "unit": "page",
+          "start": 1,
+          "end": 1
+        }
+      ]
+    },
+    {
+      "id": "chuong-05-cau-031",
+      "number": 31,
+      "topicId": "chuong-05-muc-04",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "NVR và máy chủ Edge AI phục vụ vai trò nào trong thiết kế kho?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "NVR ghi hình, máy chủ Edge AI hỗ trợ xử lý hình ảnh tập trung"
+        },
+        {
+          "id": "B",
+          "text": "NVR làm mạch báo cháy, Edge AI thay VLAN"
+        },
+        {
+          "id": "C",
+          "text": "NVR là cảm biến từ, Edge AI cấp điện cho mọi camera"
+        },
+        {
+          "id": "D",
+          "text": "NVR ghi pH, Edge AI chạy cơ sở dữ liệu của mỗi nút đo"
+        }
+      ],
+      "correctChoiceId": "A",
+      "explanation": "Thiết kế dùng NVR phối hợp máy chủ xử lý hình ảnh để tập trung hóa xử lý và lưu trữ.",
+      "sourceRefs": [
+        {
+          "sourceId": "huong-dan-de-tai",
+          "unit": "page",
+          "start": 1,
+          "end": 1
+        }
+      ]
+    },
+    {
+      "id": "chuong-05-cau-032",
+      "number": 32,
+      "topicId": "chuong-05-muc-04",
+      "type": "single_choice",
+      "difficulty": "van-dung",
+      "prompt": "Chọn tuyến kết nối đúng theo phần thuyết minh dự án cho cảm biến cửa và camera.",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Cảm biến cửa vào NVR bằng HDMI, camera gửi video qua RFID"
+        },
+        {
+          "id": "B",
+          "text": "Cảm biến gửi trạng thái qua LoRa đến gateway, camera IP nối Cat6 đến switch PoE"
+        },
+        {
+          "id": "C",
+          "text": "Cả hai chỉ dùng Wi-Fi dân dụng và không đi qua gateway hoặc switch"
+        },
+        {
+          "id": "D",
+          "text": "Cảm biến truyền video qua NFC, camera đo cửa qua LoRa"
+        }
+      ],
+      "correctChoiceId": "B",
+      "explanation": "Đường cảm biến và đường hình ảnh dùng công nghệ phù hợp với hai loại tải. PoE mang nguồn và dữ liệu camera trên cáp.",
+      "sourceRefs": [
+        {
+          "sourceId": "huong-dan-de-tai",
+          "unit": "page",
+          "start": 1,
+          "end": 3
+        }
+      ]
+    },
+    {
+      "id": "chuong-05-cau-033",
+      "number": 33,
+      "topicId": "chuong-05-muc-04",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Tài liệu đề xuất dùng cáp Cat6 FTP và switch PoE cho camera IP. Hai lựa chọn hỗ trợ điều gì?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Cáp chỉ cấp nguồn, PoE chỉ định vị GPS"
+        },
+        {
+          "id": "B",
+          "text": "Cáp phân quyền WMS, PoE xác minh gói firmware"
+        },
+        {
+          "id": "C",
+          "text": "Cáp có che chắn hỗ trợ giảm nhiễu, PoE truyền nguồn và dữ liệu trên kết nối Ethernet"
+        },
+        {
+          "id": "D",
+          "text": "Cáp phát LoRa ở 923 MHz, PoE giải mã video trực tiếp"
+        }
+      ],
+      "correctChoiceId": "C",
+      "explanation": "Cat6 FTP phù hợp môi trường nhiễu của kho. PoE cấp nguồn camera qua hạ tầng Ethernet.",
+      "sourceRefs": [
+        {
+          "sourceId": "huong-dan-de-tai",
+          "unit": "page",
+          "start": 1,
+          "end": 1
+        },
+        {
+          "sourceId": "huong-dan-de-tai",
+          "unit": "page",
+          "start": 3,
+          "end": 3
+        }
+      ]
+    },
+    {
+      "id": "chuong-05-cau-034",
+      "number": 34,
+      "topicId": "chuong-05-muc-04",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Trong thiết kế kho ở tài liệu, tần số minh họa cho đường cảm biến cửa tới gateway và loại cáp camera tới switch là gì?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "LoRa 923 MHz và Cat6"
+        },
+        {
+          "id": "B",
+          "text": "GSM 900 MHz và cáp âm thanh"
+        },
+        {
+          "id": "C",
+          "text": "NFC 13,56 MHz và HDMI"
+        },
+        {
+          "id": "D",
+          "text": "Bluetooth 2,4 GHz và USB"
+        }
+      ],
+      "correctChoiceId": "A",
+      "explanation": "Đây là thông số riêng của kịch bản. Thuyết minh tách đường LoRa của cảm biến và đường Ethernet của camera.",
+      "sourceRefs": [
+        {
+          "sourceId": "huong-dan-de-tai",
+          "unit": "page",
+          "start": 2,
+          "end": 2
+        }
+      ]
+    },
+    {
+      "id": "chuong-05-cau-035",
+      "number": 35,
+      "topicId": "chuong-05-muc-04",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Trong phần thuyết minh, chặng từ gateway hoặc dịch vụ thu nhận tới máy chủ nội bộ dùng gì để bảo vệ bản tin MQTT?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "MQTT dạng rõ trên Internet công cộng"
+        },
+        {
+          "id": "B",
+          "text": "PoE để thay toàn bộ mã hóa và xác thực"
+        },
+        {
+          "id": "C",
+          "text": "MQTT over TLS"
+        },
+        {
+          "id": "D",
+          "text": "Chỉ đổi chủ đề JSON thành XML"
+        }
+      ],
+      "correctChoiceId": "C",
+      "explanation": "TLS bảo vệ chặng truyền MQTT. Liên kết cảm biến vô tuyến tới gateway được mô tả riêng là LoRa.",
+      "sourceRefs": [
+        {
+          "sourceId": "huong-dan-de-tai",
+          "unit": "page",
+          "start": 2,
+          "end": 3
+        }
+      ]
+    },
+    {
+      "id": "chuong-05-cau-036",
+      "number": 36,
+      "topicId": "chuong-05-muc-04",
+      "type": "single_choice",
+      "difficulty": "van-dung",
+      "prompt": "Vì sao tách VLAN an ninh IoT khỏi VLAN WMS và mạng văn phòng?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Giới hạn luồng truy cập giữa các vùng và giảm nguy cơ ảnh hưởng chéo"
+        },
+        {
+          "id": "B",
+          "text": "Để cảm biến từ đọc được dữ liệu nhân sự"
+        },
+        {
+          "id": "C",
+          "text": "Làm cho mọi ứng dụng tự có quyền quản trị camera"
+        },
+        {
+          "id": "D",
+          "text": "Dùng VLAN thay nhật ký và xác thực thiết bị"
+        }
+      ],
+      "correctChoiceId": "A",
+      "explanation": "Phân vùng hỗ trợ cô lập các hệ thống. Các luồng tích hợp cần được cho phép theo chức năng.",
+      "sourceRefs": [
+        {
+          "sourceId": "huong-dan-de-tai",
+          "unit": "page",
+          "start": 2,
+          "end": 2
+        }
+      ]
+    },
+    {
+      "id": "chuong-05-cau-037",
+      "number": 37,
+      "topicId": "chuong-05-muc-04",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Hai việc nào thuộc bước triển khai hạ tầng LoRaWAN theo tình huống?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Đưa từng camera vào thư mục templates rồi chạy Flask"
+        },
+        {
+          "id": "B",
+          "text": "Đặt gateway tại vị trí phù hợp và provision cảm biến trên network server"
+        },
+        {
+          "id": "C",
+          "text": "Gán mọi cảm biến chung một định danh bất kể vị trí"
+        },
+        {
+          "id": "D",
+          "text": "Dùng bo Arduino làm switch PoE cho cả kho"
+        }
+      ],
+      "correctChoiceId": "B",
+      "explanation": "Tài liệu đặt gateway ở trung tâm trần kho và khai báo các nút vào network server.",
+      "sourceRefs": [
+        {
+          "sourceId": "huong-dan-de-tai",
+          "unit": "page",
+          "start": 3,
+          "end": 3
+        }
+      ]
+    },
+    {
+      "id": "chuong-05-cau-038",
+      "number": 38,
+      "topicId": "chuong-05-muc-04",
+      "type": "single_choice",
+      "difficulty": "van-dung",
+      "prompt": "Khi broker nhận sự kiện cửa số 3 mở trái phép, cách tích hợp VMS nào khớp ví dụ?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Hiển thị mọi camera ở mọi sự kiện mà không xác định cửa"
+        },
+        {
+          "id": "B",
+          "text": "Chỉ lưu tốc độ đường truyền và bỏ sự kiện cửa"
+        },
+        {
+          "id": "C",
+          "text": "Đóng tất cả camera để giảm băng thông đúng lúc cần kiểm tra"
+        },
+        {
+          "id": "D",
+          "text": "Liên kết sự kiện cửa 3 với camera 3 để VMS đưa hình tương ứng lên màn hình"
+        }
+      ],
+      "correctChoiceId": "D",
+      "explanation": "Topic hoặc dữ liệu sự kiện xác định cửa. VMS dùng thông tin đó để chọn đúng luồng camera.",
+      "sourceRefs": [
+        {
+          "sourceId": "huong-dan-de-tai",
+          "unit": "page",
+          "start": 3,
+          "end": 3
+        }
+      ]
+    },
+    {
+      "id": "chuong-05-cau-039",
+      "number": 39,
+      "topicId": "chuong-05-muc-04",
+      "type": "single_choice",
+      "difficulty": "van-dung",
+      "prompt": "Khi cảm biến cửa đã gửi đúng sự kiện nhưng phòng trực không thấy hình tương ứng, nên kiểm tra bước nào của luồng tích hợp trước?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Ánh xạ định danh cửa hoặc topic sang đúng camera trong VMS"
+        },
+        {
+          "id": "B",
+          "text": "Hiệu chuẩn lại cảm biến pH của trạm thủy canh"
+        },
+        {
+          "id": "C",
+          "text": "Thay khóa cửa bằng điều khiển PWM"
+        },
+        {
+          "id": "D",
+          "text": "Đổi toàn bộ cửa sang Bypass ngay trong ca"
+        }
+      ],
+      "correctChoiceId": "A",
+      "explanation": "Khi sự kiện đã đến broker, cần kiểm tra khâu từ sự kiện đến việc chọn luồng camera.",
+      "sourceRefs": [
+        {
+          "sourceId": "huong-dan-de-tai",
+          "unit": "page",
+          "start": 2,
+          "end": 3
+        }
+      ]
+    },
+    {
+      "id": "chuong-05-cau-040",
+      "number": 40,
+      "topicId": "chuong-05-muc-04",
+      "type": "single_choice",
+      "difficulty": "van-dung",
+      "prompt": "Cửa số 2 có lịch nhập hàng và đang trong khung Bypass. Khi mở hợp lệ, hệ thống nên làm gì theo mô phỏng?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Kích còi và cảnh báo đỏ như đột nhập ở mọi lần mở"
+        },
+        {
+          "id": "B",
+          "text": "Chuyển camera sang cửa số 8 và xóa trạng thái cửa 2"
+        },
+        {
+          "id": "C",
+          "text": "Bỏ ghi nhận trạng thái và tắt mọi cửa trong ca"
+        },
+        {
+          "id": "D",
+          "text": "Ghi trạng thái đang bốc dỡ, không kích còi báo động cho lần mở hợp lệ"
+        }
+      ],
+      "correctChoiceId": "D",
+      "explanation": "Bypass theo thời gian cho phép hoạt động hợp lệ. Dashboard vẫn cập nhật trạng thái.",
+      "sourceRefs": [
+        {
+          "sourceId": "huong-dan-de-tai",
+          "unit": "page",
+          "start": 3,
+          "end": 4
+        }
+      ]
+    },
+    {
+      "id": "chuong-05-cau-041",
+      "number": 41,
+      "topicId": "chuong-05-muc-04",
+      "type": "single_choice",
+      "difficulty": "van-dung",
+      "prompt": "Cửa đang Armed, không có lịch bốc dỡ và bất ngờ báo mở. Chuỗi phản ứng nào khớp tài liệu?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Chuyển tất cả cửa sang Bypass và xóa dữ liệu"
+        },
+        {
+          "id": "B",
+          "text": "Gắn nhãn đang bốc dỡ và tắt toàn bộ cảnh báo"
+        },
+        {
+          "id": "C",
+          "text": "Chỉ cập nhật tệp CSS sau khi hết ca"
+        },
+        {
+          "id": "D",
+          "text": "Kích hoạt cảnh báo, hiển thị camera tương ứng và ghi thời điểm vào audit trail"
+        }
+      ],
+      "correctChoiceId": "D",
+      "explanation": "Hệ thống phản hồi tại cửa và phòng trực, đồng thời lưu dấu vết phục vụ báo cáo.",
+      "sourceRefs": [
+        {
+          "sourceId": "huong-dan-de-tai",
+          "unit": "page",
+          "start": 3,
+          "end": 4
+        }
+      ]
+    },
+    {
+      "id": "chuong-05-cau-042",
+      "number": 42,
+      "topicId": "chuong-05-muc-04",
+      "type": "single_choice",
+      "difficulty": "van-dung",
+      "prompt": "Để demo chứng minh hệ thống phân biệt được mở hợp lệ và đột nhập, nên trình bày hai trường hợp nào?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Hai cửa luôn đóng trong suốt demo"
+        },
+        {
+          "id": "B",
+          "text": "Hai cửa cùng có lịch Bypass và không quan sát cảnh báo"
+        },
+        {
+          "id": "C",
+          "text": "Một cửa có lịch trong khung cho phép và một cửa Armed không có lịch, rồi đối chiếu dashboard và cảnh báo"
+        },
+        {
+          "id": "D",
+          "text": "Hai camera phát lại video bất kỳ, không liên kết trạng thái cửa"
+        }
+      ],
+      "correctChoiceId": "C",
+      "explanation": "Hai kịch bản trái trạng thái cho thấy quy tắc lịch và phản ứng cảnh báo hoạt động đúng.",
+      "sourceRefs": [
+        {
+          "sourceId": "huong-dan-de-tai",
+          "unit": "page",
+          "start": 3,
+          "end": 4
+        }
+      ]
+    },
+    {
+      "id": "chuong-05-cau-043",
+      "number": 43,
+      "topicId": "chuong-05-muc-04",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Theo quy trình ví dụ, WMS hỗ trợ hệ thống an ninh tại thời điểm giao ca bằng dữ liệu gì?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Nồng độ khí PM2.5 từ trạm môi trường"
+        },
+        {
+          "id": "B",
+          "text": "Tần số PWM của đèn báo cho mọi cửa"
+        },
+        {
+          "id": "C",
+          "text": "Video trực tiếp thay toàn bộ lịch vận hành"
+        },
+        {
+          "id": "D",
+          "text": "Lịch xe và kế hoạch bốc dỡ theo cửa, dùng để thiết lập khung Bypass hoặc Armed"
+        }
+      ],
+      "correctChoiceId": "D",
+      "explanation": "Dữ liệu lịch cho phép phân loại sự kiện mở cửa theo khung giờ và cửa cụ thể.",
+      "sourceRefs": [
+        {
+          "sourceId": "huong-dan-de-tai",
+          "unit": "page",
+          "start": 3,
+          "end": 3
+        }
+      ]
+    }
+  ]
+}

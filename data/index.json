@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "1.0.0",
+  "language": "vi-VN",
+  "course": {
+    "code": "IT4735",
+    "title": "Internet of Things"
+  },
+  "chapterCount": 5,
+  "questionCount": 244,
+  "imageQuestionCount": 20,
+  "chapters": [
+    {
+      "id": "chuong-01",
+      "number": 1,
+      "title": "Tổng quan về IoT",
+      "file": "chuong-01.json",
+      "questionCount": 44,
+      "imageQuestionCount": 4
+    },
+    {
+      "id": "chuong-02",
+      "number": 2,
+      "title": "Hệ thống IoT và các công nghệ",
+      "file": "chuong-02.json",
+      "questionCount": 52,
+      "imageQuestionCount": 4
+    },
+    {
+      "id": "chuong-03",
+      "number": 3,
+      "title": "Lập trình IoT",
+      "file": "chuong-03.json",
+      "questionCount": 69,
+      "imageQuestionCount": 5
+    },
+    {
+      "id": "chuong-04",
+      "number": 4,
+      "title": "An toàn và Bảo mật IoT",
+      "file": "chuong-04.json",
+      "questionCount": 36,
+      "imageQuestionCount": 4
+    },
+    {
+      "id": "chuong-05",
+      "number": 5,
+      "title": "Xây dựng ứng dụng IoT",
+      "file": "chuong-05.json",
+      "questionCount": 43,
+      "imageQuestionCount": 3
+    }
+  ],
+  "reviewSets": [
+    {
+      "id": "ontap",
+      "title": "Đề tổng hợp 39 trang",
+      "file": "ontap.json",
+      "questionCount": 240,
+      "pageCount": 39,
+      "imageQuestionCount": 0,
+      "answerKey": "suggested"
+    }
+  ],
+  "totalQuestionCount": 484
+}

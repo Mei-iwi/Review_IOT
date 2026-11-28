@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="vi">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#153f6b">
+  <title>Ôn tập IoT</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./app.js" defer></script>
+</head>
+
+<body>
+  <header class="app-header">
+    <div class="wrap header-inner">
+      <button type="button" class="brand" id="home" aria-label="Về bộ câu hỏi IoT">
+        <span class="brand-mark" aria-hidden="true">
+          <span>IoT</span>
+          <!-- Satellite antenna artwork from Microsoft Fluent Emoji, MIT. -->
+          <img id="brand-logo"
+            src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Satellite%20antenna/3D/satellite_antenna_3d.png"
+            alt="" width="29" height="29" decoding="async" referrerpolicy="no-referrer" hidden>
+        </span>
+        <span>Ôn tập IoT</span>
+      </button>
+      <span class="owner">Mai Nhật Cường</span>
+    </div>
+  </header>
+  <main class="wrap main" id="app" aria-busy="true">
+    <p class="notice">Đang tải bộ câu hỏi…</p>
+  </main>
+  <div class="sr-only" id="announcement" role="status" aria-live="polite"></div>
+  <dialog id="confirm" aria-labelledby="confirm-title" aria-describedby="confirm-text">
+    <form method="dialog">
+      <h2 id="confirm-title"></h2>
+      <p id="confirm-text"></p>
+      <div class="dialog-actions">
+        <button class="button secondary" value="cancel" autofocus>Tiếp tục làm</button>
+        <button class="button primary" id="confirm-action" value="accept">Xác nhận</button>
+      </div>
+    </form>
+  </dialog>
+</body>
+
+</html>

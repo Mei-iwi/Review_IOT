@@ -1,0 +1,1658 @@
+{
+  "schemaVersion": "1.0.0",
+  "language": "vi-VN",
+  "courseCode": "IT4735",
+  "chapter": {
+    "id": "chuong-01",
+    "number": 1,
+    "title": "Tổng quan về IoT"
+  },
+  "sources": [
+    {
+      "id": "chuong-01",
+      "type": "pptx",
+      "file": "1. Tổng quan về IoT.pptx",
+      "slideCount": 43
+    }
+  ],
+  "topics": [
+    {
+      "id": "chuong-01-muc-01",
+      "title": "Khái niệm, yêu cầu và quá trình phát triển"
+    },
+    {
+      "id": "chuong-01-muc-02",
+      "title": "Kiến trúc và công nghệ IoT"
+    },
+    {
+      "id": "chuong-01-muc-03",
+      "title": "Ứng dụng và thách thức"
+    }
+  ],
+  "questions": [
+    {
+      "id": "chuong-01-cau-001",
+      "number": 1,
+      "topicId": "chuong-01-muc-01",
+      "type": "single_choice",
+      "difficulty": "nhan-biet",
+      "prompt": "Trong mô hình IoT, thành phần nào thu nhận nhiệt độ, chuyển động hoặc các đại lượng khác từ môi trường?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Cảm biến"
+        },
+        {
+          "id": "B",
+          "text": "Định danh"
+        },
+        {
+          "id": "C",
+          "text": "Phần mềm phân tích"
+        },
+        {
+          "id": "D",
+          "text": "Nền tảng đám mây"
+        }
+      ],
+      "correctChoiceId": "A",
+      "explanation": "Cảm biến chuyển đại lượng quan sát được thành dữ liệu để hệ thống xử lý.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-01",
+          "unit": "slide",
+          "start": 5,
+          "end": 5
+        }
+      ]
+    },
+    {
+      "id": "chuong-01-cau-002",
+      "number": 2,
+      "topicId": "chuong-01-muc-01",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Một hệ thống nhận số đo giống nhau từ nhiều thiết bị. Thành phần nào giúp biết mỗi số đo do thiết bị nào gửi?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Kênh truyền dùng chung"
+        },
+        {
+          "id": "B",
+          "text": "Phần mềm trực quan hóa"
+        },
+        {
+          "id": "C",
+          "text": "Định danh nguồn dữ liệu"
+        },
+        {
+          "id": "D",
+          "text": "Cơ cấu chấp hành"
+        }
+      ],
+      "correctChoiceId": "C",
+      "explanation": "Định danh gắn bản ghi với cảm biến, thiết bị thu thập hoặc bộ điều khiển tương ứng.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-01",
+          "unit": "slide",
+          "start": 5,
+          "end": 5
+        }
+      ]
+    },
+    {
+      "id": "chuong-01-cau-003",
+      "number": 3,
+      "topicId": "chuong-01-muc-01",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Cặp chức năng nào mô tả đúng vai trò của phần mềm và kết nối Internet trong định nghĩa IoT?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Phần mềm định vị cảm biến, kết nối Internet sinh số đo"
+        },
+        {
+          "id": "B",
+          "text": "Phần mềm cấp nguồn, kết nối Internet phân loại đối tượng"
+        },
+        {
+          "id": "C",
+          "text": "Phần mềm truyền tín hiệu RF, kết nối Internet thay định danh"
+        },
+        {
+          "id": "D",
+          "text": "Phần mềm phân tích dữ liệu, kết nối Internet hỗ trợ giao tiếp truyền thông"
+        }
+      ],
+      "correctChoiceId": "D",
+      "explanation": "Phần mềm tạo giá trị từ dữ liệu. Kết nối cho phép các thành phần trao đổi dữ liệu.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-01",
+          "unit": "slide",
+          "start": 5,
+          "end": 5
+        }
+      ]
+    },
+    {
+      "id": "chuong-01-cau-004",
+      "number": 4,
+      "topicId": "chuong-01-muc-01",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Những đối tượng nào có thể trở thành “things” trong hệ thống IoT khi có cơ chế thu thập và kết nối phù hợp?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Chỉ xe và tòa nhà có sẵn máy chủ riêng"
+        },
+        {
+          "id": "B",
+          "text": "Chỉ máy tính và điện thoại kết nối bằng cáp"
+        },
+        {
+          "id": "C",
+          "text": "Chỉ thiết bị gia dụng có màn hình và hệ điều hành"
+        },
+        {
+          "id": "D",
+          "text": "Thiết bị gia dụng, xe, tòa nhà, con người, động vật và cây trồng"
+        }
+      ],
+      "correctChoiceId": "D",
+      "explanation": "Đối tượng IoT có thể rất đa dạng. Chuẩn và quy trình giúp kết nối và trao đổi dữ liệu.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-01",
+          "unit": "slide",
+          "start": 6,
+          "end": 6
+        }
+      ]
+    },
+    {
+      "id": "chuong-01-cau-005",
+      "number": 5,
+      "topicId": "chuong-01-muc-01",
+      "type": "single_choice",
+      "difficulty": "nhan-biet",
+      "prompt": "Theo mô hình IoE của Cisco trong bài giảng, tập hợp thành phần nào đầy đủ?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Process, Software, Internet, Identifiers"
+        },
+        {
+          "id": "B",
+          "text": "People, Data, Protocol, Cloud"
+        },
+        {
+          "id": "C",
+          "text": "People, Data, Process, Things"
+        },
+        {
+          "id": "D",
+          "text": "Devices, Cloud, Sensors, Applications"
+        }
+      ],
+      "correctChoiceId": "C",
+      "explanation": "IoE kết hợp con người, dữ liệu, quy trình và các đối tượng kết nối.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-01",
+          "unit": "slide",
+          "start": 7,
+          "end": 7
+        }
+      ]
+    },
+    {
+      "id": "chuong-01-cau-006",
+      "number": 6,
+      "topicId": "chuong-01-muc-01",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Trong IoE, chức năng chuyển dữ liệu tới đúng người hoặc máy vào đúng thời điểm thuộc thành phần nào?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "People"
+        },
+        {
+          "id": "B",
+          "text": "Things"
+        },
+        {
+          "id": "C",
+          "text": "Process"
+        },
+        {
+          "id": "D",
+          "text": "Data"
+        }
+      ],
+      "correctChoiceId": "C",
+      "explanation": "Process tổ chức việc phân phối. Data gắn với xử lý dữ liệu để ra quyết định.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-01",
+          "unit": "slide",
+          "start": 7,
+          "end": 7
+        }
+      ]
+    },
+    {
+      "id": "chuong-01-cau-007",
+      "number": 7,
+      "topicId": "chuong-01-muc-01",
+      "type": "single_choice",
+      "difficulty": "van-dung",
+      "prompt": "Một thiết bị đeo đo nhịp tim. Hệ thống phân tích bất thường rồi gửi cảnh báo cho bác sĩ trực. Việc đánh giá bất thường và việc chuyển cảnh báo lần lượt minh họa cho thành phần nào của IoE?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "People và Data"
+        },
+        {
+          "id": "B",
+          "text": "Process và Things"
+        },
+        {
+          "id": "C",
+          "text": "Things và People"
+        },
+        {
+          "id": "D",
+          "text": "Data và Process"
+        }
+      ],
+      "correctChoiceId": "D",
+      "explanation": "Phân tích tạo thông tin phục vụ quyết định. Quy trình định tuyến cảnh báo tới người cần nhận.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-01",
+          "unit": "slide",
+          "start": 7,
+          "end": 7
+        }
+      ]
+    },
+    {
+      "id": "chuong-01-cau-008",
+      "number": 8,
+      "topicId": "chuong-01-muc-01",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Quan sát hình. Sau khi “things” có địa chỉ riêng và thực hiện đo hoặc tác động, tầng mạng trong sơ đồ bổ sung khả năng nào?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Cấp địa chỉ vật lý cho thiết bị"
+        },
+        {
+          "id": "B",
+          "text": "Đo nhiệt độ trực tiếp tại mọi nút"
+        },
+        {
+          "id": "C",
+          "text": "Giao tiếp giữa các thành phần"
+        },
+        {
+          "id": "D",
+          "text": "Hiển thị và điều khiển trên đồng hồ"
+        }
+      ],
+      "correctChoiceId": "C",
+      "explanation": "Khả năng giao tiếp là bước 3, nối lớp đối tượng với lớp thông báo và điều khiển.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-01",
+          "unit": "slide",
+          "start": 8,
+          "end": 8
+        }
+      ],
+      "image": {
+        "path": "images/chuong-01-slide-08.png",
+        "alt": "Sơ đồ yêu cầu cơ bản của một giải pháp IoT",
+        "sourceRef": {
+          "sourceId": "chuong-01",
+          "unit": "slide",
+          "start": 8,
+          "end": 8
+        }
+      }
+    },
+    {
+      "id": "chuong-01-cau-009",
+      "number": 9,
+      "topicId": "chuong-01-muc-01",
+      "type": "single_choice",
+      "difficulty": "van-dung",
+      "prompt": "Cảm biến đã có địa chỉ, đo được và truyền dữ liệu đến máy chủ. Người dùng cần nhận cảnh báo vượt ngưỡng và điều khiển từ xa. Hệ thống cần bổ sung khối nào?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Địa chỉ duy nhất"
+        },
+        {
+          "id": "B",
+          "text": "Khả năng giao tiếp giữa hai nút"
+        },
+        {
+          "id": "C",
+          "text": "Thông báo và điều khiển"
+        },
+        {
+          "id": "D",
+          "text": "Cảm biến và chấp hành"
+        }
+      ],
+      "correctChoiceId": "C",
+      "explanation": "Thông báo và điều khiển biến dữ liệu đã truyền thành cảnh báo và hành động cho người dùng.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-01",
+          "unit": "slide",
+          "start": 8,
+          "end": 8
+        }
+      ]
+    },
+    {
+      "id": "chuong-01-cau-010",
+      "number": 10,
+      "topicId": "chuong-01-muc-01",
+      "type": "single_choice",
+      "difficulty": "nhan-biet",
+      "prompt": "Chuỗi tiến hóa trong hình của bài giảng đi từ Internet nội dung, qua dịch vụ và con người, rồi đến giai đoạn nào?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Internet of Things"
+        },
+        {
+          "id": "B",
+          "text": "Internet of People"
+        },
+        {
+          "id": "C",
+          "text": "Mạng điện thoại trước Internet"
+        },
+        {
+          "id": "D",
+          "text": "Internet of Services"
+        }
+      ],
+      "correctChoiceId": "A",
+      "explanation": "IoT tiếp nối các giai đoạn nội dung, dịch vụ và con người với trao đổi giữa các thiết bị.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-01",
+          "unit": "slide",
+          "start": 9,
+          "end": 9
+        }
+      ]
+    },
+    {
+      "id": "chuong-01-cau-011",
+      "number": 11,
+      "topicId": "chuong-01-muc-01",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Sự chuyển dịch từ Internet of People sang Internet of Things được mô tả như thế nào?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Mở rộng kết nối từ người với người sang các đối tượng, tận dụng hạ tầng đã có"
+        },
+        {
+          "id": "B",
+          "text": "Thay mạng thiết bị bằng mạng chỉ phục vụ người dùng"
+        },
+        {
+          "id": "C",
+          "text": "Chuyển toàn bộ hệ thống sang kết nối ngoại tuyến"
+        },
+        {
+          "id": "D",
+          "text": "Chuẩn hóa mọi đối tượng thành cùng một loại cảm biến"
+        }
+      ],
+      "correctChoiceId": "A",
+      "explanation": "IoT tận dụng hạ tầng mạng và có thể kết nối tài nguyên, thiết bị, mạng không đồng nhất.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-01",
+          "unit": "slide",
+          "start": 10,
+          "end": 12
+        }
+      ]
+    },
+    {
+      "id": "chuong-01-cau-012",
+      "number": 12,
+      "topicId": "chuong-01-muc-01",
+      "type": "single_choice",
+      "difficulty": "van-dung",
+      "prompt": "Nhiều cảm biến chuyển động và một cảm biến ECG cùng trao đổi dữ liệu qua Internet. Đặc điểm nào cần tính đến khi tích hợp?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Nguồn dữ liệu, thiết bị và mạng có thể không đồng nhất"
+        },
+        {
+          "id": "B",
+          "text": "Tất cả bản tin có cùng đơn vị và tần suất"
+        },
+        {
+          "id": "C",
+          "text": "Mỗi cảm biến phải kết nối trực tiếp với mọi cảm biến khác"
+        },
+        {
+          "id": "D",
+          "text": "Mọi thiết bị dùng chung một định danh"
+        }
+      ],
+      "correctChoiceId": "A",
+      "explanation": "Các nguồn đo có định dạng, nhịp lấy mẫu và cách kết nối khác nhau.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-01",
+          "unit": "slide",
+          "start": 11,
+          "end": 12
+        }
+      ]
+    },
+    {
+      "id": "chuong-01-cau-013",
+      "number": 13,
+      "topicId": "chuong-01-muc-02",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Trong sơ đồ kiến trúc có nút fog nằm giữa nhóm thiết bị và cloud, nút fog có thể đảm nhiệm vai trò nào?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Biến toàn bộ đường truyền thành một cảm biến đơn"
+        },
+        {
+          "id": "B",
+          "text": "Thay đầu đo nhiệt độ bằng một địa chỉ mạng"
+        },
+        {
+          "id": "C",
+          "text": "Tạo giao diện chuyên biệt cho mọi người dùng cuối"
+        },
+        {
+          "id": "D",
+          "text": "Xử lý hoặc tổng hợp dữ liệu gần nguồn trước khi chuyển lên cloud"
+        }
+      ],
+      "correctChoiceId": "D",
+      "explanation": "Nút fog gần thiết bị hơn cloud, nên có thể xử lý cục bộ trước khi chuyển tiếp.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-01",
+          "unit": "slide",
+          "start": 13,
+          "end": 13
+        }
+      ]
+    },
+    {
+      "id": "chuong-01-cau-014",
+      "number": 14,
+      "topicId": "chuong-01-muc-02",
+      "type": "single_choice",
+      "difficulty": "nhan-biet",
+      "prompt": "Theo sơ đồ, thứ tự các lớp từ thiết bị thu nhận dữ liệu lên ứng dụng là gì?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Sensing → Network → Middleware → Application"
+        },
+        {
+          "id": "B",
+          "text": "Middleware → Network → Sensing → Application"
+        },
+        {
+          "id": "C",
+          "text": "Network → Sensing → Application → Middleware"
+        },
+        {
+          "id": "D",
+          "text": "Sensing → Application → Network → Middleware"
+        }
+      ],
+      "correctChoiceId": "A",
+      "explanation": "Dữ liệu được thu nhận ở Sensing, truyền qua Network, được dịch vụ Middleware xử lý và dùng ở Application.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-01",
+          "unit": "slide",
+          "start": 14,
+          "end": 14
+        }
+      ],
+      "image": {
+        "path": "images/chuong-01-slide-14.png",
+        "alt": "Sơ đồ bốn lớp của hệ thống IoT",
+        "sourceRef": {
+          "sourceId": "chuong-01",
+          "unit": "slide",
+          "start": 14,
+          "end": 14
+        }
+      }
+    },
+    {
+      "id": "chuong-01-cau-015",
+      "number": 15,
+      "topicId": "chuong-01-muc-02",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "API, web service, datacenter và cloud được đặt ở tầng nào trong kiến trúc phân tầng của bài giảng?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Sensing"
+        },
+        {
+          "id": "B",
+          "text": "Middleware"
+        },
+        {
+          "id": "C",
+          "text": "Application"
+        },
+        {
+          "id": "D",
+          "text": "Network"
+        }
+      ],
+      "correctChoiceId": "B",
+      "explanation": "Middleware cung cấp các dịch vụ và tài nguyên xử lý cho tầng ứng dụng.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-01",
+          "unit": "slide",
+          "start": 14,
+          "end": 14
+        }
+      ]
+    },
+    {
+      "id": "chuong-01-cau-016",
+      "number": 16,
+      "topicId": "chuong-01-muc-02",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Trong hình phân tầng, Wi-Fi và định tuyến thuộc lớp nào?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Sensing"
+        },
+        {
+          "id": "B",
+          "text": "Network"
+        },
+        {
+          "id": "C",
+          "text": "Application"
+        },
+        {
+          "id": "D",
+          "text": "Middleware"
+        }
+      ],
+      "correctChoiceId": "B",
+      "explanation": "Wi-Fi và định tuyến hỗ trợ truyền dữ liệu giữa các thành phần.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-01",
+          "unit": "slide",
+          "start": 14,
+          "end": 14
+        }
+      ]
+    },
+    {
+      "id": "chuong-01-cau-017",
+      "number": 17,
+      "topicId": "chuong-01-muc-02",
+      "type": "single_choice",
+      "difficulty": "nhan-biet",
+      "prompt": "Bộ nhóm công nghệ nào đầy đủ theo bài giảng?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Truyền thông, lập lịch, sao lưu, quản lý in, định vị"
+        },
+        {
+          "id": "B",
+          "text": "Cảm biến, màn hình, dịch vụ thoại, bộ lưu điện, trình duyệt"
+        },
+        {
+          "id": "C",
+          "text": "Phần cứng, truyền thông, giao thức, phân tích dữ liệu, nền tảng cloud"
+        },
+        {
+          "id": "D",
+          "text": "Phần cứng, giao thức, cơ khí, đồ họa, hệ thống tệp"
+        }
+      ],
+      "correctChoiceId": "C",
+      "explanation": "Bài giảng phân công nghệ IoT thành năm nhóm từ phần cứng đến cloud.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-01",
+          "unit": "slide",
+          "start": 15,
+          "end": 15
+        }
+      ]
+    },
+    {
+      "id": "chuong-01-cau-018",
+      "number": 18,
+      "topicId": "chuong-01-muc-02",
+      "type": "single_choice",
+      "difficulty": "nhan-biet",
+      "prompt": "Nhóm nào gồm các nền tảng phần cứng nhúng minh họa trong chương?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Intel Galileo, CoAP, ESP32, Raspberry Pi, AWS IoT"
+        },
+        {
+          "id": "B",
+          "text": "Raspberry Pi, Arduino Uno, Azure IoT, Intel Galileo, ESP32"
+        },
+        {
+          "id": "C",
+          "text": "BeagleBone Black, Raspberry Pi, Intel Galileo, Arduino Uno, ESP32"
+        },
+        {
+          "id": "D",
+          "text": "BeagleBone Black, MQTT, Intel Galileo, Arduino Uno, ESP32"
+        }
+      ],
+      "correctChoiceId": "C",
+      "explanation": "Các tên trong nhóm đúng đều là bo mạch hoặc nền tảng phần cứng. MQTT và CoAP là giao thức.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-01",
+          "unit": "slide",
+          "start": 16,
+          "end": 16
+        }
+      ]
+    },
+    {
+      "id": "chuong-01-cau-019",
+      "number": 19,
+      "topicId": "chuong-01-muc-02",
+      "type": "single_choice",
+      "difficulty": "nhan-biet",
+      "prompt": "Ba khối chức năng thường gặp trong một module cảm biến là gì?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Cảm biến, dashboard, quản trị tài khoản"
+        },
+        {
+          "id": "B",
+          "text": "Quản lý năng lượng, kho dữ liệu, trình duyệt"
+        },
+        {
+          "id": "C",
+          "text": "Truyền nhận RF, xử lý thanh toán, lập lịch"
+        },
+        {
+          "id": "D",
+          "text": "Quản lý năng lượng, cảm biến, truyền nhận RF"
+        }
+      ],
+      "correctChoiceId": "D",
+      "explanation": "Khối năng lượng cấp nguồn, khối sensing đo đại lượng, khối RF hỗ trợ giao tiếp.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-01",
+          "unit": "slide",
+          "start": 17,
+          "end": 17
+        }
+      ]
+    },
+    {
+      "id": "chuong-01-cau-020",
+      "number": 20,
+      "topicId": "chuong-01-muc-02",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Wi-Fi, ZigBee, Bluetooth và radio transceiver gắn với khối nào của module cảm biến?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Khối hiển thị người dùng"
+        },
+        {
+          "id": "B",
+          "text": "Khối truyền nhận RF"
+        },
+        {
+          "id": "C",
+          "text": "Khối cung cấp năng lượng"
+        },
+        {
+          "id": "D",
+          "text": "Khối lấy mẫu vật lý"
+        }
+      ],
+      "correctChoiceId": "B",
+      "explanation": "Khối RF quản lý việc truyền và nhận tín hiệu qua công nghệ kết nối tương ứng.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-01",
+          "unit": "slide",
+          "start": 17,
+          "end": 17
+        }
+      ]
+    },
+    {
+      "id": "chuong-01-cau-021",
+      "number": 21,
+      "topicId": "chuong-01-muc-02",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Cặp cảm biến và đại lượng nào ghép đúng?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Cảm biến áp suất với ánh sáng, cảm biến âm học với pH"
+        },
+        {
+          "id": "B",
+          "text": "Cảm biến tiệm cận với độ ẩm, cảm biến hình ảnh với áp suất"
+        },
+        {
+          "id": "C",
+          "text": "Gia tốc kế với độ ẩm, con quay hồi chuyển với nhiệt độ"
+        },
+        {
+          "id": "D",
+          "text": "Gia tốc kế với gia tốc, con quay hồi chuyển với vận động quay"
+        }
+      ],
+      "correctChoiceId": "D",
+      "explanation": "Gia tốc kế đo gia tốc. Con quay hồi chuyển có thể đo tốc độ góc.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-01",
+          "unit": "slide",
+          "start": 18,
+          "end": 19
+        }
+      ]
+    },
+    {
+      "id": "chuong-01-cau-022",
+      "number": 22,
+      "topicId": "chuong-01-muc-02",
+      "type": "single_choice",
+      "difficulty": "van-dung",
+      "prompt": "Một bồn nước cần phát hiện nước đã đi qua ống và đo thể tích đi qua trong một khoảng thời gian. Loại cảm biến nào phù hợp nhất?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Cảm biến lưu lượng"
+        },
+        {
+          "id": "B",
+          "text": "Cảm biến gia tốc"
+        },
+        {
+          "id": "C",
+          "text": "Cảm biến mức tại một điểm"
+        },
+        {
+          "id": "D",
+          "text": "Cảm biến tiệm cận"
+        }
+      ],
+      "correctChoiceId": "A",
+      "explanation": "Cảm biến lưu lượng đo tốc độ dòng. Tích lũy lưu lượng theo thời gian cho kết quả thể tích.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-01",
+          "unit": "slide",
+          "start": 18,
+          "end": 19
+        }
+      ]
+    },
+    {
+      "id": "chuong-01-cau-023",
+      "number": 23,
+      "topicId": "chuong-01-muc-02",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Trong bảng module thực hành, cặp nào phù hợp để phát hiện dấu hiệu của ngọn lửa và đo sự thay đổi ánh sáng môi trường?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Tracking và Rotary Encoders"
+        },
+        {
+          "id": "B",
+          "text": "Laser Emit và RGB LED"
+        },
+        {
+          "id": "C",
+          "text": "Flame và Photoresistor"
+        },
+        {
+          "id": "D",
+          "text": "Tilt Switch và Hall Magnetic"
+        }
+      ],
+      "correctChoiceId": "C",
+      "explanation": "Flame phát hiện dấu hiệu của ngọn lửa. Photoresistor thay đổi điện trở theo ánh sáng nhận được.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-01",
+          "unit": "slide",
+          "start": 18,
+          "end": 20
+        }
+      ],
+      "image": {
+        "path": "images/chuong-01-slide-20.png",
+        "alt": "Bảng hình các module cảm biến dùng trong thực hành",
+        "sourceRef": {
+          "sourceId": "chuong-01",
+          "unit": "slide",
+          "start": 20,
+          "end": 20
+        }
+      }
+    },
+    {
+      "id": "chuong-01-cau-024",
+      "number": 24,
+      "topicId": "chuong-01-muc-02",
+      "type": "single_choice",
+      "difficulty": "nhan-biet",
+      "prompt": "Ví dụ nào ghép đúng thiết bị đeo với vị trí sử dụng trong bài giảng?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Kính ở đầu, vòng đeo ở cổ tay, giày ở bàn chân"
+        },
+        {
+          "id": "B",
+          "text": "Áo ở đầu, dây cổ ở bàn chân, tất ở tay"
+        },
+        {
+          "id": "C",
+          "text": "Ba lô ở cổ tay, mũ ở bàn chân, nhẫn ở thân"
+        },
+        {
+          "id": "D",
+          "text": "Kính ở cổ, vòng tay ở thân, giày ở đầu"
+        }
+      ],
+      "correctChoiceId": "A",
+      "explanation": "Bài giảng minh họa wearables ở đầu, cổ, tay, thân và bàn chân.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-01",
+          "unit": "slide",
+          "start": 21,
+          "end": 22
+        }
+      ]
+    },
+    {
+      "id": "chuong-01-cau-025",
+      "number": 25,
+      "topicId": "chuong-01-muc-02",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Cặp nào phù hợp với một liên kết không dây giữa hai thiết bị ở gần nhau và một kết nối di động diện rộng, theo thứ tự đó?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Wi-Fi Direct và LTE-A"
+        },
+        {
+          "id": "B",
+          "text": "RFID và NFC"
+        },
+        {
+          "id": "C",
+          "text": "LTE-A và Bluetooth Low Energy"
+        },
+        {
+          "id": "D",
+          "text": "LTE-A và Wi-Fi Direct"
+        }
+      ],
+      "correctChoiceId": "A",
+      "explanation": "Wi-Fi Direct cung cấp liên kết ngang hàng. LTE-A phục vụ kết nối qua hạ tầng mạng di động.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-01",
+          "unit": "slide",
+          "start": 23,
+          "end": 24
+        }
+      ]
+    },
+    {
+      "id": "chuong-01-cau-026",
+      "number": 26,
+      "topicId": "chuong-01-muc-02",
+      "type": "single_choice",
+      "difficulty": "nhan-biet",
+      "prompt": "Nhóm nào gồm các giao thức tầng ứng dụng được liệt kê trong chương?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "NFC, RFID, CoAP, IPv6"
+        },
+        {
+          "id": "B",
+          "text": "MQTT, RESTful HTTP, CoAP, XMPP"
+        },
+        {
+          "id": "C",
+          "text": "MQTT, TCP, UDP, Bluetooth"
+        },
+        {
+          "id": "D",
+          "text": "MQTT, LTE-A, ZigBee, XMPP"
+        }
+      ],
+      "correctChoiceId": "B",
+      "explanation": "MQTT, HTTP, CoAP và XMPP trao đổi thông điệp ở tầng ứng dụng.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-01",
+          "unit": "slide",
+          "start": 25,
+          "end": 25
+        }
+      ]
+    },
+    {
+      "id": "chuong-01-cau-027",
+      "number": 27,
+      "topicId": "chuong-01-muc-02",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Trong luồng phân tích dữ liệu IoT, thứ tự nào hợp lý?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Điều khiển → tắt đo → chuẩn hóa định danh"
+        },
+        {
+          "id": "B",
+          "text": "Hiển thị kết quả → thu nhận → xác định đại lượng đo"
+        },
+        {
+          "id": "C",
+          "text": "Phân tích → lấy số đo → loại bỏ kết quả"
+        },
+        {
+          "id": "D",
+          "text": "Thu nhận số đo → phân tích → giám sát hoặc kích hoạt ứng dụng"
+        }
+      ],
+      "correctChoiceId": "D",
+      "explanation": "Phân tích sử dụng số đo đầu vào để tạo thông tin cho ứng dụng giám sát hoặc điều khiển.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-01",
+          "unit": "slide",
+          "start": 26,
+          "end": 26
+        }
+      ]
+    },
+    {
+      "id": "chuong-01-cau-028",
+      "number": 28,
+      "topicId": "chuong-01-muc-02",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Sơ đồ Data Analytic đặt IoT cùng hai lĩnh vực nào để minh họa quá trình tạo giá trị từ số đo?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "USB và Serial"
+        },
+        {
+          "id": "B",
+          "text": "NFC và RFID"
+        },
+        {
+          "id": "C",
+          "text": "HTML và CSS"
+        },
+        {
+          "id": "D",
+          "text": "Big Data và Analytics"
+        }
+      ],
+      "correctChoiceId": "D",
+      "explanation": "Luồng IoT sinh dữ liệu, còn kỹ thuật phân tích sử dụng dữ liệu đó để tạo kết quả giám sát.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-01",
+          "unit": "slide",
+          "start": 26,
+          "end": 26
+        }
+      ]
+    },
+    {
+      "id": "chuong-01-cau-029",
+      "number": 29,
+      "topicId": "chuong-01-muc-02",
+      "type": "single_choice",
+      "difficulty": "nhan-biet",
+      "prompt": "Nhóm nào gồm các ví dụ nền tảng đám mây IoT mà bài giảng nêu?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "AWS IoT, Arduino IDE, Flask, NFC"
+        },
+        {
+          "id": "B",
+          "text": "IBM BlueMix, RabbitMQ, Bluetooth, Azure IoT"
+        },
+        {
+          "id": "C",
+          "text": "Google Cloud IoT, ESP32, Ethernet, Azure IoT"
+        },
+        {
+          "id": "D",
+          "text": "IBM BlueMix, AWS IoT, Google Cloud IoT, Azure IoT"
+        }
+      ],
+      "correctChoiceId": "D",
+      "explanation": "Đây là các tên xuất hiện trong slide giới thiệu các nền tảng cloud IoT.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-01",
+          "unit": "slide",
+          "start": 27,
+          "end": 27
+        }
+      ]
+    },
+    {
+      "id": "chuong-01-cau-030",
+      "number": 30,
+      "topicId": "chuong-01-muc-03",
+      "type": "single_choice",
+      "difficulty": "van-dung",
+      "prompt": "Cảm biến ECG và thiết bị đeo truyền dấu hiệu sinh tồn tới nhân viên y tế để theo dõi bệnh nhân. Đây là nhóm ứng dụng nào?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Giám sát lưu lượng giao thông"
+        },
+        {
+          "id": "B",
+          "text": "Quản lý hàng tồn kho bán lẻ"
+        },
+        {
+          "id": "C",
+          "text": "Chăm sóc sức khỏe thông minh"
+        },
+        {
+          "id": "D",
+          "text": "An toàn sản phẩm trong sản xuất"
+        }
+      ],
+      "correctChoiceId": "C",
+      "explanation": "Theo dõi số đo sinh lý và tình trạng bệnh nhân là ứng dụng IoT trong y tế.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-01",
+          "unit": "slide",
+          "start": 28,
+          "end": 30
+        }
+      ]
+    },
+    {
+      "id": "chuong-01-cau-031",
+      "number": 31,
+      "topicId": "chuong-01-muc-03",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Cặp ứng dụng nào ghép đúng lĩnh vực với tình huống trong bản đồ ứng dụng IoT?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Môi trường với thanh toán cửa hàng, công nghiệp với theo dõi điều trị"
+        },
+        {
+          "id": "B",
+          "text": "Môi trường với theo dõi thời tiết, công nghiệp với giám sát và điều khiển máy"
+        },
+        {
+          "id": "C",
+          "text": "Nông nghiệp với điều phối bệnh nhân, y tế với phân phối điện"
+        },
+        {
+          "id": "D",
+          "text": "Bán lẻ với tưới tự động, nhà thông minh với quản trị giao thông"
+        }
+      ],
+      "correctChoiceId": "B",
+      "explanation": "Các lĩnh vực dùng cảm biến và dữ liệu khác nhau theo mục tiêu vận hành.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-01",
+          "unit": "slide",
+          "start": 29,
+          "end": 29
+        }
+      ]
+    },
+    {
+      "id": "chuong-01-cau-032",
+      "number": 32,
+      "topicId": "chuong-01-muc-03",
+      "type": "single_choice",
+      "difficulty": "van-dung",
+      "prompt": "Trong kịch bản mua sắm ở bài giảng, đầu đọc phát hiện món hàng đã rời vị trí trưng bày. Hành động nào phù hợp với mục tiêu quản lý bán lẻ?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Tăng mức tưới cho khu vực trưng bày"
+        },
+        {
+          "id": "B",
+          "text": "Tạo thông tin để nhân viên bổ sung hàng"
+        },
+        {
+          "id": "C",
+          "text": "Xóa định danh của toàn bộ mặt hàng"
+        },
+        {
+          "id": "D",
+          "text": "Chuyển bộ điều nhiệt sang chế độ ban đêm"
+        }
+      ],
+      "correctChoiceId": "B",
+      "explanation": "Nhận biết dịch chuyển sản phẩm có thể hỗ trợ theo dõi tồn kệ và bổ sung hàng.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-01",
+          "unit": "slide",
+          "start": 31,
+          "end": 33
+        }
+      ]
+    },
+    {
+      "id": "chuong-01-cau-033",
+      "number": 33,
+      "topicId": "chuong-01-muc-03",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Amazon Go và kịch bản mua sắm có máy quét, đầu đọc trong bài giảng minh họa cho hướng ứng dụng nào?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Tự động nhận diện hàng hoặc hỗ trợ quy trình mua sắm thông minh"
+        },
+        {
+          "id": "B",
+          "text": "Giám sát phát điện tại trung tâm điều độ"
+        },
+        {
+          "id": "C",
+          "text": "Theo dõi sức khỏe qua ECG tại bệnh viện"
+        },
+        {
+          "id": "D",
+          "text": "Chẩn đoán quá tải trên đường ống"
+        }
+      ],
+      "correctChoiceId": "A",
+      "explanation": "Đây là các ví dụ bán lẻ thông minh, sử dụng thiết bị và dữ liệu để cải thiện quy trình mua hàng.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-01",
+          "unit": "slide",
+          "start": 32,
+          "end": 33
+        }
+      ]
+    },
+    {
+      "id": "chuong-01-cau-034",
+      "number": 34,
+      "topicId": "chuong-01-muc-03",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Điều khiển chiếu sáng, điều hòa, rèm và khóa qua thiết bị người dùng là ví dụ của ứng dụng nào?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Hệ thống phân loại hàng tại kho"
+        },
+        {
+          "id": "B",
+          "text": "Giám sát chất lượng dung dịch thủy canh"
+        },
+        {
+          "id": "C",
+          "text": "Điều phối vận tải đường dài"
+        },
+        {
+          "id": "D",
+          "text": "Tự động hóa tòa nhà hoặc nhà thông minh"
+        }
+      ],
+      "correctChoiceId": "D",
+      "explanation": "Các thiết bị gia dụng và hạ tầng tòa nhà được kết nối để giám sát hoặc điều khiển.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-01",
+          "unit": "slide",
+          "start": 34,
+          "end": 35
+        }
+      ]
+    },
+    {
+      "id": "chuong-01-cau-035",
+      "number": 35,
+      "topicId": "chuong-01-muc-03",
+      "type": "single_choice",
+      "difficulty": "van-dung",
+      "prompt": "Trang trại muốn dùng dữ liệu tại chỗ để tưới và bón phân theo điều kiện đo được. Cấu hình nào khớp với mô hình ứng dụng trong bài giảng?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Cảm biến và cơ cấu tưới/bón → IoT gateway → dịch vụ đám mây và dashboard"
+        },
+        {
+          "id": "B",
+          "text": "Máy ECG → hệ thống thanh toán → camera giao thông"
+        },
+        {
+          "id": "C",
+          "text": "Công tơ điện → bộ thu phí → dịch vụ đặt chỗ"
+        },
+        {
+          "id": "D",
+          "text": "Máy tính người dùng → công tơ nước → robot bán lẻ"
+        }
+      ],
+      "correctChoiceId": "A",
+      "explanation": "Mô hình nông nghiệp kết nối thiết bị đo và điều khiển với nền tảng giám sát thông qua gateway.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-01",
+          "unit": "slide",
+          "start": 36,
+          "end": 36
+        }
+      ]
+    },
+    {
+      "id": "chuong-01-cau-036",
+      "number": 36,
+      "topicId": "chuong-01-muc-03",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Điện kế, đồng hồ nước và lưu lượng kế nối qua gateway để giám sát là ví dụ của lĩnh vực nào?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Smart Transportation"
+        },
+        {
+          "id": "B",
+          "text": "Wearable IoT"
+        },
+        {
+          "id": "C",
+          "text": "Smart Utilities"
+        },
+        {
+          "id": "D",
+          "text": "Smart Retail"
+        }
+      ],
+      "correctChoiceId": "C",
+      "explanation": "Smart Utilities sử dụng IoT trong dịch vụ thiết yếu như điện và cấp nước.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-01",
+          "unit": "slide",
+          "start": 37,
+          "end": 37
+        }
+      ]
+    },
+    {
+      "id": "chuong-01-cau-037",
+      "number": 37,
+      "topicId": "chuong-01-muc-03",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Trong mô hình vận tải của bài giảng, sau khi thu thập dữ liệu từ phương tiện, dữ liệu được dùng thế nào?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Truyền và xử lý để tạo báo cáo hoặc bảng theo dõi"
+        },
+        {
+          "id": "B",
+          "text": "Bỏ qua khâu xử lý và thay bằng số đo của phương tiện khác"
+        },
+        {
+          "id": "C",
+          "text": "Đổi mọi dữ liệu thành tín hiệu điều khiển đèn nhà"
+        },
+        {
+          "id": "D",
+          "text": "Lưu riêng ở từng cảm biến và xóa khi xe dừng"
+        }
+      ],
+      "correctChoiceId": "A",
+      "explanation": "Dữ liệu đội xe được truyền về hệ thống, xử lý rồi trình bày cho người vận hành.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-01",
+          "unit": "slide",
+          "start": 38,
+          "end": 38
+        }
+      ]
+    },
+    {
+      "id": "chuong-01-cau-038",
+      "number": 38,
+      "topicId": "chuong-01-muc-03",
+      "type": "single_choice",
+      "difficulty": "van-dung",
+      "prompt": "Nhà máy theo dõi thiết bị và mức tiêu thụ để giảm phế phẩm, tối ưu tài nguyên và giảm rủi ro cho người vận hành. Các mục tiêu này thuộc ứng dụng nào?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "IoT trong thiết bị đeo thể thao"
+        },
+        {
+          "id": "B",
+          "text": "IoT cho mua sắm không tiếp xúc"
+        },
+        {
+          "id": "C",
+          "text": "IoT trong sản xuất công nghiệp"
+        },
+        {
+          "id": "D",
+          "text": "IoT cho ví thanh toán"
+        }
+      ],
+      "correctChoiceId": "C",
+      "explanation": "Bài giảng nêu tối ưu tài nguyên, giảm lãng phí, tăng an toàn cơ sở và sản phẩm.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-01",
+          "unit": "slide",
+          "start": 39,
+          "end": 39
+        }
+      ]
+    },
+    {
+      "id": "chuong-01-cau-039",
+      "number": 39,
+      "topicId": "chuong-01-muc-03",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Tập hợp lợi ích nào phù hợp với nhóm ứng dụng sản xuất trong slide?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Tăng phát thải, giữ nguyên sản phẩm, giảm theo dõi nhu cầu"
+        },
+        {
+          "id": "B",
+          "text": "Tăng chất thải, tách dữ liệu vận hành, bỏ cảnh báo an toàn"
+        },
+        {
+          "id": "C",
+          "text": "Tắt giám sát, chỉ kiểm tra tồn kho và thay công tơ nước"
+        },
+        {
+          "id": "D",
+          "text": "Cải tiến sản phẩm, đáp ứng nhu cầu, giảm chi phí, nâng an toàn"
+        }
+      ],
+      "correctChoiceId": "D",
+      "explanation": "IoT hỗ trợ cải tiến sản phẩm và phản ứng linh hoạt theo nhu cầu thị trường.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-01",
+          "unit": "slide",
+          "start": 39,
+          "end": 39
+        }
+      ]
+    },
+    {
+      "id": "chuong-01-cau-040",
+      "number": 40,
+      "topicId": "chuong-01-muc-03",
+      "type": "single_choice",
+      "difficulty": "van-dung",
+      "prompt": "Quan sát nhóm sản phẩm trong hình. Sản phẩm nào tạo dữ liệu phục vụ theo dõi một chỉ số sinh lý?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Khay trứng thông minh"
+        },
+        {
+          "id": "B",
+          "text": "Thiết bị theo dõi glucose"
+        },
+        {
+          "id": "C",
+          "text": "Hệ thống thủy canh"
+        },
+        {
+          "id": "D",
+          "text": "Máy giặt thông minh"
+        }
+      ],
+      "correctChoiceId": "B",
+      "explanation": "Thiết bị glucose theo dõi đường huyết, còn ba ví dụ kia phục vụ gia dụng hoặc trồng trọt.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-01",
+          "unit": "slide",
+          "start": 40,
+          "end": 40
+        }
+      ],
+      "image": {
+        "path": "images/chuong-01-slide-40.png",
+        "alt": "Bốn ví dụ sản phẩm thương mại ứng dụng IoT",
+        "sourceRef": {
+          "sourceId": "chuong-01",
+          "unit": "slide",
+          "start": 40,
+          "end": 40
+        }
+      }
+    },
+    {
+      "id": "chuong-01-cau-041",
+      "number": 41,
+      "topicId": "chuong-01-muc-03",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Cặp nào ghép đúng sản phẩm thương mại trong slide với công dụng chính?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Smart Lighting theo dõi giá điện lưới, Smart Gardening kiểm soát xe ra vào"
+        },
+        {
+          "id": "B",
+          "text": "Smart Weather Station đo môi trường, Smart Garbage Can hỗ trợ quản lý rác"
+        },
+        {
+          "id": "C",
+          "text": "Smart Slow Cooker đo độ ẩm đất, Smart Weather Station mở khóa cửa"
+        },
+        {
+          "id": "D",
+          "text": "Smart A/C đo đường huyết, Smart Sleep System giám sát cấp nước"
+        }
+      ],
+      "correctChoiceId": "B",
+      "explanation": "Trạm thời tiết thu số đo môi trường. Thùng rác thông minh hỗ trợ quản lý chất thải.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-01",
+          "unit": "slide",
+          "start": 41,
+          "end": 42
+        }
+      ]
+    },
+    {
+      "id": "chuong-01-cau-042",
+      "number": 42,
+      "topicId": "chuong-01-muc-03",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Một dự án phải tích hợp thiết bị của nhiều hãng có khả năng giao tiếp khác nhau. Thách thức nào thể hiện trực tiếp?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Trùng lặp đơn vị đo trên một dashboard"
+        },
+        {
+          "id": "B",
+          "text": "Có nhiều chuẩn công nghệ khác nhau"
+        },
+        {
+          "id": "C",
+          "text": "Thiếu chỉ số đo của một cảm biến hỏng"
+        },
+        {
+          "id": "D",
+          "text": "Thay đổi lịch bảo trì tại một tòa nhà"
+        }
+      ],
+      "correctChoiceId": "B",
+      "explanation": "Nhiều chuẩn gây khó khăn khi tích hợp và đòi hỏi giải pháp tương thích.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-01",
+          "unit": "slide",
+          "start": 43,
+          "end": 43
+        }
+      ]
+    },
+    {
+      "id": "chuong-01-cau-043",
+      "number": 43,
+      "topicId": "chuong-01-muc-03",
+      "type": "single_choice",
+      "difficulty": "van-dung",
+      "prompt": "Nền tảng lưu vị trí và dữ liệu sức khỏe có liên hệ với từng cá nhân. Hai nhóm vấn đề nào cần xem xét cùng nhau?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Độ sáng giao diện và hình thức enclosure"
+        },
+        {
+          "id": "B",
+          "text": "Quyền riêng tư và bảo mật"
+        },
+        {
+          "id": "C",
+          "text": "Độ phân giải hình ảnh và dung lượng pin"
+        },
+        {
+          "id": "D",
+          "text": "Kích cỡ anten và sơ đồ chân"
+        }
+      ],
+      "correctChoiceId": "B",
+      "explanation": "Thông tin cá nhân cần được thu thập, sử dụng phù hợp và được bảo vệ khỏi truy cập trái phép.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-01",
+          "unit": "slide",
+          "start": 43,
+          "end": 43
+        }
+      ]
+    },
+    {
+      "id": "chuong-01-cau-044",
+      "number": 44,
+      "topicId": "chuong-01-muc-03",
+      "type": "single_choice",
+      "difficulty": "thong-hieu",
+      "prompt": "Nhận định nào phản ánh thách thức quản trị IoT theo bài giảng?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Chỉ thiết bị ngoài Internet mới cần chính sách quản trị"
+        },
+        {
+          "id": "B",
+          "text": "Công nghệ đổi nhanh, quản trị phải thích ứng trong khi thiếu cơ quan điều hành chung"
+        },
+        {
+          "id": "C",
+          "text": "Quản trị chủ yếu là xác định màu giao diện người dùng"
+        },
+        {
+          "id": "D",
+          "text": "Chuẩn kỹ thuật thống nhất toàn cầu nên việc quản trị đã hoàn tất"
+        }
+      ],
+      "correctChoiceId": "B",
+      "explanation": "Slide chỉ ra tốc độ đổi mới nhanh, thiếu điều phối chung và rủi ro qua Internet.",
+      "sourceRefs": [
+        {
+          "sourceId": "chuong-01",
+          "unit": "slide",
+          "start": 43,
+          "end": 43
+        }
+      ]
+    }
+  ]
+}

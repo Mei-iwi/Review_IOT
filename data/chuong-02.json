@@ -1254,7 +1254,7 @@
       "topicId": "chuong-02-muc-03",
       "type": "single_choice",
       "difficulty": "van-dung",
-      "prompt": "A và B cùng subscribe nhà/nhiet-do. C publish đúng topic đó. Với kết nối và phân quyền hợp lệ, broker chuyển bản tin cho ai?",
+      "prompt": "A và B đều đang kết nối với broker MQTT, mỗi client có một đăng ký thường cho topic nhà/nhiet-do. Nếu C gửi thành công một bản tin tới topic đó, ai sẽ nhận được?",
       "choices": [
         {
           "id": "A",
@@ -1274,7 +1274,7 @@
         }
       ],
       "correctChoiceId": "D",
-      "explanation": "Broker định tuyến theo đăng ký của các client.",
+      "explanation": "Với hai đăng ký riêng khớp cùng topic, broker chuyển bản tin cho cả A và B. Đăng ký chia sẻ (shared subscription) có quy tắc phân phối khác.",
       "sourceRefs": [
         {
           "sourceId": "chuong-02",
@@ -1282,7 +1282,11 @@
           "start": 24,
           "end": 25
         }
-      ]
+      ],
+      "answerReference": {
+        "label": "OASIS MQTT 5.0",
+        "url": "https://docs.oasis-open.org/mqtt/mqtt/v5.0/os/mqtt-v5.0-os.html"
+      }
     },
     {
       "id": "chuong-02-cau-035",
@@ -1578,7 +1582,7 @@
         }
       ],
       "correctChoiceId": "B",
-      "explanation": "Producer gửi, broker định tuyến và giữ thông điệp trong queue, consumer nhận.",
+      "explanation": "Producer gửi bản tin, broker định tuyến vào hàng đợi và consumer nhận. Lưu được qua lần khởi động lại còn phụ thuộc cấu hình hàng đợi và bản tin.",
       "sourceRefs": [
         {
           "sourceId": "chuong-02",
@@ -1928,7 +1932,7 @@
       "topicId": "chuong-02-muc-04",
       "type": "single_choice",
       "difficulty": "nhan-biet",
-      "prompt": "Nhóm nào xuất hiện trong slide về IoT Cloud Platforms?",
+      "prompt": "Trong danh sách ví dụ lịch sử về IoT Cloud Platforms của bài giảng, nhóm nào xuất hiện đầy đủ?",
       "choices": [
         {
           "id": "A",
@@ -1948,7 +1952,7 @@
         }
       ],
       "correctChoiceId": "D",
-      "explanation": "Đây là các tên nền tảng được nêu trong tài liệu bài giảng.",
+      "explanation": "Slide liệt kê bốn nền tảng này. Google Cloud IoT Core đã ngừng cung cấp.",
       "sourceRefs": [
         {
           "sourceId": "chuong-02",

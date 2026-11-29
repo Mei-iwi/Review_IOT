@@ -162,7 +162,7 @@
       "choices": [
         {
           "id": "A",
-          "text": "setup() chạy một lần khi khởi động, loop() chạy lặp lại sau đó"
+          "text": "setup() chạy một lần mỗi khi khởi động hoặc reset. loop() chạy lặp lại sau đó."
         },
         {
           "id": "B",
@@ -178,7 +178,7 @@
         }
       ],
       "correctChoiceId": "A",
-      "explanation": "setup() thường dùng để khởi tạo và loop() thực hiện phần việc lặp.",
+      "explanation": "Arduino gọi setup() để khởi tạo khi bắt đầu chạy sketch, kể cả sau reset, rồi gọi loop() lặp lại.",
       "sourceRefs": [
         {
           "sourceId": "chuong-03",

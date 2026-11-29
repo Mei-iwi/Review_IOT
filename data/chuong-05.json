@@ -1352,7 +1352,7 @@
       "choices": [
         {
           "id": "A",
-          "text": "Giới hạn luồng truy cập giữa các vùng và giảm nguy cơ ảnh hưởng chéo"
+          "text": "Hỗ trợ phân vùng mạng. ACL hoặc firewall kiểm soát cụ thể luồng được phép giữa các vùng."
         },
         {
           "id": "B",
@@ -1368,7 +1368,7 @@
         }
       ],
       "correctChoiceId": "A",
-      "explanation": "Phân vùng hỗ trợ cô lập các hệ thống. Các luồng tích hợp cần được cho phép theo chức năng.",
+      "explanation": "VLAN tách các miền quảng bá. Các quy tắc giữa VLAN cho phép luồng tích hợp cần thiết và hạn chế truy cập ngoài phạm vi.",
       "sourceRefs": [
         {
           "sourceId": "huong-dan-de-tai",

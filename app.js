@@ -12,6 +12,10 @@ const modeNames = {
   practice: 'Xem đáp án sau khi nộp',
   timed: 'Luyện thi · 45 giây/câu',
 };
+const historyKey = 'iot-huit-recent-results';
+const historyLifetime = 7 * 24 * 60 * 60 * 1000;
+const historyLimit = 6;
+const historyDates = new Intl.DateTimeFormat('vi-VN', { dateStyle: 'short', timeStyle: 'short' });
 const statusNames = { correct: 'Đúng', wrong: 'Sai', blank: 'Bỏ qua' };
 
 let entries = [];
@@ -23,6 +27,7 @@ let reviewed;
 let requestId = 0;
 let pendingAction;
 let offline;
+let recentResults = [];
 
 function esc(value) {
   return String(value).replace(/[&<>"']/g, char => ({
@@ -70,7 +75,7 @@ function render(newScreen, html, moveFocus = true) {
   main.innerHTML = html;
   main.setAttribute('aria-busy', String(newScreen === 'loading'));
   if (moveFocus) {
-    window.scrollTo(0, 0);
+    window.scrollTo({ top: 0, behavior: 'instant' });
     main.querySelector('h1')?.focus({ preventScroll: true });
   }
 }
@@ -85,28 +90,102 @@ function modePicker(selected) {
   </fieldset>`;
 }
 
+function loadRecentResults() {
+  let stored = recentResults;
+  try {
+    const saved = JSON.parse(localStorage.getItem(historyKey) ?? '[]');
+    if (Array.isArray(saved)) stored = [...saved, ...recentResults];
+  } catch {
+    // Keep this tab's results available when persistent storage is disabled.
+  }
+
+  const expiresBefore = Date.now() - historyLifetime;
+  const seen = new Set();
+  return stored.filter(item => {
+    if (!item || !entries.some(entry => entry.id === item.bankId)
+      || !Object.hasOwn(modeNames, item.mode)
+      || !Number.isSafeInteger(item.finishedAt) || item.finishedAt <= expiresBefore || item.finishedAt > Date.now()) return false;
+    const counts = [item.correct, item.wrong, item.blank];
+    if (!counts.every(n => Number.isSafeInteger(n) && n >= 0)
+      || counts.reduce((sum, n) => sum + n, 0) === 0) return false;
+    const id = JSON.stringify([item.bankId, item.mode, item.finishedAt, ...counts]);
+    if (seen.has(id)) return false;
+    seen.add(id);
+    return true;
+  }).sort((a, b) => b.finishedAt - a.finishedAt).slice(0, historyLimit);
+}
+
+function rememberResult() {
+  recentResults = [{
+    bankId: round.entry.id,
+    mode: round.mode,
+    finishedAt: Date.now(),
+    ...round.stats,
+  }, ...loadRecentResults()].slice(0, historyLimit);
+  try {
+    localStorage.setItem(historyKey, JSON.stringify(recentResults));
+  } catch {
+    // The summary remains available during this visit.
+  }
+}
+
+function recentResultsHtml(results) {
+  if (!results.length) return '';
+  return `<section class="history-section" aria-labelledby="history-title">
+    <div class="wrap">
+      <h2 class="section-label" id="history-title" tabindex="-1">Kết quả gần đây</h2>
+      <ul class="history-list">
+        ${results.map(item => {
+          const entry = entries.find(bank => bank.id === item.bankId);
+          const total = item.correct + item.wrong + item.blank;
+          const date = new Date(item.finishedAt);
+          return `<li class="history-item">
+            <div class="history-name">
+              <strong>${esc(entryTitle(entry))}</strong>
+              <span>${modeNames[item.mode]} <span aria-hidden="true">·</span>
+              <time datetime="${date.toISOString()}">${esc(historyDates.format(date))}</time></span>
+            </div>
+            <dl class="history-stats">
+              <div><dt>Đúng</dt><dd>${item.correct}/${total}</dd></div>
+              <div><dt>Sai</dt><dd>${item.wrong}</dd></div>
+              <div><dt>Bỏ qua</dt><dd>${item.blank}</dd></div>
+            </dl>
+          </li>`;
+        }).join('')}
+      </ul>
+    </div>
+  </section>`;
+}
+
 function home() {
   requestId++;
   setup = null;
   round = null;
   announce('');
+  const results = loadRecentResults();
   render('home', `
     <section class="home-banner" aria-labelledby="home-title">
-      <h1 class="home-title" id="home-title" tabindex="-1">Bộ câu hỏi ôn tập <span>IOT - HUIT</span></h1>
-      <!-- Minh họa từ slide 4 của Chương 1. -->
-      <img class="home-banner-image" src="./assets/overview-iot.jpg" width="1700" height="640"
-        alt="Minh họa IoT kết nối nhà ở, nông trại, nhà máy và giao thông">
+      <div class="wrap hero-content">
+        <h1 class="home-title" id="home-title" tabindex="-1">Bộ câu hỏi ôn tập <span>IoT - HUIT</span></h1>
+        <div class="hero-actions">
+          <button type="button" class="button hero-primary" data-action="scroll-to" data-target="bank-title">Chọn bộ đề <span aria-hidden="true">↓</span></button>
+          ${results.length ? '<button type="button" class="button hero-secondary" data-action="scroll-to" data-target="history-title">Kết quả gần đây</button>' : ''}
+        </div>
+      </div>
     </section>
-    <h2 class="section-label">Nội dung ôn tập</h2>
-    <div class="bank-grid">
-      ${entries.map(entry => `<button type="button" class="bank-card" data-action="bank" data-bank="${esc(entry.id)}">
-        <span class="bank-meta">
-          <span class="bank-label">${entry.kind === 'chapter' ? `Chương ${entry.number}` : 'Đề bổ sung'}</span>
-          <span>${entry.questionCount} câu</span>
-        </span>
-        <strong>${esc(entry.title)}</strong>
-      </button>`).join('')}
-    </div>`);
+    <section class="bank-section wrap" aria-labelledby="bank-title">
+      <h2 class="section-label" id="bank-title" tabindex="-1">Nội dung ôn tập</h2>
+      <div class="bank-grid">
+        ${entries.map(entry => `<button type="button" class="bank-card" data-action="bank" data-bank="${esc(entry.id)}">
+          <span class="bank-meta">
+            <span class="bank-label">${entry.kind === 'chapter' ? `Chương ${entry.number}` : 'Đề bổ sung'}</span>
+            <span>${entry.questionCount} câu</span>
+          </span>
+          <strong>${esc(entry.title)}</strong>
+        </button>`).join('')}
+      </div>
+    </section>
+    ${recentResultsHtml(results)}`);
 }
 
 function problem(message, action, label) {
@@ -327,7 +406,7 @@ function renderQuiz(focusFeedback = false) {
   if (focusFeedback) {
     document.querySelector('#answer-feedback').focus();
   } else {
-    window.scrollTo(0, 0);
+    window.scrollTo({ top: 0, behavior: 'instant' });
     document.querySelector('#question-prompt').focus({ preventScroll: true });
   }
   scrollNavigator();
@@ -439,6 +518,7 @@ function finish(timedOut = false) {
   const stats = { correct: 0, wrong: 0, blank: 0 };
   for (let i = 0; i < round.questions.length; i++) stats[answerStatus(i)]++;
   round.stats = stats;
+  rememberResult();
   filter = 'all';
   reviewed = 0;
   if (dialog.open) {
@@ -603,6 +683,12 @@ main.addEventListener('click', event => {
   switch (data.action) {
     case 'reload': loadCatalogue(); break;
     case 'home': leave(); break;
+    case 'scroll-to': {
+      const target = document.getElementById(data.target);
+      target?.focus({ preventScroll: true });
+      target?.scrollIntoView({ block: 'start' });
+      break;
+    }
     case 'bank': chooseBank(data.bank); break;
     case 'pick': if (screen === 'quiz') chooseAnswer(data.letter); break;
     case 'previous': if (screen === 'quiz') goTo(round.current - 1); break;
@@ -639,16 +725,11 @@ dialog.addEventListener('close', () => {
   if (dialog.returnValue === 'accept') action?.();
 });
 
-const brandLogo = document.querySelector('#brand-logo');
-function showBrandLogo() {
-  if (!brandLogo.naturalWidth) return;
-  brandLogo.previousElementSibling.hidden = true;
-  brandLogo.hidden = false;
-}
-brandLogo.addEventListener('load', showBrandLogo);
-showBrandLogo();
-
 document.querySelector('#home').addEventListener('click', leave);
+document.querySelector('#back-to-top').addEventListener('click', () => {
+  main.querySelector('h1')?.focus({ preventScroll: true });
+  window.scrollTo({ top: 0 });
+});
 mobile.addEventListener('change', event => {
   for (const navigator of main.querySelectorAll('.navigator details')) navigator.open = !event.matches;
 });

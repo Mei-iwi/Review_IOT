@@ -792,11 +792,11 @@
         },
         {
           "id": "D",
-          "text": "Gia tốc kế với gia tốc, con quay hồi chuyển với vận động quay"
+          "text": "Gia tốc kế với gia tốc, con quay hồi chuyển với tốc độ góc"
         }
       ],
       "correctChoiceId": "D",
-      "explanation": "Gia tốc kế đo gia tốc. Con quay hồi chuyển có thể đo tốc độ góc.",
+      "explanation": "Gia tốc kế đo gia tốc. Con quay hồi chuyển đo tốc độ góc quanh một hay nhiều trục.",
       "sourceRefs": [
         {
           "sourceId": "chuong-01",
@@ -1074,7 +1074,7 @@
       "topicId": "chuong-01-muc-02",
       "type": "single_choice",
       "difficulty": "nhan-biet",
-      "prompt": "Nhóm nào gồm các ví dụ nền tảng đám mây IoT mà bài giảng nêu?",
+      "prompt": "Trong slide giới thiệu nền tảng đám mây IoT, nhóm nào gồm toàn bộ các ví dụ được liệt kê?",
       "choices": [
         {
           "id": "A",
@@ -1094,7 +1094,7 @@
         }
       ],
       "correctChoiceId": "D",
-      "explanation": "Đây là các tên xuất hiện trong slide giới thiệu các nền tảng cloud IoT.",
+      "explanation": "Đây là danh sách ví dụ tại thời điểm soạn bài giảng. Google Cloud IoT Core đã ngừng cung cấp.",
       "sourceRefs": [
         {
           "sourceId": "chuong-01",
@@ -1294,7 +1294,7 @@
       "choices": [
         {
           "id": "A",
-          "text": "Cảm biến và cơ cấu tưới/bón → IoT gateway → dịch vụ đám mây và dashboard"
+          "text": "Cảm biến gửi số đo qua gateway để giám sát. Quyết định tưới hoặc bón phân được chuyển tới cơ cấu chấp hành."
         },
         {
           "id": "B",
@@ -1310,7 +1310,7 @@
         }
       ],
       "correctChoiceId": "A",
-      "explanation": "Mô hình nông nghiệp kết nối thiết bị đo và điều khiển với nền tảng giám sát thông qua gateway.",
+      "explanation": "Dữ liệu đo đi từ thiết bị lên hệ thống giám sát. Lệnh điều khiển đi về thiết bị chấp hành.",
       "sourceRefs": [
         {
           "sourceId": "chuong-01",

@@ -193,7 +193,7 @@
       "number": 5,
       "topicId": "ontap-muc-1",
       "type": "single_choice",
-      "prompt": "Đâu là bộ ba cảm biến phổ biến nhất trong các ứng dụng IoT?",
+      "prompt": "Để theo dõi nhiệt độ phòng, phát hiện chuyển động và cảnh báo rò rỉ khí gas, cần nhóm cảm biến nào?",
       "choices": [
         {
           "id": "A",
@@ -221,7 +221,7 @@
           "end": 2
         }
       ],
-      "explanation": "A là lựa chọn phù hợp trong bộ phương án. Mức độ phổ biến của từng cảm biến phụ thuộc lĩnh vực ứng dụng."
+      "explanation": "Mỗi cảm biến trong nhóm đo hoặc phát hiện đúng một đại lượng yêu cầu."
     },
     {
       "id": "ontap-cau-006",
@@ -602,7 +602,7 @@
       "number": 17,
       "topicId": "ontap-muc-1",
       "type": "single_choice",
-      "prompt": "Tại sao giao thức MQTT thường được ưa chuộng hơn HTTP trong các ứng dụng IoT?",
+      "prompt": "Nhiều cảm biến gửi số đo nhỏ theo topic và nhiều ứng dụng cần nhận cùng số đo. Đặc điểm nào khiến MQTT phù hợp trong tình huống này?",
       "choices": [
         {
           "id": "A",
@@ -610,7 +610,7 @@
         },
         {
           "id": "B",
-          "text": "Vì MQTT nhẹ, hiệu quả về băng thông và được thiết kế cho mạng không ổn định"
+          "text": "MQTT có khung bản tin gọn và broker phân phối bản tin theo đăng ký topic."
         },
         {
           "id": "C",
@@ -629,7 +629,12 @@
           "start": 3,
           "end": 3
         }
-      ]
+      ],
+      "explanation": "Publish/subscribe cho phép thiết bị phát và ứng dụng nhận hoạt động độc lập.",
+      "answerReference": {
+        "label": "OASIS MQTT 5.0",
+        "url": "https://docs.oasis-open.org/mqtt/mqtt/v5.0/os/mqtt-v5.0-os.html"
+      }
     },
     {
       "id": "ontap-cau-018",
@@ -772,7 +777,7 @@
       "number": 22,
       "topicId": "ontap-muc-1",
       "type": "single_choice",
-      "prompt": "Vai trò quan trọng nhất của mạng 5G đối với tương lai của IoT là gì?",
+      "prompt": "Trong triển khai 5G được thiết kế phù hợp, những đặc tính nào hỗ trợ ứng dụng IoT cần truyền nhiều dữ liệu hoặc cần phản hồi nhanh?",
       "choices": [
         {
           "id": "A",
@@ -784,7 +789,7 @@
         },
         {
           "id": "C",
-          "text": "Cung cấp độ trễ cực thấp và băng thông cao, mở đường cho các ứng dụng phức tạp như xe tự hành"
+          "text": "Băng thông cao hoặc độ trễ thấp, tùy cấu hình và loại dịch vụ."
         },
         {
           "id": "D",
@@ -799,7 +804,8 @@
           "start": 4,
           "end": 4
         }
-      ]
+      ],
+      "explanation": "Hiệu năng đầu cuối còn phụ thuộc thiết bị, vùng phủ, hạ tầng và ứng dụng."
     },
     {
       "id": "ontap-cau-023",
@@ -908,7 +914,7 @@
       "number": 26,
       "topicId": "ontap-muc-1",
       "type": "single_choice",
-      "prompt": "Đâu là đặc điểm của giao thức mạng lưới (mesh network) như Zigbee?",
+      "prompt": "Trong mạng mesh Zigbee, các nút có chức năng router giúp mở rộng vùng phủ bằng cách nào?",
       "choices": [
         {
           "id": "A",
@@ -916,7 +922,7 @@
         },
         {
           "id": "B",
-          "text": "Các thiết bị có thể giao tiếp với nhau để mở rộng phạm vi phủ sóng của mạng"
+          "text": "Chuyển tiếp khung giữa các nút để dữ liệu đi qua nhiều chặng."
         },
         {
           "id": "C",
@@ -935,7 +941,8 @@
           "start": 4,
           "end": 4
         }
-      ]
+      ],
+      "explanation": "Thiết bị đầu cuối tiết kiệm điện có thể tham gia mạng mà không chuyển tiếp cho nút khác."
     },
     {
       "id": "ontap-cau-027",
@@ -976,7 +983,7 @@
       "number": 28,
       "topicId": "ontap-muc-1",
       "type": "single_choice",
-      "prompt": "\"Internet of Bodies\" (IoB) là một nhánh của IoMT, bao gồm các thiết bị nào?",
+      "prompt": "Những loại thiết bị nào được bao gồm trong khái niệm Internet of Bodies (IoB)?",
       "choices": [
         {
           "id": "A",
@@ -1003,7 +1010,8 @@
           "start": 5,
           "end": 5
         }
-      ]
+      ],
+      "explanation": "Các thiết bị này tương tác với cơ thể và có thể ghi nhận hoặc trao đổi dữ liệu. Một số thuộc lĩnh vực y tế, số khác dùng cho thể thao hoặc sinh hoạt."
     },
     {
       "id": "ontap-cau-029",
@@ -1120,7 +1128,7 @@
         },
         {
           "id": "B",
-          "text": "Một bản sao kỹ thuật số, ảo của một tài sản hoặc quy trình vật lý, được cập nhật dữ liệu thời gian thực"
+          "text": "Một biểu diễn số của tài sản hoặc quy trình vật lý, được đồng bộ bằng dữ liệu từ đối tượng theo nhu cầu của ứng dụng."
         },
         {
           "id": "C",
@@ -1139,7 +1147,8 @@
           "start": 5,
           "end": 5
         }
-      ]
+      ],
+      "explanation": "Tần suất đồng bộ có thể khác nhau tùy mục đích giám sát, mô phỏng hoặc dự báo."
     },
     {
       "id": "ontap-cau-033",
@@ -1248,7 +1257,7 @@
       "number": 36,
       "topicId": "ontap-muc-1",
       "type": "single_choice",
-      "prompt": "Ngoài lợi ích về kinh tế và tiện nghi, tác động tiêu cực tiềm tàng nào của IoT trên quy mô lớn cần được xã hội quan tâm nhất?",
+      "prompt": "Phương án nào mô tả các rủi ro xã hội cần xem xét khi triển khai IoT quy mô lớn?",
       "choices": [
         {
           "id": "A",
@@ -1260,7 +1269,7 @@
         },
         {
           "id": "C",
-          "text": "Nguy cơ mất việc làm hàng loạt, gia tăng khoảng cách số và các vấn đề về quyền riêng tư, giám sát"
+          "text": "Thay đổi nhu cầu việc làm, gia tăng khoảng cách số và nguy cơ xâm phạm quyền riêng tư."
         },
         {
           "id": "D",
@@ -1275,18 +1284,19 @@
           "start": 6,
           "end": 6
         }
-      ]
+      ],
+      "explanation": "Các rủi ro này liên quan trực tiếp đến con người, khả năng tiếp cận và cách dùng dữ liệu cá nhân."
     },
     {
       "id": "ontap-cau-037",
       "number": 37,
       "topicId": "ontap-muc-1",
       "type": "single_choice",
-      "prompt": "Theo bạn, giữa \"An ninh mạng\" và \"Tiêu chuẩn hóa\", yếu tố nào là rào cản CƠ BẢN HƠN đối với việc người tiêu dùng đại chúng chấp nhận IoT?",
+      "prompt": "Thiết bị nhà thông minh đã tương thích với hệ thống hiện có, nhưng người dùng e ngại bị theo dõi qua camera. Rào cản nào thể hiện trực tiếp trong tình huống này?",
       "choices": [
         {
           "id": "A",
-          "text": "An ninh mạng, vì nó ảnh hưởng trực tiếp đến sự an toàn và lòng tin của người dùng."
+          "text": "An ninh mạng, vì camera có thể bị truy cập trái phép và làm mất lòng tin của người dùng."
         },
         {
           "id": "B",
@@ -1310,14 +1320,14 @@
           "end": 6
         }
       ],
-      "explanation": "Câu hỏi mang tính quan điểm. Đề xuất A khi lấy an toàn và lòng tin của người dùng làm tiêu chí. C cũng có thể bảo vệ được khi xét cả hai rào cản."
+      "explanation": "Tình huống tập trung vào bảo vệ thiết bị và quyền riêng tư của người sử dụng."
     },
     {
       "id": "ontap-cau-038",
       "number": 38,
       "topicId": "ontap-muc-1",
       "type": "single_choice",
-      "prompt": "Trong một hệ thống tưới tiêu thông minh cho một trang trại ở vùng sâu vùng xa, công nghệ kết nối nào giữa cảm biến và gateway là phù hợp nhất?",
+      "prompt": "Các cảm biến tưới tiêu chạy pin gửi vài byte mỗi lần từ cách gateway hàng kilômét. Trang trại tự lắp gateway và khu vực chưa có mạng di động. Chọn công nghệ nào trong các phương án?",
       "choices": [
         {
           "id": "A",
@@ -1344,14 +1354,15 @@
           "start": 6,
           "end": 6
         }
-      ]
+      ],
+      "explanation": "LoRaWAN phù hợp với bản tin nhỏ, tầm xa và có thể tự triển khai. Cần kiểm tra vùng phủ thực tế khi lắp đặt."
     },
     {
       "id": "ontap-cau-039",
       "number": 39,
       "topicId": "ontap-muc-1",
       "type": "single_choice",
-      "prompt": "Về mặt đạo đức, ai nên được coi là chủ sở hữu chính của dữ liệu sức khỏe do thiết bị IoMT thu thập?",
+      "prompt": "Thiết bị IoMT ghi nhận nhịp tim và huyết áp của một bệnh nhân. Ai là chủ thể của các dữ liệu sức khỏe này?",
       "choices": [
         {
           "id": "A",
@@ -1379,7 +1390,7 @@
           "end": 6
         }
       ],
-      "explanation": "D là lựa chọn theo góc độ đạo đức của câu hỏi. Quyền kiểm soát dữ liệu sức khỏe cần phân biệt với quy định pháp lý ở từng nơi."
+      "explanation": "Dữ liệu mô tả trực tiếp tình trạng sức khỏe của bệnh nhân."
     },
     {
       "id": "ontap-cau-040",
@@ -1420,7 +1431,7 @@
       "number": 41,
       "topicId": "ontap-muc-1",
       "type": "single_choice",
-      "prompt": "Vai trò quan trọng nhất của chính phủ trong việc thúc đẩy sự phát triển IoT là gì?",
+      "prompt": "Nhà nước có thể thúc đẩy triển khai IoT an toàn và rộng rãi bằng công cụ chính sách nào?",
       "choices": [
         {
           "id": "A",
@@ -1447,14 +1458,15 @@
           "start": 6,
           "end": 6
         }
-      ]
+      ],
+      "explanation": "Khung pháp lý, tiêu chuẩn kỹ thuật và hạ tầng số giúp các bên có yêu cầu rõ ràng để triển khai."
     },
     {
       "id": "ontap-cau-042",
       "number": 42,
       "topicId": "ontap-muc-1",
       "type": "single_choice",
-      "prompt": "Nếu là CTO của một công ty logistics, sáng kiến IoT nào sau đây sẽ mang lại hiệu quả tức thời và rõ rệt nhất?",
+      "prompt": "Một công ty logistics cần biết vị trí xe và điều kiện của hàng trong container khi đang vận chuyển. Giải pháp IoT nào đáp ứng trực tiếp?",
       "choices": [
         {
           "id": "A",
@@ -1481,7 +1493,8 @@
           "start": 6,
           "end": 7
         }
-      ]
+      ],
+      "explanation": "Thiết bị GPS cung cấp vị trí. Cảm biến có thể đo điều kiện của hàng như nhiệt độ hoặc độ ẩm."
     },
     {
       "id": "ontap-cau-043",
@@ -1624,7 +1637,7 @@
       "number": 47,
       "topicId": "ontap-muc-1",
       "type": "single_choice",
-      "prompt": "Để cải thiện an toàn cho công nhân xây dựng, giải pháp IoT nào sau đây là hiệu quả nhất?",
+      "prompt": "Công trường cần phát hiện công nhân bị ngã và gửi tín hiệu SOS ngay cả ở khu vực khuất camera. Thiết bị nào đáp ứng trực tiếp?",
       "choices": [
         {
           "id": "A",
@@ -1651,14 +1664,15 @@
           "start": 7,
           "end": 7
         }
-      ]
+      ],
+      "explanation": "Cảm biến trên người công nhân có thể nhận biết dấu hiệu té ngã và gửi cảnh báo qua kênh liên lạc."
     },
     {
       "id": "ontap-cau-048",
       "number": 48,
       "topicId": "ontap-muc-1",
       "type": "single_choice",
-      "prompt": "Điều gì mô tả đúng nhất về tương lai của các hệ sinh thái nhà thông minh?",
+      "prompt": "Matter giúp gì khi người dùng muốn kết hợp thiết bị nhà thông minh từ các hãng khác nhau?",
       "choices": [
         {
           "id": "A",
@@ -1666,7 +1680,7 @@
         },
         {
           "id": "B",
-          "text": "Sẽ có một chuẩn mở chung (như Matter) làm nền tảng, nhưng các hãng lớn vẫn cạnh tranh bằng các dịch vụ giá trị gia tăng."
+          "text": "Cung cấp chuẩn tương tác chung. Các hãng vẫn có thể cung cấp dịch vụ và tính năng riêng."
         },
         {
           "id": "C",
@@ -1686,14 +1700,18 @@
           "end": 7
         }
       ],
-      "explanation": "B là kịch bản dự báo phù hợp nhất trong các phương án, với Matter hỗ trợ khả năng tương tác giữa các hệ sinh thái."
+      "explanation": "Matter chuẩn hóa cách trao đổi và điều khiển các loại thiết bị được hỗ trợ.",
+      "answerReference": {
+        "label": "Connectivity Standards Alliance về Matter",
+        "url": "https://csa-iot.org/all-solutions/matter/matter-faq/"
+      }
     },
     {
       "id": "ontap-cau-049",
       "number": 49,
       "topicId": "ontap-muc-1",
       "type": "single_choice",
-      "prompt": "Thách thức lớn nhất trong việc hiện thực hóa một thế giới IoT thông minh toàn diện được cho là:",
+      "prompt": "Người dân từ chối lắp cảm biến vì chưa tin cách dữ liệu được sử dụng và chưa rõ ai chịu trách nhiệm. Đây là nhóm thách thức nào?",
       "choices": [
         {
           "id": "A",
@@ -1721,14 +1739,14 @@
           "end": 7
         }
       ],
-      "explanation": "B là lựa chọn theo trọng tâm xã hội của câu hỏi. Mức độ quan trọng của các rào cản phụ thuộc từng dự án."
+      "explanation": "Lòng tin, quy định và sự chấp nhận của người dùng là các vấn đề xã hội."
     },
     {
       "id": "ontap-cau-050",
       "number": 50,
       "topicId": "ontap-muc-1",
       "type": "single_choice",
-      "prompt": "Ứng dụng IoT nào sau đây có tiềm năng tạo ra sự đột phá lớn nhất cho sức khỏe con người trong tương lai?",
+      "prompt": "Ứng dụng nào đáp ứng đồng thời hai yêu cầu: thu tín hiệu sinh học liên tục và phân tích để cảnh báo khi có dấu hiệu bất thường?",
       "choices": [
         {
           "id": "A",
@@ -1740,7 +1758,7 @@
         },
         {
           "id": "C",
-          "text": "Hệ thống giám sát sức khỏe liên tục bằng cảm biến sinh học, kết hợp AI để phòng bệnh cá nhân hóa"
+          "text": "Hệ thống theo dõi sức khỏe liên tục bằng cảm biến sinh học và phân tích dữ liệu để phát cảnh báo."
         },
         {
           "id": "D",
@@ -1755,7 +1773,8 @@
           "start": 8,
           "end": 8
         }
-      ]
+      ],
+      "explanation": "Giải pháp kết hợp lấy mẫu liên tục với đánh giá diễn biến của các tín hiệu."
     },
     {
       "id": "ontap-cau-051",
@@ -1830,7 +1849,7 @@
       "number": 53,
       "topicId": "ontap-muc-2",
       "type": "single_choice",
-      "prompt": "Hai công nghệ mạng tầm ngắn (WPAN) nào sau đây phổ biến nhất trong lĩnh vực nhà thông minh?",
+      "prompt": "Cặp nào gồm hai công nghệ mạng cá nhân không dây dùng trong nhà thông minh?",
       "choices": [
         {
           "id": "A",
@@ -1857,7 +1876,8 @@
           "start": 8,
           "end": 8
         }
-      ]
+      ],
+      "explanation": "Zigbee và Z-Wave đều hỗ trợ kết nối các thiết bị trong phạm vi nhà."
     },
     {
       "id": "ontap-cau-054",
@@ -1966,7 +1986,7 @@
       "number": 57,
       "topicId": "ontap-muc-2",
       "type": "single_choice",
-      "prompt": "CoAP được coi là phiên bản \"nhẹ\" của giao thức nào sau đây?",
+      "prompt": "CoAP được thiết kế cho thiết bị hạn chế tài nguyên. Về ngữ nghĩa REST yêu cầu–phản hồi, nó tương tự giao thức nào?",
       "choices": [
         {
           "id": "A",
@@ -2039,7 +2059,7 @@
       "number": 59,
       "topicId": "ontap-muc-2",
       "type": "single_choice",
-      "prompt": "Đâu là hai nhà cung cấp nền tảng đám mây IoT hàng đầu thế giới?",
+      "prompt": "Cặp nào gồm hai nền tảng cloud IoT được nêu trong bài giảng?",
       "choices": [
         {
           "id": "A",
@@ -2051,7 +2071,7 @@
         },
         {
           "id": "C",
-          "text": "Amazon Web Services (AWS) và Microsoft Azure."
+          "text": "AWS IoT và Azure IoT."
         },
         {
           "id": "D",
@@ -2066,7 +2086,8 @@
           "start": 9,
           "end": 9
         }
-      ]
+      ],
+      "explanation": "Đây là hai ví dụ trong slide tổng quan về các nền tảng đám mây IoT."
     },
     {
       "id": "ontap-cau-060",
@@ -2345,7 +2366,7 @@
       "number": 68,
       "topicId": "ontap-muc-2",
       "type": "single_choice",
-      "prompt": "Đâu là thách thức được quan tâm hàng đầu khi triển khai các hệ thống IoT?",
+      "prompt": "Nhóm thách thức nào bao gồm bảo vệ danh tính thiết bị, chống sửa dữ liệu và ngăn truy cập trái phép?",
       "choices": [
         {
           "id": "A",
@@ -2372,7 +2393,8 @@
           "start": 10,
           "end": 10
         }
-      ]
+      ],
+      "explanation": "Các mục tiêu này thuộc bảo mật hệ thống IoT."
     },
     {
       "id": "ontap-cau-069",
@@ -2481,11 +2503,11 @@
       "number": 72,
       "topicId": "ontap-muc-2",
       "type": "single_choice",
-      "prompt": "Điểm khác biệt cơ bản về mặt kỹ thuật giữa Zigbee và Z-Wave là gì?",
+      "prompt": "Zigbee thường gặp trong nhà thông minh và Z-Wave cổ điển khác nhau thế nào về băng tần?",
       "choices": [
         {
           "id": "A",
-          "text": "Zigbee nhanh hơn và dùng băng tần 2.4 GHz, trong khi Z-Wave chậm hơn nhưng dùng băng tần sub-1GHz ít nhiễu hơn."
+          "text": "Zigbee thường dùng 2,4 GHz. Z-Wave cổ điển dùng các băng tần dưới 1 GHz tùy khu vực."
         },
         {
           "id": "B",
@@ -2508,14 +2530,15 @@
           "start": 10,
           "end": 10
         }
-      ]
+      ],
+      "explanation": "Điều kiện vô tuyến, kênh, cấu hình và biến thể tiêu chuẩn đều ảnh hưởng đến tốc độ và nhiễu thực tế."
     },
     {
       "id": "ontap-cau-073",
       "number": 73,
       "topicId": "ontap-muc-2",
       "type": "single_choice",
-      "prompt": "So sánh LoRaWAN và NB-IoT, lựa chọn nào cho phép một tổ chức tự xây dựng và quản lý mạng riêng mà không phải trả phí thuê bao?",
+      "prompt": "Một tổ chức muốn tự đặt gateway LPWAN để nhận tín hiệu cảm biến từ xa trên băng tần miễn cấp phép được phép dùng tại khu vực. Chọn công nghệ nào?",
       "choices": [
         {
           "id": "A",
@@ -2523,7 +2546,7 @@
         },
         {
           "id": "B",
-          "text": "Cả hai đều cho phép."
+          "text": "LTE-M."
         },
         {
           "id": "C",
@@ -2531,7 +2554,7 @@
         },
         {
           "id": "D",
-          "text": "Cả hai đều không cho phép, phải phụ thuộc vào nhà mạng."
+          "text": "NFC."
         }
       ],
       "correctChoiceId": "C",
@@ -2542,14 +2565,15 @@
           "start": 10,
           "end": 11
         }
-      ]
+      ],
+      "explanation": "LoRaWAN hỗ trợ mạng LPWAN do tổ chức tự vận hành. NB-IoT và LTE-M dùng phổ tần di động được cấp phép."
     },
     {
       "id": "ontap-cau-074",
       "number": 74,
       "topicId": "ontap-muc-2",
       "type": "single_choice",
-      "prompt": "Tại sao Wi-Fi HaLow được coi là công nghệ \"lai\" giữa WPAN và LPWAN?",
+      "prompt": "Đặc điểm nào mô tả đúng Wi-Fi HaLow?",
       "choices": [
         {
           "id": "A",
@@ -2557,7 +2581,7 @@
         },
         {
           "id": "B",
-          "text": "Vì nó có tầm phủ sóng xa và tiêu thụ năng lượng thấp (giống LPWAN) nhưng vẫn duy trì tốc độ dữ liệu tương đối cao (giống WPAN)."
+          "text": "Wi-Fi dựa trên IEEE 802.11ah hoạt động dưới 1 GHz, hướng tới tầm phủ xa và thiết bị công suất thấp."
         },
         {
           "id": "C",
@@ -2577,14 +2601,14 @@
           "end": 11
         }
       ],
-      "explanation": "Wi-Fi HaLow là Wi-Fi sub-1 GHz. “Lai” trong câu hỏi chỉ là cách so sánh tầm phủ, điện năng và tốc độ."
+      "explanation": "HaLow là một công nghệ Wi-Fi sử dụng băng tần dưới 1 GHz."
     },
     {
       "id": "ontap-cau-075",
       "number": 75,
       "topicId": "ontap-muc-2",
       "type": "single_choice",
-      "prompt": "Mô hình \"publish/subscribe\" của MQTT giúp ích gì cho các thiết bị IoT có kết nối mạng không ổn định?",
+      "prompt": "MQTT có thể giao các bản tin QoS 1 hoặc 2 được gửi trong khi một subscriber mất mạng bằng cách nào?",
       "choices": [
         {
           "id": "A",
@@ -2592,7 +2616,7 @@
         },
         {
           "id": "B",
-          "text": "Nó tách rời bên gửi và bên nhận, cho phép broker lưu và chuyển tiếp tin nhắn khi thiết bị kết nối lại."
+          "text": "Broker có thể giữ bản tin cho phiên còn hiệu lực và giao lại khi subscriber kết nối lại đúng phiên."
         },
         {
           "id": "C",
@@ -2612,7 +2636,11 @@
           "end": 11
         }
       ],
-      "explanation": "Lưu và phát lại bản tin khi client kết nối lại phụ thuộc cấu hình phiên, mức QoS và chính sách của broker."
+      "explanation": "Việc giao sau khi kết nối lại phụ thuộc phiên, QoS của bản tin và quy tắc hết hạn.",
+      "answerReference": {
+        "label": "OASIS MQTT 5.0",
+        "url": "https://docs.oasis-open.org/mqtt/mqtt/v5.0/os/mqtt-v5.0-os.html"
+      }
     },
     {
       "id": "ontap-cau-076",
@@ -2721,7 +2749,7 @@
       "number": 79,
       "topicId": "ontap-muc-2",
       "type": "single_choice",
-      "prompt": "Việc Google ngừng cung cấp dịch vụ IoT Core cho thấy xu hướng gì trên thị trường nền tảng IoT đám mây?",
+      "prompt": "Một dịch vụ kết nối IoT dừng hoạt động. Quyết định thiết kế nào giúp giảm công sức chuyển thiết bị sang nhà cung cấp khác?",
       "choices": [
         {
           "id": "A",
@@ -2729,7 +2757,7 @@
         },
         {
           "id": "B",
-          "text": "Việc chỉ cung cấp kết nối đơn lẻ là không đủ, giá trị nằm ở việc xây dựng một hệ sinh thái toàn diện tích hợp phân tích và AI."
+          "text": "Dùng giao thức chuẩn, cho phép cấu hình lại điểm kết nối và chứng chỉ, đồng thời tách logic xử lý dữ liệu khỏi dịch vụ kết nối."
         },
         {
           "id": "C",
@@ -2749,7 +2777,7 @@
           "end": 11
         }
       ],
-      "explanation": "B là cách diễn giải theo hướng tích hợp dịch vụ và phân tích. Quyết định dừng một sản phẩm không đủ để kết luận cho toàn thị trường."
+      "explanation": "Các thiết bị và ứng dụng có thể chuyển đổi từng phần khi hợp đồng giao tiếp và cấu hình được quản lý riêng."
     },
     {
       "id": "ontap-cau-080",
@@ -2790,7 +2818,7 @@
       "number": 81,
       "topicId": "ontap-muc-2",
       "type": "single_choice",
-      "prompt": "Tại sao LTE-M hỗ trợ các thiết bị di động (ví dụ: thiết bị theo dõi tài sản) tốt hơn NB-IoT?",
+      "prompt": "Tính năng nào của LTE-M giúp thiết bị theo dõi đang di chuyển duy trì liên lạc khi đổi vùng phủ của trạm phát?",
       "choices": [
         {
           "id": "A",
@@ -2802,7 +2830,7 @@
         },
         {
           "id": "C",
-          "text": "Vì LTE-M hỗ trợ đầy đủ tính năng chuyển vùng (handover) giữa các trạm phát sóng, trong khi NB-IoT thì không."
+          "text": "LTE-M hỗ trợ chuyển giao giữa các ô khi thiết bị đang kết nối."
         },
         {
           "id": "D",
@@ -2818,7 +2846,11 @@
           "end": 12
         }
       ],
-      "explanation": "C là lựa chọn gần nhất. LTE-M có lợi thế về hỗ trợ di động, còn khả năng cụ thể của NB-IoT phụ thuộc phiên bản và triển khai."
+      "explanation": "Khả năng thiết bị và mạng hỗ trợ di động phụ thuộc cấu hình thực tế và phiên bản tiêu chuẩn.",
+      "answerReference": {
+        "label": "GSMA về triển khai LTE-M và NB-IoT",
+        "url": "https://www.gsma.com/solutions-and-impact/technologies/internet-of-things/gsma_resources/enable-seamless-mobile-iot-deployments/"
+      }
     },
     {
       "id": "ontap-cau-082",
@@ -2859,7 +2891,7 @@
       "number": 83,
       "topicId": "ontap-muc-2",
       "type": "single_choice",
-      "prompt": "Tại sao DDS là lựa chọn hàng đầu cho các hệ thống tự hành như xe tự lái?",
+      "prompt": "Một hệ thống điều khiển phân tán cần publish/subscribe theo dữ liệu, truyền trực tiếp giữa các nút và cấu hình QoS. Phương án nào mô tả DDS đúng?",
       "choices": [
         {
           "id": "A",
@@ -2871,7 +2903,7 @@
         },
         {
           "id": "C",
-          "text": "Vì nó cung cấp giao tiếp peer-to-peer với độ trễ cực thấp và độ tin cậy cao, cần thiết cho việc ra quyết định tức thì."
+          "text": "DDS hỗ trợ publish/subscribe hướng dữ liệu, kết nối ngang hàng và các chính sách QoS."
         },
         {
           "id": "D",
@@ -2886,7 +2918,8 @@
           "start": 12,
           "end": 12
         }
-      ]
+      ],
+      "explanation": "Các chính sách QoS giúp cấu hình những thuộc tính như độ tin cậy và thời hạn chuyển dữ liệu."
     },
     {
       "id": "ontap-cau-084",
@@ -2961,7 +2994,7 @@
       "number": 86,
       "topicId": "ontap-muc-2",
       "type": "single_choice",
-      "prompt": "Trong MQTT, mức Chất lượng Dịch vụ (QoS) nào đảm bảo tin nhắn được gửi \"chính xác một lần\"?",
+      "prompt": "Trong MQTT, mức QoS nào được đặc tả để phân phối đúng một lần giữa hai đầu của một lượt truyền MQTT?",
       "choices": [
         {
           "id": "A",
@@ -2988,7 +3021,12 @@
           "start": 12,
           "end": 12
         }
-      ]
+      ],
+      "explanation": "QoS 2 dùng một trao đổi xác nhận bổ sung. Mức QoS được áp dụng cho từng lượt truyền MQTT.",
+      "answerReference": {
+        "label": "OASIS MQTT 5.0",
+        "url": "https://docs.oasis-open.org/mqtt/mqtt/v5.0/os/mqtt-v5.0-os.html"
+      }
     },
     {
       "id": "ontap-cau-087",
@@ -3097,7 +3135,7 @@
       "number": 90,
       "topicId": "ontap-muc-2",
       "type": "single_choice",
-      "prompt": "Một nhà máy cần giám sát rung động của các máy móc để dự đoán sự cố, yêu cầu độ trễ cực thấp và giao tiếp trực tiếp giữa các máy. Nếu chọn MQTT, rủi ro lớn nhất là gì?",
+      "prompt": "Nhà máy cần trao đổi dữ liệu trực tiếp giữa các máy. Kiến trúc được đề xuất dùng MQTT qua một broker duy nhất. Hạn chế nào cần xem xét?",
       "choices": [
         {
           "id": "A",
@@ -3105,7 +3143,7 @@
         },
         {
           "id": "B",
-          "text": "Broker trung tâm sẽ tạo ra độ trễ và là một điểm lỗi đơn (single point of failure)."
+          "text": "Bản tin phải đi qua broker, làm phát sinh thêm chặng xử lý. Broker duy nhất cũng là một điểm lỗi đơn."
         },
         {
           "id": "C",
@@ -3124,7 +3162,8 @@
           "start": 13,
           "end": 13
         }
-      ]
+      ],
+      "explanation": "Có thể thiết kế broker dự phòng, nhưng MQTT qua broker vẫn có một thành phần trung gian."
     },
     {
       "id": "ontap-cau-091",
@@ -3165,7 +3204,7 @@
       "number": 92,
       "topicId": "ontap-muc-2",
       "type": "single_choice",
-      "prompt": "Mạng 5G sẽ mang lại lợi ích đột phá nào cho các ứng dụng IoT như xe tự lái?",
+      "prompt": "Khi thiết bị giao thông dùng mạng 5G, phát biểu nào đúng về thời gian phản hồi từ thiết bị đến ứng dụng?",
       "choices": [
         {
           "id": "A",
@@ -3177,7 +3216,7 @@
         },
         {
           "id": "C",
-          "text": "Cung cấp băng thông cực cao và độ trễ siêu thấp, cho phép ra quyết định và giao tiếp gần như tức thì."
+          "text": "5G có thể giảm độ trễ truy cập vô tuyến. Độ trễ đầu cuối còn phụ thuộc mạng lõi và vị trí xử lý."
         },
         {
           "id": "D",
@@ -3192,7 +3231,8 @@
           "start": 13,
           "end": 13
         }
-      ]
+      ],
+      "explanation": "Ứng dụng điều khiển cần đo độ trễ của toàn bộ vòng phản hồi theo điều kiện triển khai."
     },
     {
       "id": "ontap-cau-093",
@@ -3233,7 +3273,7 @@
       "number": 94,
       "topicId": "ontap-muc-2",
       "type": "single_choice",
-      "prompt": "Đối với ứng dụng cảm biến đỗ xe thông minh được đặt dưới lòng đất trong các bãi đỗ xe đô thị, công nghệ LPWAN nào là phù hợp nhất do khả năng thâm nhập tín hiệu tốt?",
+      "prompt": "Bãi đỗ xe ngầm đã đo được vùng phủ NB-IoT đủ ổn định. Ba công nghệ còn lại đều không có vùng phủ và dự án không lắp gateway mới. Chọn công nghệ nào?",
       "choices": [
         {
           "id": "A",
@@ -3261,7 +3301,7 @@
           "end": 13
         }
       ],
-      "explanation": "C là phương án phù hợp theo giả thiết bài tập về độ phủ trong nhà hoặc dưới đất. Khảo sát sóng tại vị trí lắp đặt vẫn quyết định lựa chọn."
+      "explanation": "Kết quả khảo sát thực địa là căn cứ của lựa chọn trong tình huống này."
     },
     {
       "id": "ontap-cau-095",
@@ -3302,7 +3342,7 @@
       "number": 96,
       "topicId": "ontap-muc-2",
       "type": "single_choice",
-      "prompt": "Một startup phát triển thiết bị đeo theo dõi sức khỏe cần kết nối với điện thoại thông minh. Tại sao Bluetooth LE (BLE) là lựa chọn thực tế hơn Wi-Fi HaLow?",
+      "prompt": "Điện thoại người dùng hỗ trợ BLE nhưng không hỗ trợ Wi-Fi HaLow. Vì sao BLE phù hợp để kết nối trực tiếp thiết bị đeo?",
       "choices": [
         {
           "id": "A",
@@ -3310,7 +3350,7 @@
         },
         {
           "id": "B",
-          "text": "Vì BLE được tích hợp sẵn trong mọi điện thoại thông minh, trong khi Wi-Fi HaLow thì không."
+          "text": "Điện thoại có thể giao tiếp BLE trực tiếp với thiết bị đeo mà không cần phần cứng mạng bổ sung."
         },
         {
           "id": "C",
@@ -3330,7 +3370,7 @@
           "end": 14
         }
       ],
-      "explanation": "BLE phổ biến trên điện thoại và phù hợp cho kết nối thiết bị đeo. Khả năng hỗ trợ phụ thuộc từng mẫu điện thoại."
+      "explanation": "BLE hỗ trợ trao đổi dữ liệu ở cự ly ngắn với thiết bị tiêu thụ ít điện."
     },
     {
       "id": "ontap-cau-097",
@@ -3405,7 +3445,7 @@
       "number": 99,
       "topicId": "ontap-muc-3",
       "type": "single_choice",
-      "prompt": "Ngôn ngữ lập trình nào được coi là tiêu chuẩn và phổ biến nhất cho các thiết bị vi điều khiển có tài nguyên hạn chế (RAM < 10KB)?",
+      "prompt": "Trong các lựa chọn sau, ngôn ngữ nào thường biên dịch trực tiếp thành mã máy và được dùng cho vi điều khiển hạn chế RAM?",
       "choices": [
         {
           "id": "A",
@@ -3432,7 +3472,8 @@
           "start": 14,
           "end": 14
         }
-      ]
+      ],
+      "explanation": "C và C++ có thể tạo mã máy cho MCU và cho phép kiểm soát trực tiếp bộ nhớ, ngoại vi."
     },
     {
       "id": "ontap-cau-100",
@@ -3473,7 +3514,7 @@
       "number": 101,
       "topicId": "ontap-muc-3",
       "type": "single_choice",
-      "prompt": "ESP32 nổi bật so với Arduino Uno nhờ tính năng tích hợp nào?",
+      "prompt": "ESP32 thế hệ đầu có tính năng vô tuyến tích hợp nào khác Arduino Uno R3?",
       "choices": [
         {
           "id": "A",
@@ -3500,7 +3541,8 @@
           "start": 14,
           "end": 14
         }
-      ]
+      ],
+      "explanation": "ESP32 thế hệ đầu tích hợp Wi-Fi và Bluetooth. Khả năng vô tuyến của các biến thể khác phụ thuộc SoC."
     },
     {
       "id": "ontap-cau-102",
@@ -3609,7 +3651,7 @@
       "number": 105,
       "topicId": "ontap-muc-3",
       "type": "single_choice",
-      "prompt": "Định dạng dữ liệu phổ biến nhất để trao đổi thông tin trong IoT hiện đại là gì?",
+      "prompt": "Định dạng văn bản nào biểu diễn đối tượng bằng các cặp tên–giá trị, đồng thời hỗ trợ mảng và được MQTT hoặc HTTP vận chuyển như dữ liệu ứng dụng?",
       "choices": [
         {
           "id": "A",
@@ -3636,7 +3678,8 @@
           "start": 15,
           "end": 15
         }
-      ]
+      ],
+      "explanation": "JSON định nghĩa đối tượng, mảng và các kiểu giá trị như chuỗi, số và boolean."
     },
     {
       "id": "ontap-cau-106",
@@ -3711,7 +3754,7 @@
       "number": 108,
       "topicId": "ontap-muc-3",
       "type": "single_choice",
-      "prompt": "Giao thức nào sử dụng UDP làm nền tảng vận chuyển?",
+      "prompt": "Giao thức IoT nào được đặc tả để chạy qua UDP trong RFC 7252?",
       "choices": [
         {
           "id": "A",
@@ -3739,9 +3782,9 @@
           "end": 15
         }
       ],
-      "explanation": "CoAP trong cấu hình điển hình dùng UDP. Có đặc tả riêng cho CoAP trên các phương tiện truyền tải khác.",
+      "explanation": "RFC 7252 định nghĩa CoAP qua UDP. Các đặc tả khác bổ sung thêm phương tiện truyền tải.",
       "answerReference": {
-        "label": "Nguồn đối chiếu",
+        "label": "IETF RFC 7252",
         "url": "https://www.rfc-editor.org/rfc/rfc7252.html"
       }
     },
@@ -3860,7 +3903,7 @@
         },
         {
           "id": "B",
-          "text": "Cho phép ứng dụng tương tác với trạng thái thiết bị ngay cả khi thiết bị offline"
+          "text": "Lưu trạng thái báo cáo và trạng thái mong muốn để ứng dụng có thể đọc hoặc cập nhật bản biểu diễn khi thiết bị ngoại tuyến."
         },
         {
           "id": "C",
@@ -3879,7 +3922,8 @@
           "start": 16,
           "end": 16
         }
-      ]
+      ],
+      "explanation": "Khi kết nối lại, thiết bị có thể đồng bộ với Device Shadow để xử lý trạng thái mong muốn."
     },
     {
       "id": "ontap-cau-113",
@@ -3954,11 +3998,11 @@
       "number": 115,
       "topicId": "ontap-muc-3",
       "type": "single_choice",
-      "prompt": "Khi thiết kế hệ thống chạy bằng pin lâu năm, tại sao CoAP có thể tốt hơn MQTT?",
+      "prompt": "Một nút cảm biến thức ngắn và chỉ thỉnh thoảng gửi một yêu cầu. CoAP qua UDP có thể giảm phần trao đổi nào?",
       "choices": [
         {
           "id": "A",
-          "text": "Vì CoAP không cần kết nối TCP liên tục (Keep-alive)"
+          "text": "Không cần duy trì hoặc bắt tay phiên TCP cho các yêu cầu CoAP qua UDP."
         },
         {
           "id": "B",
@@ -3982,7 +4026,11 @@
           "end": 16
         }
       ],
-      "explanation": "A phù hợp khi dùng CoAP trên UDP. Mức tiết kiệm năng lượng thực tế còn phụ thuộc nhịp gửi, số lần truyền lại và cách duy trì kết nối."
+      "explanation": "Lợi ích về điện năng phụ thuộc tần suất gửi, truyền lại và cấu hình bảo mật.",
+      "answerReference": {
+        "label": "IETF RFC 7252",
+        "url": "https://www.rfc-editor.org/rfc/rfc7252.html"
+      }
     },
     {
       "id": "ontap-cau-116",
@@ -4023,7 +4071,7 @@
       "number": 117,
       "topicId": "ontap-muc-3",
       "type": "single_choice",
-      "prompt": "Để bảo mật kết nối MQTT ở mức cao nhất, phương pháp nào được khuyến nghị?",
+      "prompt": "Biện pháp nào cho phép cả thiết bị và broker MQTT xác thực nhau bằng chứng chỉ số?",
       "choices": [
         {
           "id": "A",
@@ -4050,7 +4098,8 @@
           "start": 16,
           "end": 16
         }
-      ]
+      ],
+      "explanation": "Trong mTLS, hai bên xác minh chứng chỉ và bằng chứng sở hữu khóa riêng của phía còn lại."
     },
     {
       "id": "ontap-cau-118",
@@ -4091,7 +4140,7 @@
       "number": 119,
       "topicId": "ontap-muc-3",
       "type": "single_choice",
-      "prompt": "Google Cloud IoT Core đã bị khai tử. Giải pháp thay thế nào cho phép giữ nguyên cấu hình thiết bị MQTT?",
+      "prompt": "Giải pháp nào có thể hỗ trợ di chuyển đội thiết bị MQTT đang dùng Google Cloud IoT Core sang dịch vụ khác?",
       "choices": [
         {
           "id": "A",
@@ -4099,7 +4148,7 @@
         },
         {
           "id": "B",
-          "text": "Sử dụng các dịch vụ có công cụ di chuyển tự động như ClearBlade"
+          "text": "Dùng dịch vụ có công cụ di chuyển tương thích MQTT, chẳng hạn ClearBlade, rồi kiểm tra cấu hình kết nối của thiết bị."
         },
         {
           "id": "C",
@@ -4119,11 +4168,7 @@
           "end": 16
         }
       ],
-      "explanation": "B là phương án di chuyển gần nhất. Tài liệu ClearBlade có lưu ý về địa chỉ kết nối và chứng chỉ gốc tùy thiết bị.",
-      "answerReference": {
-        "label": "Nguồn đối chiếu",
-        "url": "https://www.clearblade.com/wp-content/uploads/2023/01/ClearBlade-Google-IoT-Core-Migration-Website.pdf"
-      }
+      "explanation": "Quá trình di chuyển có thể cần đổi endpoint, chứng chỉ tin cậy hoặc chính sách xác thực."
     },
     {
       "id": "ontap-cau-120",
@@ -4164,7 +4209,7 @@
       "number": 121,
       "topicId": "ontap-muc-3",
       "type": "single_choice",
-      "prompt": "Trong lập trình ESP32, \"Deep Sleep\" giúp ích gì?",
+      "prompt": "ESP32 dùng chế độ Deep Sleep để làm gì?",
       "choices": [
         {
           "id": "A",
@@ -4172,7 +4217,7 @@
         },
         {
           "id": "B",
-          "text": "Giảm tiêu thụ năng lượng xuống mức micro-ampere"
+          "text": "Giảm dòng tiêu thụ khi thiết bị chờ thức dậy."
         },
         {
           "id": "C",
@@ -4191,7 +4236,8 @@
           "start": 17,
           "end": 17
         }
-      ]
+      ],
+      "explanation": "Dòng thực tế tùy biến thể ESP32, bo mạch, ngoại vi và cấu hình đánh thức."
     },
     {
       "id": "ontap-cau-122",
@@ -4240,7 +4286,7 @@
         },
         {
           "id": "B",
-          "text": "Là phiên bản Kubernetes rút gọn, nhẹ (<100MB), tối ưu cho thiết bị biên"
+          "text": "Một bản phân phối Kubernetes gọn nhẹ, phù hợp cho triển khai ở biên."
         },
         {
           "id": "C",
@@ -4259,14 +4305,15 @@
           "start": 17,
           "end": 17
         }
-      ]
+      ],
+      "explanation": "K3s giảm yêu cầu triển khai và tài nguyên so với các cấu hình Kubernetes nhiều thành phần."
     },
     {
       "id": "ontap-cau-124",
       "number": 124,
       "topicId": "ontap-muc-3",
       "type": "single_choice",
-      "prompt": "Trong kiến trúc Microservices của ThingsBoard, công nghệ nào thường được dùng để trao đổi tin nhắn giữa các dịch vụ (services)?",
+      "prompt": "Trong kiến trúc cụm microservices của ThingsBoard, công nghệ hàng đợi nào được tài liệu kiến trúc mô tả là lựa chọn cho môi trường cụm?",
       "choices": [
         {
           "id": "A",
@@ -4274,7 +4321,7 @@
         },
         {
           "id": "B",
-          "text": "Kafka hoặc RabbitMQ"
+          "text": "Apache Kafka."
         },
         {
           "id": "C",
@@ -4294,9 +4341,9 @@
           "end": 17
         }
       ],
-      "explanation": "Kafka là lựa chọn chính được mô tả cho hàng đợi nội bộ của cụm ThingsBoard. Khả năng dùng backend khác phụ thuộc cấu hình và phiên bản.",
+      "explanation": "ThingsBoard dùng lớp hàng đợi cho giao tiếp nội bộ. Backend phù hợp phụ thuộc kiểu triển khai.",
       "answerReference": {
-        "label": "Nguồn đối chiếu",
+        "label": "ThingsBoard Queue",
         "url": "https://thingsboard.io/docs/reference/architecture/queue/"
       }
     },
@@ -4339,7 +4386,7 @@
       "number": 126,
       "topicId": "ontap-muc-3",
       "type": "single_choice",
-      "prompt": "Global Interpreter Lock\" (GIL) trong Python gây trở ngại gì cho ứng dụng IoT Gateway hiệu năng cao?",
+      "prompt": "Trong bản CPython đang bật Global Interpreter Lock (GIL), giới hạn nào ảnh hưởng đến tác vụ tính toán CPU chạy nhiều luồng?",
       "choices": [
         {
           "id": "A",
@@ -4347,7 +4394,7 @@
         },
         {
           "id": "B",
-          "text": "Giới hạn khả năng thực thi đa luồng thực sự (true parallelism) trên CPU đa nhân"
+          "text": "Trong một trình thông dịch có GIL, tại một thời điểm chỉ một luồng thực thi bytecode Python."
         },
         {
           "id": "C",
@@ -4367,14 +4414,18 @@
           "end": 17
         }
       ],
-      "explanation": "GIL giới hạn việc thực thi bytecode Python đồng thời trong một tiến trình CPython thông thường. Câu hỏi xét cấu hình có GIL."
+      "explanation": "Giới hạn này chủ yếu liên quan đến mã Python dùng CPU. Tác vụ I/O hoặc thư viện giải phóng GIL có thể hoạt động khác.",
+      "answerReference": {
+        "label": "Tài liệu Python về GIL",
+        "url": "https://docs.python.org/3/glossary.html#term-global-interpreter-lock"
+      }
     },
     {
       "id": "ontap-cau-127",
       "number": 127,
       "topicId": "ontap-muc-3",
       "type": "single_choice",
-      "prompt": "Để thực hiện \"Secure Boot\" trên ESP32, khóa (key) bảo mật cần được lưu ở đâu?",
+      "prompt": "Trên ESP32-S3 dùng Secure Boot v2, giá trị băm của khóa công khai dùng để xác minh chữ ký được lưu ở đâu?",
       "choices": [
         {
           "id": "A",
@@ -4386,7 +4437,7 @@
         },
         {
           "id": "C",
-          "text": "Trong bộ nhớ eFuse (One-time programmable)"
+          "text": "Trong eFuse của thiết bị."
         },
         {
           "id": "D",
@@ -4402,9 +4453,9 @@
           "end": 17
         }
       ],
-      "explanation": "C phù hợp về vị trí lưu vật liệu xác minh. Secure Boot v2 lưu digest của khóa công khai trong eFuse. Khóa riêng dùng ký được giữ ở hệ thống ký.",
+      "explanation": "Thiết bị đối chiếu giá trị băm để xác minh khóa công khai. Khóa riêng được giữ trong hệ thống ký firmware.",
       "answerReference": {
-        "label": "Nguồn đối chiếu",
+        "label": "Espressif ESP32-S3 Secure Boot v2",
         "url": "https://docs.espressif.com/projects/esp-idf/en/stable/esp32s3/security/secure-boot-v2.html"
       }
     },
@@ -4421,7 +4472,7 @@
         },
         {
           "id": "B",
-          "text": "Thiết bị tự động đăng ký và nhận quyền khi kết nối lần đầu tiên bằng chứng chỉ CA gốc"
+          "text": "Thiết bị trình chứng chỉ riêng do CA đã đăng ký ký. AWS IoT dùng mẫu provisioning để đăng ký thiết bị khi nó kết nối lần đầu."
         },
         {
           "id": "C",
@@ -4441,9 +4492,9 @@
           "end": 18
         }
       ],
-      "explanation": "JITP dùng chứng chỉ của thiết bị do CA đã đăng ký ký, cùng provisioning template, để tự đăng ký khi kết nối lần đầu.",
+      "explanation": "Mẫu provisioning xác định tài nguyên, chính sách và thông tin được gán khi đăng ký. Thiết bị dùng khóa riêng và chứng chỉ của chính nó.",
       "answerReference": {
-        "label": "Nguồn đối chiếu",
+        "label": "AWS IoT Just-in-Time Provisioning",
         "url": "https://docs.aws.amazon.com/iot/latest/developerguide/jit-provisioning.html"
       }
     },
@@ -4452,11 +4503,11 @@
       "number": 129,
       "topicId": "ontap-muc-3",
       "type": "single_choice",
-      "prompt": "LwM2M sử dụng cơ chế nào để tối ưu hóa việc truyền dữ liệu firmware lớn qua mạng NB-IoT hẹp?",
+      "prompt": "Khi thiết bị dùng LwM2M qua CoAP để lấy gói firmware lớn, cơ chế CoAP nào cho phép tải phần dữ liệu nhỏ theo từng lượt?",
       "choices": [
         {
           "id": "A",
-          "text": "Block-wise transfers"
+          "text": "Truyền theo khối (block-wise transfer)."
         },
         {
           "id": "B",
@@ -4479,14 +4530,19 @@
           "start": 18,
           "end": 18
         }
-      ]
+      ],
+      "explanation": "CoAP có thể chia biểu diễn tài nguyên thành các khối phù hợp giới hạn gói của mạng.",
+      "answerReference": {
+        "label": "IETF RFC 7959",
+        "url": "https://www.rfc-editor.org/rfc/rfc7959.html"
+      }
     },
     {
       "id": "ontap-cau-130",
       "number": 130,
       "topicId": "ontap-muc-3",
       "type": "single_choice",
-      "prompt": "Sự khác biệt về kiến trúc cơ sở dữ liệu giữa ThingsBoard Community và Professional (hoặc cấu hình Hybrid)?",
+      "prompt": "ThingsBoard Community Edition lưu đối tượng quản lý và dữ liệu chuỗi thời gian thế nào theo kiến trúc cơ sở dữ liệu?",
       "choices": [
         {
           "id": "A",
@@ -4494,7 +4550,7 @@
         },
         {
           "id": "B",
-          "text": "Hybrid sử dụng PostgreSQL cho Entities và Cassandra/TimescaleDB cho Timeseries data"
+          "text": "Lưu đối tượng quản lý bằng PostgreSQL. Dữ liệu chuỗi thời gian có thể dùng PostgreSQL hoặc Cassandra tùy cấu hình."
         },
         {
           "id": "C",
@@ -4514,9 +4570,9 @@
           "end": 18
         }
       ],
-      "explanation": "B là phương án gần nhất. ThingsBoard CE mô tả PostgreSQL cho entities và PostgreSQL hoặc Cassandra cho dữ liệu chuỗi thời gian, tùy cấu hình.",
+      "explanation": "Ví dụ đối tượng quản lý gồm thiết bị, khách hàng và dashboard. Số đo theo thời gian nằm ở kho telemetry.",
       "answerReference": {
-        "label": "Nguồn đối chiếu",
+        "label": "ThingsBoard Database",
         "url": "https://thingsboard.io/docs/reference/architecture/database/"
       }
     },
@@ -4559,7 +4615,7 @@
       "number": 132,
       "topicId": "ontap-muc-3",
       "type": "single_choice",
-      "prompt": "Để tích hợp một cảm biến công nghiệp dùng giao thức Modbus RTU (RS485) vào hệ thống IoT hiện đại, thiết bị nào là cần thiết nhất?",
+      "prompt": "Để đưa số liệu từ cảm biến Modbus RTU qua RS-485 lên hệ thống IoT, cổng kết nối cần hỗ trợ gì?",
       "choices": [
         {
           "id": "A",
@@ -4567,7 +4623,7 @@
         },
         {
           "id": "B",
-          "text": "IoT Gateway có cổng Serial và chạy dịch vụ chuyển đổi (như EdgeX Modbus Device Service)"
+          "text": "Giao tiếp vật lý RS-485 và phần mềm đọc, ánh xạ thanh ghi Modbus RTU."
         },
         {
           "id": "C",
@@ -4586,7 +4642,8 @@
           "start": 18,
           "end": 18
         }
-      ]
+      ],
+      "explanation": "Gateway lấy giá trị từ bus rồi chuyển sang định dạng hoặc giao thức mà hệ thống IoT nhận được."
     },
     {
       "id": "ontap-cau-133",
@@ -4601,7 +4658,7 @@
         },
         {
           "id": "B",
-          "text": "Client gửi chứng chỉ (Certificate) của nó và Server kiểm tra chữ ký với CA gốc (Root CA)"
+          "text": "Client trình chứng chỉ và chứng minh sở hữu khóa riêng tương ứng. Server kiểm tra cả chứng chỉ và bằng chứng đó."
         },
         {
           "id": "C",
@@ -4621,14 +4678,14 @@
           "end": 19
         }
       ],
-      "explanation": "Server kiểm tra chuỗi chứng chỉ tới CA tin cậy và việc client sở hữu khóa riêng tương ứng, theo cơ chế xác thực TLS."
+      "explanation": "Server xác minh chuỗi chứng chỉ về gốc tin cậy và kiểm tra chữ ký của client trong bắt tay TLS."
     },
     {
       "id": "ontap-cau-134",
       "number": 134,
       "topicId": "ontap-muc-3",
       "type": "single_choice",
-      "prompt": "Bạn đang thiết kế một hệ thống giám sát rừng rậm dùng pin mặt trời, mạng LoRaWAN rất chậm và chập chờn. Giao thức và kiến trúc nào là tối ưu nhất?",
+      "prompt": "Các cảm biến chạy pin đã có kết nối IP/UDP, trao đổi số đo nhỏ và cần quản lý thiết bị từ xa. Cặp nào được thiết kế cho môi trường tài nguyên hạn chế?",
       "choices": [
         {
           "id": "A",
@@ -4640,7 +4697,7 @@
         },
         {
           "id": "C",
-          "text": "CoAP/LwM2M + CBOR (Tối ưu băng thông & năng lượng)"
+          "text": "LwM2M trên CoAP với mã hóa CBOR."
         },
         {
           "id": "D",
@@ -4656,14 +4713,18 @@
           "end": 19
         }
       ],
-      "explanation": "C là hướng dùng giao thức và mã hóa dữ liệu gọn. Dùng CoAP/LwM2M qua liên kết LoRaWAN cụ thể còn phụ thuộc thiết kế thích ứng IP và ngân sách truyền."
+      "explanation": "LwM2M phục vụ quản lý thiết bị. CoAP và CBOR hỗ trợ trao đổi dữ liệu nhỏ gọn trong bối cảnh này.",
+      "answerReference": {
+        "label": "IETF RFC 7252",
+        "url": "https://www.rfc-editor.org/rfc/rfc7252.html"
+      }
     },
     {
       "id": "ontap-cau-135",
       "number": 135,
       "topicId": "ontap-muc-3",
       "type": "single_choice",
-      "prompt": "Khi hệ thống IoT phát triển từ 100 thiết bị lên 1 triệu thiết bị, tại sao kiến trúc Monolithic của ThingsBoard có thể gặp vấn đề và cần chuyển sang Microservices?",
+      "prompt": "Khi tải nhận bản tin MQTT tăng nhiều hơn các thành phần khác, lợi thế của kiến trúc microservices ThingsBoard là gì?",
       "choices": [
         {
           "id": "A",
@@ -4671,7 +4732,7 @@
         },
         {
           "id": "B",
-          "text": "Monolithic có \"Single Point of Failure\" và khó mở rộng ngang (horizontal scaling) từng thành phần riêng lẻ (như MQTT Transport)"
+          "text": "Có thể tăng số instance của MQTT Transport riêng. Một triển khai chỉ có một instance cũng có rủi ro gián đoạn nếu instance đó lỗi."
         },
         {
           "id": "C",
@@ -4690,14 +4751,15 @@
           "start": 19,
           "end": 19
         }
-      ]
+      ],
+      "explanation": "Tách thành phần cho phép mở rộng phần chịu tải và thiết kế dự phòng riêng."
     },
     {
       "id": "ontap-cau-136",
       "number": 136,
       "topicId": "ontap-muc-3",
       "type": "single_choice",
-      "prompt": "Trong bài toán cập nhật OTA cho hàng triệu thiết bị, sử dụng MQTT hay HTTP là tốt hơn?",
+      "prompt": "Trong hệ thống OTA đã dùng MQTT cho tín hiệu điều khiển, máy chủ có hỗ trợ HTTP Range. Cách nào phù hợp để thông báo bản cập nhật và tiếp tục tải khi mạng bị ngắt?",
       "choices": [
         {
           "id": "A",
@@ -4705,7 +4767,7 @@
         },
         {
           "id": "B",
-          "text": "HTTP (Range Requests) thường tốt hơn để tải file lớn (chunking), MQTT dùng để gửi lệnh thông báo cập nhật"
+          "text": "Thông báo cập nhật qua MQTT và tải firmware qua HTTP, dùng Range để tiếp tục từ phần đã tải."
         },
         {
           "id": "C",
@@ -4724,7 +4786,8 @@
           "start": 19,
           "end": 19
         }
-      ]
+      ],
+      "explanation": "HTTP Range cho phép yêu cầu một đoạn tài nguyên nếu máy chủ hỗ trợ. Thiết bị vẫn cần xác minh tính toàn vẹn của bản tải."
     },
     {
       "id": "ontap-cau-137",
@@ -4765,7 +4828,7 @@
       "number": 138,
       "topicId": "ontap-muc-3",
       "type": "single_choice",
-      "prompt": "Sự cố \"Head-of-line blocking\" trong giao thức HTTP/1.1 ảnh hưởng thế nào đến IoT Gateway?",
+      "prompt": "Khi nhiều yêu cầu được gửi theo pipelining trên cùng một kết nối HTTP/1.1, một phản hồi đầu hàng chậm ảnh hưởng thế nào?",
       "choices": [
         {
           "id": "A",
@@ -4773,7 +4836,7 @@
         },
         {
           "id": "B",
-          "text": "Một request chậm sẽ chặn toàn bộ các request phía sau trên cùng một kết nối TCP"
+          "text": "Server phải gửi các phản hồi theo thứ tự yêu cầu, nên phản hồi sau có thể phải đợi phản hồi trước."
         },
         {
           "id": "C",
@@ -4792,14 +4855,19 @@
           "start": 20,
           "end": 20
         }
-      ]
+      ],
+      "explanation": "Đây là hiện tượng chặn đầu hàng ở tầng HTTP/1.1 khi dùng pipelining.",
+      "answerReference": {
+        "label": "IETF RFC 9112",
+        "url": "https://www.rfc-editor.org/rfc/rfc9112.html"
+      }
     },
     {
       "id": "ontap-cau-139",
       "number": 139,
       "topicId": "ontap-muc-3",
       "type": "single_choice",
-      "prompt": "Để ngăn chặn việc sao chép thiết bị (Cloning) trong sản xuất, giải pháp bảo mật phần cứng nào là cần thiết?",
+      "prompt": "Biện pháp phần cứng nào giúp giảm nguy cơ sao chép danh tính mật mã của thiết bị IoT?",
       "choices": [
         {
           "id": "A",
@@ -4807,7 +4875,7 @@
         },
         {
           "id": "B",
-          "text": "Sử dụng Secure Element để sinh và lưu Private Key, không bao giờ xuất key ra ngoài"
+          "text": "Dùng Secure Element tạo và giữ khóa riêng trong chip, cấu hình vùng khóa không cho xuất khóa."
         },
         {
           "id": "C",
@@ -4826,18 +4894,19 @@
           "start": 20,
           "end": 20
         }
-      ]
+      ],
+      "explanation": "Thiết bị dùng khóa qua các phép mật mã được chip thực hiện, giúp tránh lưu khóa riêng có thể sao chép trong firmware."
     },
     {
       "id": "ontap-cau-140",
       "number": 140,
       "topicId": "ontap-muc-3",
       "type": "single_choice",
-      "prompt": "Khi thiết kế hệ thống \"Smart City\" với hàng nghìn cảm biến đường phố, tại sao mạng Mesh (như Zigbee/Thread) hoặc LPWAN (LoRaWAN) lại được ưu tiên hơn Wi-Fi?",
+      "prompt": "Hàng nghìn cảm biến đường phố chạy pin, gửi bản tin nhỏ và cách điểm thu hàng kilômét. Vì sao cân nhắc LPWAN như LoRaWAN thay cho Wi-Fi 2,4 GHz thông thường?",
       "choices": [
         {
           "id": "A",
-          "text": "Wi-Fi tốn quá nhiều năng lượng và phạm vi phủ sóng ngắn"
+          "text": "LPWAN hướng tới kết nối tầm xa với điện năng thấp và chấp nhận tốc độ dữ liệu nhỏ hơn."
         },
         {
           "id": "B",
@@ -4860,7 +4929,8 @@
           "start": 20,
           "end": 20
         }
-      ]
+      ],
+      "explanation": "Mạng mesh và Wi-Fi có thể phù hợp trong các triển khai khác. Trong tình huống này cần xét số trạm, chu kỳ truyền và vùng phủ."
     },
     {
       "id": "ontap-cau-141",
@@ -4901,7 +4971,7 @@
       "number": 142,
       "topicId": "ontap-muc-3",
       "type": "single_choice",
-      "prompt": "Vấn đề lớn nhất khi sử dụng chứng chỉ tự ký (Self-signed certificate) trong môi trường Production là gì?",
+      "prompt": "Khó khăn nào thường gặp khi cài trực tiếp các chứng chỉ máy chủ tự ký vào nhiều thiết bị IoT?",
       "choices": [
         {
           "id": "A",
@@ -4909,7 +4979,7 @@
         },
         {
           "id": "B",
-          "text": "Khó quản lý sự tin cậy (Trust) và thu hồi (Revocation) trên quy mô lớn, thiếu Root CA uy tín"
+          "text": "Phải phân phối và cập nhật niềm tin trên thiết bị khi thêm, thay hoặc loại bỏ chứng chỉ."
         },
         {
           "id": "C",
@@ -4928,18 +4998,19 @@
           "start": 20,
           "end": 20
         }
-      ]
+      ],
+      "explanation": "Hệ thống có thể quản lý niềm tin tập trung bằng CA nội bộ hoặc dùng chứng chỉ từ CA phù hợp."
     },
     {
       "id": "ontap-cau-143",
       "number": 143,
       "topicId": "ontap-muc-3",
       "type": "single_choice",
-      "prompt": "Tại sao kiến trúc Event-driven (Hướng sự kiện) lại phù hợp cho Server IoT hơn là kiến trúc Thread-per-request (Mỗi yêu cầu một luồng)?",
+      "prompt": "Một máy chủ IoT giữ nhiều kết nối đang chờ số đo. I/O không chặn theo sự kiện có lợi thế gì so với dành một luồng hệ điều hành chờ cho mỗi kết nối?",
       "choices": [
         {
           "id": "A",
-          "text": "Vì IoT có rất nhiều kết nối nhàn rỗi (idle) đợi dữ liệu, Thread-per-request sẽ làm cạn kiệt RAM do tạo quá nhiều luồng"
+          "text": "Ít luồng có thể phục vụ nhiều kết nối nhờ xử lý khi có sự kiện đọc hoặc ghi."
         },
         {
           "id": "B",
@@ -4962,7 +5033,8 @@
           "start": 21,
           "end": 21
         }
-      ]
+      ],
+      "explanation": "Giảm số luồng chờ có thể tiết kiệm bộ nhớ stack và chi phí chuyển ngữ cảnh."
     },
     {
       "id": "ontap-cau-144",
@@ -5011,7 +5083,7 @@
         },
         {
           "id": "B",
-          "text": "Đảm bảo tính liên tục của kinh doanh (Business Continuity) và không phụ thuộc vào một nhà cung cấp duy nhất"
+          "text": "Giảm phụ thuộc nhà cung cấp và hỗ trợ chuyển dịch vụ khi một nền tảng ngừng hoạt động."
         },
         {
           "id": "C",
@@ -5030,7 +5102,8 @@
           "start": 21,
           "end": 21
         }
-      ]
+      ],
+      "explanation": "Khả năng duy trì dịch vụ còn phụ thuộc thiết kế dự phòng, khả năng di chuyển dữ liệu và kế hoạch chuyển đổi."
     },
     {
       "id": "ontap-cau-146",
@@ -5310,7 +5383,7 @@
       "number": 154,
       "topicId": "ontap-muc-4",
       "type": "single_choice",
-      "prompt": "Theo báo cáo, loại thiết bị nào thường là mục tiêu tấn công nhiều nhất tại Việt Nam?",
+      "prompt": "Cặp thiết bị nào nên được đưa vào đợt rà soát an toàn cho hệ thống có giám sát hình ảnh qua IP và cổng kết nối ra Internet?",
       "choices": [
         {
           "id": "A",
@@ -5338,7 +5411,7 @@
           "end": 23
         }
       ],
-      "explanation": "B là phương án tham khảo. Tài liệu không nêu tên báo cáo, nên không xác định được thứ hạng hoặc giai đoạn thống kê."
+      "explanation": "Camera IP thu và gửi hình ảnh. Router định tuyến lưu lượng giữa mạng nội bộ và Internet."
     },
     {
       "id": "ontap-cau-155",
@@ -5421,7 +5494,7 @@
         },
         {
           "id": "B",
-          "text": "Chỉ cho phép chạy các firmware có chữ ký số hợp lệ của nhà sản xuất"
+          "text": "Chỉ cho khởi động firmware vượt qua xác minh chữ ký dựa trên gốc tin cậy của thiết bị."
         },
         {
           "id": "C",
@@ -5440,14 +5513,15 @@
           "start": 23,
           "end": 23
         }
-      ]
+      ],
+      "explanation": "Secure Boot bảo vệ tính xác thực và toàn vẹn của phần mềm trong chuỗi khởi động."
     },
     {
       "id": "ontap-cau-158",
       "number": 158,
       "topicId": "ontap-muc-4",
       "type": "single_choice",
-      "prompt": "Lỗ hổng \"Insecure Network Services\" thường dẫn đến nguy cơ gì?",
+      "prompt": "Hậu quả trực tiếp có thể xảy ra nếu dịch vụ mạng quản trị thiết bị IoT thiếu xác thực và phân quyền là gì?",
       "choices": [
         {
           "id": "A",
@@ -5455,7 +5529,7 @@
         },
         {
           "id": "B",
-          "text": "Kẻ tấn công có thể khai thác các cổng mở (open ports) để thực thi mã từ xa"
+          "text": "Người không có quyền có thể truy cập chức năng quản trị hoặc dữ liệu của thiết bị."
         },
         {
           "id": "C",
@@ -5475,18 +5549,18 @@
           "end": 23
         }
       ],
-      "explanation": "Dịch vụ mạng thiếu bảo vệ làm tăng rủi ro truy cập trái phép. Tác động thực tế phụ thuộc dịch vụ và điểm yếu cụ thể."
+      "explanation": "Hạn chế dịch vụ được mở, yêu cầu xác thực và phân quyền theo vai trò giúp giảm rủi ro."
     },
     {
       "id": "ontap-cau-159",
       "number": 159,
       "topicId": "ontap-muc-4",
       "type": "single_choice",
-      "prompt": "Tấn công \"Man-in-the-Middle\" (MitM) trong IoT thường xảy ra khi nào?",
+      "prompt": "Thiếu biện pháp nào làm kết nối IoT dễ bị giả mạo đầu cuối trong tấn công Man-in-the-Middle?",
       "choices": [
         {
           "id": "A",
-          "text": "Dữ liệu truyền tải không được mã hóa hoặc mã hóa yếu"
+          "text": "Xác thực danh tính đúng của đầu bên kia và kiểm tra tính toàn vẹn của kênh."
         },
         {
           "id": "B",
@@ -5510,7 +5584,7 @@
           "end": 24
         }
       ],
-      "explanation": "A là dấu hiệu rủi ro gần nhất. Phòng MitM còn cần xác minh đúng danh tính đối tác truyền thông."
+      "explanation": "Kênh mã hóa có xác thực giúp thiết bị biết mình đang liên lạc với đúng đối tác."
     },
     {
       "id": "ontap-cau-160",
@@ -5555,7 +5629,7 @@
       "choices": [
         {
           "id": "A",
-          "text": "Ngăn chặn người dùng quay lại phiên bản firmware cũ chứa lỗ hổng"
+          "text": "Chặn khởi động firmware có phiên bản bảo mật thấp hơn mức tối thiểu mà thiết bị đã ghi nhận."
         },
         {
           "id": "B",
@@ -5578,7 +5652,8 @@
           "start": 24,
           "end": 24
         }
-      ]
+      ],
+      "explanation": "Cơ chế so sánh phiên bản bảo mật với ngưỡng đã lưu, kể cả khi ảnh firmware cũ còn chữ ký hợp lệ."
     },
     {
       "id": "ontap-cau-162",
@@ -5687,7 +5762,7 @@
       "number": 165,
       "topicId": "ontap-muc-4",
       "type": "single_choice",
-      "prompt": "Mã độc Stuxnet lây lan ban đầu qua đường nào?",
+      "prompt": "Đường lan truyền nào được ghi nhận đối với Stuxnet, kể cả khi máy tính không kết nối Internet?",
       "choices": [
         {
           "id": "A",
@@ -5695,7 +5770,7 @@
         },
         {
           "id": "B",
-          "text": "USB (ổ cứng di động)"
+          "text": "Thiết bị lưu trữ rời kết nối qua USB."
         },
         {
           "id": "C",
@@ -5715,14 +5790,14 @@
           "end": 25
         }
       ],
-      "explanation": "USB là đường lan truyền thường được nhắc đến của Stuxnet. Từ “ban đầu” trong đề không đủ để kết luận cách xâm nhập đầu tiên."
+      "explanation": "Kiểm soát thiết bị lưu trữ rời là một biện pháp bảo vệ đối với hệ thống cách ly mạng."
     },
     {
       "id": "ontap-cau-166",
       "number": 166,
       "topicId": "ontap-muc-4",
       "type": "single_choice",
-      "prompt": "Quy chuẩn QCVN 135:2024/BTTTT yêu cầu gì về mật khẩu mặc định của Camera?",
+      "prompt": "Mục 2.1.1 của QCVN 135:2024/BTTTT quy định thế nào về mật khẩu camera IP khi thiết bị ở trạng thái khác trạng thái xuất xưởng?",
       "choices": [
         {
           "id": "A",
@@ -5730,7 +5805,7 @@
         },
         {
           "id": "B",
-          "text": "Phải yêu cầu người dùng thay đổi ngay khi kích hoạt lần đầu"
+          "text": "Mật khẩu phải là duy nhất cho từng thiết bị hoặc do người dùng đặt."
         },
         {
           "id": "C",
@@ -5750,9 +5825,9 @@
           "end": 25
         }
       ],
-      "explanation": "B là phương án gần nhất. Mục 2.1 của QCVN đề cập mật khẩu do người dùng định nghĩa hoặc mật khẩu cài sẵn duy nhất theo thiết bị ngoài trạng thái xuất xưởng.",
+      "explanation": "Quy chuẩn cho phép mật khẩu riêng theo từng thiết bị hoặc mật khẩu do người dùng định nghĩa.",
       "answerReference": {
-        "label": "Nguồn đối chiếu",
+        "label": "QCVN 135:2024/BTTTT, mục 2.1.1",
         "url": "https://sct.dongnai.gov.vn/uploads/sct/news/2025/01/tt21-qcqg-camera.pdf"
       }
     },
@@ -5769,7 +5844,7 @@
         },
         {
           "id": "B",
-          "text": "Ngăn chặn kẻ tấn công di chuyển ngang (lateral movement) từ thiết bị IoT sang các hệ thống quan trọng khác"
+          "text": "Giới hạn kết nối được phép giữa các nhóm nhỏ, giảm khả năng di chuyển ngang từ thiết bị IoT sang hệ thống khác."
         },
         {
           "id": "C",
@@ -5788,7 +5863,8 @@
           "start": 25,
           "end": 25
         }
-      ]
+      ],
+      "explanation": "Phân đoạn hiệu quả khi thiết bị mạng hoặc firewall thực thi đúng quy tắc giữa các nhóm."
     },
     {
       "id": "ontap-cau-168",
@@ -5803,7 +5879,7 @@
         },
         {
           "id": "B",
-          "text": "Một chip bảo mật phần cứng dùng để lưu trữ khóa mã hóa an toàn"
+          "text": "Một mô-đun tin cậy cung cấp chức năng mật mã, bảo vệ khóa và hỗ trợ đo lường trạng thái hệ thống."
         },
         {
           "id": "C",
@@ -5822,7 +5898,8 @@
           "start": 25,
           "end": 25
         }
-      ]
+      ],
+      "explanation": "TPM có thể được triển khai dưới dạng chip riêng, tích hợp hoặc firmware đáp ứng đặc tả."
     },
     {
       "id": "ontap-cau-169",
@@ -5905,7 +5982,7 @@
         },
         {
           "id": "B",
-          "text": "Quảng bá thông tin định tuyến sai lệch để thu hút mọi luồng dữ liệu về phía nó"
+          "text": "Đưa ra thông tin định tuyến sai lệch để thu hút lưu lượng về phía nó."
         },
         {
           "id": "C",
@@ -5924,18 +6001,19 @@
           "start": 26,
           "end": 26
         }
-      ]
+      ],
+      "explanation": "Lưu lượng chuyển hướng phụ thuộc các nút chấp nhận thông tin và lựa chọn tuyến mới."
     },
     {
       "id": "ontap-cau-172",
       "number": 172,
       "topicId": "ontap-muc-4",
       "type": "single_choice",
-      "prompt": "Sự khác biệt chính giữa \"Sinkhole Attack\" và \"Wormhole Attack\" là gì?",
+      "prompt": "Điểm khác nhau chính giữa sinkhole và wormhole trong định tuyến mạng cảm biến là gì?",
       "choices": [
         {
           "id": "A",
-          "text": "Sinkhole cần 1 nút, Wormhole cần ít nhất 2 nút tạo đường hầm"
+          "text": "Sinkhole thu hút lưu lượng về một nút. Wormhole làm các điểm ở xa có vẻ ở gần nhau trong cấu trúc định tuyến."
         },
         {
           "id": "B",
@@ -5959,14 +6037,14 @@
           "end": 26
         }
       ],
-      "explanation": "Khác biệt cốt lõi nằm ở hành vi định tuyến: sinkhole thu hút lưu lượng, wormhole tạo một liên kết ảo giữa các vị trí mạng. Số nút trong A là mô tả điển hình."
+      "explanation": "Đây là hai cách làm sai lệch đường đi mà các nút mạng tin là hợp lệ."
     },
     {
       "id": "ontap-cau-173",
       "number": 173,
       "topicId": "ontap-muc-4",
       "type": "single_choice",
-      "prompt": "Giao diện JTAG/UART trên bo mạch thiết bị IoT thường bị tin tặc khai thác để làm gì?",
+      "prompt": "Vì sao nên bảo vệ giao diện gỡ lỗi JTAG/UART trên thiết bị IoT khi đưa vào sử dụng?",
       "choices": [
         {
           "id": "A",
@@ -5974,7 +6052,7 @@
         },
         {
           "id": "B",
-          "text": "Truy cập trực tiếp vào firmware và bộ nhớ để trích xuất dữ liệu hoặc thay đổi cấu hình (Hardware Tampering)"
+          "text": "Để hạn chế truy cập trái phép vào chức năng gỡ lỗi, bộ nhớ hoặc cấu hình có thể được giao diện cung cấp."
         },
         {
           "id": "C",
@@ -5993,7 +6071,8 @@
           "start": 26,
           "end": 26
         }
-      ]
+      ],
+      "explanation": "Các giao diện dùng trong phát triển và bảo trì cần được kiểm soát theo khả năng thực tế của thiết bị."
     },
     {
       "id": "ontap-cau-174",
@@ -6034,7 +6113,7 @@
       "number": 175,
       "topicId": "ontap-muc-4",
       "type": "single_choice",
-      "prompt": "Vụ tấn công vào nhà cung cấp camera Verkada lộ ra điểm yếu nào trong quản lý?",
+      "prompt": "Một tài khoản quản trị camera có thể xem dữ liệu của tất cả khách hàng dù công việc chỉ cần quản lý một nhóm. Điểm yếu quản lý nào cần sửa?",
       "choices": [
         {
           "id": "A",
@@ -6042,7 +6121,7 @@
         },
         {
           "id": "B",
-          "text": "Quản lý quyền truy cập tập trung lỏng lẻo (Super Admin account)"
+          "text": "Quyền được cấp quá rộng, vi phạm nguyên tắc đặc quyền tối thiểu."
         },
         {
           "id": "C",
@@ -6061,14 +6140,15 @@
           "start": 26,
           "end": 27
         }
-      ]
+      ],
+      "explanation": "Cấp quyền theo vai trò và phạm vi khách hàng giúp giảm tác động khi một tài khoản bị lạm dụng."
     },
     {
       "id": "ontap-cau-176",
       "number": 176,
       "topicId": "ontap-muc-4",
       "type": "single_choice",
-      "prompt": "Theo QCVN 135:2024/BTTTT, tính năng \"Secure Wipe\" (Xóa dữ liệu an toàn) dùng để làm gì?",
+      "prompt": "Theo mục 2.9.1 của QCVN 135:2024/BTTTT, chức năng xóa dữ liệu người sử dụng trên camera IP phải bao gồm những gì?",
       "choices": [
         {
           "id": "A",
@@ -6076,7 +6156,7 @@
         },
         {
           "id": "B",
-          "text": "Đảm bảo dữ liệu người dùng không thể khôi phục khi chuyển nhượng hoặc thải bỏ thiết bị"
+          "text": "Dữ liệu cá nhân, cấu hình người sử dụng và các giá trị mã hóa liên quan."
         },
         {
           "id": "C",
@@ -6096,10 +6176,10 @@
           "end": 27
         }
       ],
-      "explanation": "Mục 2.9 của QCVN yêu cầu có chức năng xóa dữ liệu người sử dụng, gồm dữ liệu cá nhân, cấu hình và giá trị mã hóa liên quan.",
+      "explanation": "Chức năng xóa bao gồm các nhóm dữ liệu người sử dụng được quy chuẩn nêu.",
       "answerReference": {
-        "label": "Nguồn đối chiếu",
-        "url": "https://sct.dongnai.gov.vn/uploads/sct/news/2025/01/tt21-qcqg-camera.pdf"
+        "label": "QCVN 135:2024/BTTTT, mục 2.9.1",
+        "url": "https://congbao.chinhphu.vn/tai-ve-van-ban-so-21-2024-tt-btttt-43898-54348?format=pdf"
       }
     },
     {
@@ -6141,7 +6221,7 @@
       "number": 178,
       "topicId": "ontap-muc-4",
       "type": "single_choice",
-      "prompt": "Tại sao giao thức RPL (IPv6 Routing Protocol for Low-Power and Lossy Networks) lại dễ bị tấn công định tuyến?",
+      "prompt": "Nếu các nút của mạng RPL không xác thực bản tin điều khiển định tuyến, rủi ro nào phát sinh?",
       "choices": [
         {
           "id": "A",
@@ -6149,7 +6229,7 @@
         },
         {
           "id": "B",
-          "text": "Vì nó thường ưu tiên tối ưu hóa năng lượng và hiệu suất hơn là các cơ chế xác thực bảo mật phức tạp"
+          "text": "Nút có thể tin thông tin định tuyến giả và chọn sai đường đi."
         },
         {
           "id": "C",
@@ -6169,7 +6249,7 @@
           "end": 27
         }
       ],
-      "explanation": "B là lựa chọn gần nhất theo bối cảnh thiết bị hạn chế tài nguyên. Đặc tả RPL có các chế độ bảo mật, nên rủi ro phụ thuộc cấu hình và triển khai.",
+      "explanation": "RPL có các chế độ và cơ chế bảo mật. Mức bảo vệ phụ thuộc cấu hình và triển khai.",
       "answerReference": {
         "label": "Nguồn đối chiếu",
         "url": "https://www.rfc-editor.org/info/rfc6550/"
@@ -6214,7 +6294,7 @@
       "number": 180,
       "topicId": "ontap-muc-4",
       "type": "single_choice",
-      "prompt": "Botnet BadBox 2.0 (2024-2025) nhắm vào loại thiết bị nào là chủ yếu?",
+      "prompt": "Trong cảnh báo năm 2025 về BADBOX 2.0, FBI nêu những nhóm thiết bị tiêu dùng nào?",
       "choices": [
         {
           "id": "A",
@@ -6222,7 +6302,7 @@
         },
         {
           "id": "B",
-          "text": "Android TV Box giá rẻ và Router không rõ nguồn gốc"
+          "text": "Thiết bị phát trực tuyến, máy chiếu số và thiết bị thông tin giải trí trên xe."
         },
         {
           "id": "C",
@@ -6242,9 +6322,9 @@
           "end": 27
         }
       ],
-      "explanation": "B là phương án gần nhất. FBI nêu các nhóm như thiết bị phát trực tuyến, máy chiếu số và thiết bị thông tin giải trí trên xe. Router không phải nhóm được nêu nổi bật.",
+      "explanation": "Cảnh báo nêu các nhóm thiết bị kết nối Internet tiêu dùng, trong đó có các thiết bị sử dụng hệ điều hành Android không được chứng nhận.",
       "answerReference": {
-        "label": "Nguồn đối chiếu",
+        "label": "FBI về BADBOX 2.0",
         "url": "https://www.fbi.gov/investigate/cyber/alerts/2025/home-internet-connected-devices-facilitate-criminal-activity"
       }
     },
@@ -6253,7 +6333,7 @@
       "number": 181,
       "topicId": "ontap-muc-4",
       "type": "single_choice",
-      "prompt": "\"Root of Trust\" (RoT) trong bảo mật phần cứng đảm bảo điều gì?",
+      "prompt": "Trong chuỗi khởi động có xác minh, vai trò của Root of Trust là gì?",
       "choices": [
         {
           "id": "A",
@@ -6261,7 +6341,7 @@
         },
         {
           "id": "B",
-          "text": "Có một điểm xuất phát tin cậy bất biến (thường là trong chip) để xác thực toàn bộ chuỗi khởi động và phần mềm sau đó"
+          "text": "Cung cấp điểm tin cậy ban đầu để xác thực tầng khởi động tiếp theo."
         },
         {
           "id": "C",
@@ -6280,7 +6360,8 @@
           "start": 28,
           "end": 28
         }
-      ]
+      ],
+      "explanation": "Mỗi tầng được tin cậy có thể xác thực tiếp tầng sau, tạo thành chuỗi xác minh."
     },
     {
       "id": "ontap-cau-182",
@@ -6321,7 +6402,7 @@
       "number": 183,
       "topicId": "ontap-muc-4",
       "type": "single_choice",
-      "prompt": "Trong bối cảnh QCVN 135:2024, lộ trình bắt buộc tuân thủ đối với thiết bị nhập khẩu là khi nào?",
+      "prompt": "Theo Điều 3 của Thông tư 21/2024/TT-BTTTT, QCVN 135:2024/BTTTT được áp dụng để thử nghiệm, chứng nhận hợp quy từ khi nào và bắt buộc tuân thủ với camera IP từ khi nào?",
       "choices": [
         {
           "id": "A",
@@ -6329,7 +6410,7 @@
         },
         {
           "id": "B",
-          "text": "Bắt đầu kiểm định từ 15/02/2025 và bắt buộc hoàn toàn từ 01/01/2026"
+          "text": "Thử nghiệm và chứng nhận hợp quy từ 15/02/2025. Bắt buộc tuân thủ từ 01/01/2026."
         },
         {
           "id": "C",
@@ -6349,9 +6430,9 @@
           "end": 28
         }
       ],
-      "explanation": "Theo Điều 3, áp dụng để thử nghiệm và hợp quy từ 15/02/2025, bắt buộc đối với camera IP nhập khẩu và sản xuất trong nước từ 01/01/2026.",
+      "explanation": "Mốc bắt buộc áp dụng cho camera IP nhập khẩu và sản xuất trong nước.",
       "answerReference": {
-        "label": "Nguồn đối chiếu",
+        "label": "Thông tư 21/2024/TT-BTTTT, Điều 3",
         "url": "https://congbao.chinhphu.vn/tai-ve-van-ban-so-21-2024-tt-btttt-43898-54348?format=pdf"
       }
     },
@@ -6360,7 +6441,7 @@
       "number": 184,
       "topicId": "ontap-muc-4",
       "type": "single_choice",
-      "prompt": "Để chống lại tấn công kênh kề (SCA) về thời gian (Timing Attacks), giải pháp lập trình nào là hiệu quả nhất?",
+      "prompt": "Biện pháp lập trình nào giúp giảm rò rỉ thông tin bí mật thông qua thời gian thực thi của phép mật mã?",
       "choices": [
         {
           "id": "A",
@@ -6368,7 +6449,7 @@
         },
         {
           "id": "B",
-          "text": "Viết thuật toán thực thi trong thời gian hằng số (Constant-time algorithms) bất kể dữ liệu đầu vào"
+          "text": "Dùng thực thi constant-time đối với dữ liệu bí mật, tránh nhánh và truy cập bộ nhớ phụ thuộc bí mật."
         },
         {
           "id": "C",
@@ -6387,7 +6468,8 @@
           "start": 28,
           "end": 28
         }
-      ]
+      ],
+      "explanation": "Thời gian có thể thay đổi theo thông tin công khai như độ dài đã biết. Mục tiêu là hạn chế biến thiên làm lộ giá trị bí mật."
     },
     {
       "id": "ontap-cau-185",
@@ -6428,11 +6510,11 @@
       "number": 186,
       "topicId": "ontap-muc-4",
       "type": "single_choice",
-      "prompt": "Tại sao tấn công vào chuỗi cung ứng (Supply Chain Attack) như trường hợp sử dụng thư viện Log4j lại gây hậu quả nghiêm trọng cho IoT?",
+      "prompt": "Vì sao một lỗ hổng trong thư viện phụ thuộc dùng chung, như Log4j, có thể ảnh hưởng nhiều sản phẩm IoT cùng lúc?",
       "choices": [
         {
           "id": "A",
-          "text": "Vì thiết bị IoT rất khó cập nhật miếng vá (patch) đồng loạt trên diện rộng"
+          "text": "Nhiều sản phẩm có thể dùng cùng thư viện dễ tổn thương. Việc phát hiện và vá trên toàn đội thiết bị cần thời gian."
         },
         {
           "id": "B",
@@ -6455,14 +6537,15 @@
           "start": 29,
           "end": 29
         }
-      ]
+      ],
+      "explanation": "Quản lý danh mục phụ thuộc và cập nhật có kiểm soát giúp phát hiện và xử lý sản phẩm bị ảnh hưởng."
     },
     {
       "id": "ontap-cau-187",
       "number": 187,
       "topicId": "ontap-muc-4",
       "type": "single_choice",
-      "prompt": "Kỹ thuật \"Selective Forwarding\" (Chuyển tiếp chọn lọc) tinh vi hơn \"Blackhole\" ở điểm nào?",
+      "prompt": "Trong định tuyến mạng cảm biến, chuyển tiếp chọn lọc khác blackhole ở hành vi loại bỏ gói thế nào?",
       "choices": [
         {
           "id": "A",
@@ -6470,7 +6553,7 @@
         },
         {
           "id": "B",
-          "text": "Nó vẫn chuyển tiếp gói tin thường nhưng âm thầm hủy các gói tin quan trọng (như báo động), giúp che giấu hành vi độc hại lâu hơn"
+          "text": "Chuyển tiếp chọn lọc loại bỏ một phần gói. Blackhole loại bỏ toàn bộ gói mà nút thu hút và phải chuyển tiếp."
         },
         {
           "id": "C",
@@ -6489,14 +6572,15 @@
           "start": 29,
           "end": 29
         }
-      ]
+      ],
+      "explanation": "Dấu hiệu phân biệt là phạm vi gói bị bỏ trong luồng qua nút."
     },
     {
       "id": "ontap-cau-188",
       "number": 188,
       "topicId": "ontap-muc-4",
       "type": "single_choice",
-      "prompt": "Deepfake và AI đe dọa an ninh IoT năm 2025 theo cách mới nào?",
+      "prompt": "Vì sao hệ thống kiểm soát truy cập bằng mặt hoặc giọng nói cần phát hiện giả mạo sinh trắc học?",
       "choices": [
         {
           "id": "A",
@@ -6504,7 +6588,7 @@
         },
         {
           "id": "B",
-          "text": "Sử dụng dữ liệu hình ảnh/giọng nói thu thập từ IoT bị hack để tạo kịch bản lừa đảo xác thực sinh trắc học"
+          "text": "Ảnh, video hoặc giọng nói tổng hợp có thể bị nhầm là của người dùng thật."
         },
         {
           "id": "C",
@@ -6523,14 +6607,15 @@
           "start": 29,
           "end": 29
         }
-      ]
+      ],
+      "explanation": "Kiểm tra sự hiện diện và kết hợp yếu tố xác thực giúp giảm nguy cơ mở quyền truy cập nhầm."
     },
     {
       "id": "ontap-cau-189",
       "number": 189,
       "topicId": "ontap-muc-4",
       "type": "single_choice",
-      "prompt": "Một hệ thống IoT y tế (IoMT) sử dụng hệ điều hành cũ không còn hỗ trợ (như Windows 7) vi phạm nguyên tắc nào trong OWASP Top 10?",
+      "prompt": "Theo danh sách OWASP IoT Top 10 năm 2018, dùng hệ điều hành hết hỗ trợ thuộc nhóm rủi ro nào?",
       "choices": [
         {
           "id": "A",
@@ -6557,7 +6642,8 @@
           "start": 29,
           "end": 29
         }
-      ]
+      ],
+      "explanation": "Hệ điều hành hết hỗ trợ là một thành phần lỗi thời, có thể không còn nhận bản vá."
     },
     {
       "id": "ontap-cau-190",
@@ -6598,7 +6684,7 @@
       "number": 191,
       "topicId": "ontap-muc-4",
       "type": "single_choice",
-      "prompt": "Để ngăn chặn tấn công \"Firmware Implant\", cơ chế nào là quan trọng nhất ở giai đoạn sản xuất?",
+      "prompt": "Biện pháp nào giúp thiết bị phát hiện hoặc ngăn firmware bị sửa đổi trái phép ngay từ khi khởi động?",
       "choices": [
         {
           "id": "A",
@@ -6606,7 +6692,7 @@
         },
         {
           "id": "B",
-          "text": "Khóa các cổng debug (JTAG/UART) và thiết lập eFuse (cầu chì điện tử) để ngăn ghi đè bộ nhớ"
+          "text": "Thiết lập Secure Boot với khóa tin cậy, ký firmware và giới hạn giao diện gỡ lỗi trong bản sản xuất."
         },
         {
           "id": "C",
@@ -6626,14 +6712,14 @@
           "end": 30
         }
       ],
-      "explanation": "B là kiểm soát gần nhất trong các phương án. Secure Boot và xác minh chữ ký firmware góp phần bảo vệ chuỗi khởi động."
+      "explanation": "Xác minh chữ ký ngăn khởi động firmware không được tin cậy. Kiểm soát giao diện gỡ lỗi giảm bề mặt truy cập."
     },
     {
       "id": "ontap-cau-192",
       "number": 192,
       "topicId": "ontap-muc-4",
       "type": "single_choice",
-      "prompt": "Ransomware tấn công vào IoT (như DeadBolt nhắm vào NAS) khác với Ransomware trên PC ở điểm nào?",
+      "prompt": "Theo cảnh báo của QNAP, DeadBolt gây tác động nào lên thiết bị lưu trữ NAS bị ảnh hưởng?",
       "choices": [
         {
           "id": "A",
@@ -6641,7 +6727,7 @@
         },
         {
           "id": "B",
-          "text": "Thường nhắm vào việc khóa quyền truy cập thiết bị hoặc xóa dữ liệu firmware thay vì chỉ mã hóa file người dùng"
+          "text": "Mã hóa các tệp dữ liệu trên NAS, khiến người dùng mất quyền truy cập vào các tệp đó."
         },
         {
           "id": "C",
@@ -6661,14 +6747,18 @@
           "end": 30
         }
       ],
-      "explanation": "B gần với tác động mất quyền truy cập dữ liệu. DeadBolt nhắm vào thiết bị NAS và mã hóa tệp. Câu hỏi diễn đạt quá rộng khi nói đến xóa firmware."
+      "explanation": "Thông báo của QNAP mô tả dữ liệu lưu trên NAS bị mã hóa.",
+      "answerReference": {
+        "label": "QNAP QSA-22-02",
+        "url": "https://www.qnap.com/en-us/security-advisory/qsa-22-02"
+      }
     },
     {
       "id": "ontap-cau-193",
       "number": 193,
       "topicId": "ontap-muc-4",
       "type": "single_choice",
-      "prompt": "Mô hình \"Ransomware-as-a-Service\" (RaaS) ảnh hưởng thế nào đến tình hình an ninh mạng Việt Nam 2024?",
+      "prompt": "Mô hình Ransomware-as-a-Service (RaaS) làm thay đổi cách tổ chức hoạt động ransomware như thế nào?",
       "choices": [
         {
           "id": "A",
@@ -6676,7 +6766,7 @@
         },
         {
           "id": "B",
-          "text": "Giúp các cuộc tấn công trở nên dễ dàng hơn, mở rộng phạm vi và mức độ nguy hiểm do chuyên môn hóa tội phạm"
+          "text": "Nhóm vận hành cung cấp dịch vụ cho bên cộng tác, làm giảm rào cản tham gia và phân chia vai trò giữa các nhóm."
         },
         {
           "id": "C",
@@ -6695,7 +6785,8 @@
           "start": 30,
           "end": 30
         }
-      ]
+      ],
+      "explanation": "RaaS là mô hình dịch vụ, trong đó các bên có thể chia sẻ doanh thu hoặc trả phí."
     },
     {
       "id": "ontap-cau-194",
@@ -6804,7 +6895,7 @@
       "number": 197,
       "topicId": "ontap-muc-5",
       "type": "single_choice",
-      "prompt": "Kiến trúc IoT cơ bản nhất bao gồm bao nhiêu lớp?",
+      "prompt": "Mô hình kiến trúc IoT nhập môn dùng trong bài giảng được gọi theo số lớp nào?",
       "choices": [
         {
           "id": "A",
@@ -6831,14 +6922,15 @@
           "start": 31,
           "end": 31
         }
-      ]
+      ],
+      "explanation": "Đây là ba lớp của mô hình IoT cơ bản trong bài giảng."
     },
     {
       "id": "ontap-cau-198",
       "number": 198,
       "topicId": "ontap-muc-5",
       "type": "single_choice",
-      "prompt": "Vi điều khiển (MCU) nào sau đây tích hợp sẵn Wi-Fi và Bluetooth?",
+      "prompt": "Trong các lựa chọn sau, dòng chip thế hệ đầu nào tích hợp cả Wi-Fi và Bluetooth?",
       "choices": [
         {
           "id": "A",
@@ -6850,7 +6942,7 @@
         },
         {
           "id": "C",
-          "text": "ESP32"
+          "text": "ESP32."
         },
         {
           "id": "D",
@@ -6865,30 +6957,31 @@
           "start": 31,
           "end": 31
         }
-      ]
+      ],
+      "explanation": "Khả năng Wi-Fi và Bluetooth của các SoC khác trong họ ESP32 cần kiểm tra theo mã chip."
     },
     {
       "id": "ontap-cau-199",
       "number": 199,
       "topicId": "ontap-muc-5",
       "type": "single_choice",
-      "prompt": "MQTT là viết tắt của cụm từ gì?",
+      "prompt": "Giao thức MQTT dùng mô hình trao đổi bản tin nào?",
       "choices": [
         {
           "id": "A",
-          "text": "Message Queuing Telemetry Transport"
+          "text": "Publish/subscribe qua broker."
         },
         {
           "id": "B",
-          "text": "Message Query Transmission Type"
+          "text": "Yêu cầu/phản hồi trực tiếp giữa trình duyệt và máy chủ."
         },
         {
           "id": "C",
-          "text": "Mobile Quality Text Transfer"
+          "text": "Truyền khung dữ liệu Ethernet giữa các đầu cuối."
         },
         {
           "id": "D",
-          "text": "Machine Quest Time Transport"
+          "text": "Gửi thông điệp điều khiển và báo lỗi IP theo ICMP."
         }
       ],
       "correctChoiceId": "A",
@@ -6899,14 +6992,19 @@
           "start": 31,
           "end": 31
         }
-      ]
+      ],
+      "explanation": "Client publish vào topic. Broker phân phối theo các đăng ký phù hợp.",
+      "answerReference": {
+        "label": "OASIS MQTT 5.0",
+        "url": "https://docs.oasis-open.org/mqtt/mqtt/v5.0/os/mqtt-v5.0-os.html"
+      }
     },
     {
       "id": "ontap-cau-200",
       "number": 200,
       "topicId": "ontap-muc-5",
       "type": "single_choice",
-      "prompt": "Đơn vị năng lượng thường dùng để đo dung lượng pin cho thiết bị IoT là gì?",
+      "prompt": "Đơn vị nào thường dùng để biểu thị dung lượng điện tích của pin IoT?",
       "choices": [
         {
           "id": "A",
@@ -6934,7 +7032,7 @@
           "end": 31
         }
       ],
-      "explanation": "mAh đo dung lượng điện tích của pin. Khi cần biểu thị năng lượng, dùng Wh hoặc J."
+      "explanation": "mAh biểu thị dung lượng điện tích. Wh và joule là đơn vị năng lượng."
     },
     {
       "id": "ontap-cau-201",
@@ -6975,7 +7073,7 @@
       "number": 202,
       "topicId": "ontap-muc-5",
       "type": "single_choice",
-      "prompt": "Để thiết bị IoT giao tiếp xa hàng km mà tiết kiệm pin, công nghệ nào phù hợp nhất?",
+      "prompt": "Cảm biến chạy pin cần gửi bản tin ngắn đến gateway cách hàng kilômét. Trong các lựa chọn, công nghệ nào được thiết kế cho trường hợp kết nối như vậy?",
       "choices": [
         {
           "id": "A",
@@ -7002,7 +7100,8 @@
           "start": 32,
           "end": 32
         }
-      ]
+      ],
+      "explanation": "LoRaWAN hướng tới tầm xa và lưu lượng thấp. Cự ly thực tế phụ thuộc môi trường và cấu hình."
     },
     {
       "id": "ontap-cau-203",
@@ -7111,7 +7210,7 @@
       "number": 206,
       "topicId": "ontap-muc-5",
       "type": "single_choice",
-      "prompt": "Tại sao mô hình kiến trúc 5 lớp được ưu tiên hơn mô hình 3 lớp trong các dự án IoT phức tạp?",
+      "prompt": "Trong mô hình tham chiếu IoT 5 lớp, việc bổ sung lớp Xử lý và lớp Kinh doanh mang lại điều gì?",
       "choices": [
         {
           "id": "A",
@@ -7119,7 +7218,7 @@
         },
         {
           "id": "B",
-          "text": "Vì nó bổ sung lớp Kinh doanh (Business) và Middleware để xử lý dữ liệu lớn và logic nghiệp vụ"
+          "text": "Tách xử lý dữ liệu và tích hợp dịch vụ khỏi việc quản lý mục tiêu, quy trình và quyết định nghiệp vụ."
         },
         {
           "id": "C",
@@ -7138,18 +7237,19 @@
           "start": 32,
           "end": 32
         }
-      ]
+      ],
+      "explanation": "Kiến trúc 5 lớp mô tả hai nhóm trách nhiệm này rõ hơn."
     },
     {
       "id": "ontap-cau-207",
       "number": 207,
       "topicId": "ontap-muc-5",
       "type": "single_choice",
-      "prompt": "Sự khác biệt chính về ứng dụng giữa ESP32 và STM32 là gì?",
+      "prompt": "Khi so sánh họ ESP32 và STM32 để chọn phần cứng IoT, nhận định nào hợp lý?",
       "choices": [
         {
           "id": "A",
-          "text": "ESP32 mạnh về kết nối không dây, STM32 mạnh về điều khiển công nghiệp và thời gian thực"
+          "text": "Nhiều SoC ESP32 tích hợp Wi-Fi hoặc Bluetooth. STM32 có nhiều dòng cho điều khiển nhúng, một số dòng cũng tích hợp vô tuyến."
         },
         {
           "id": "B",
@@ -7173,7 +7273,7 @@
           "end": 33
         }
       ],
-      "explanation": "A mô tả thế mạnh điển hình trong bài. Một số họ STM32 cũng tích hợp kết nối không dây."
+      "explanation": "Cần đối chiếu datasheet của đúng mã linh kiện để xác nhận các kết nối và ngoại vi."
     },
     {
       "id": "ontap-cau-208",
@@ -7248,7 +7348,7 @@
       "number": 210,
       "topicId": "ontap-muc-5",
       "type": "single_choice",
-      "prompt": "Chế độ \"Deep Sleep\" giúp tiết kiệm năng lượng bằng cách nào?",
+      "prompt": "Trên ESP32, Deep Sleep giảm dòng tiêu thụ bằng cơ chế nào?",
       "choices": [
         {
           "id": "A",
@@ -7256,7 +7356,7 @@
         },
         {
           "id": "B",
-          "text": "Tắt CPU chính và hầu hết các ngoại vi, chỉ giữ lại RTC"
+          "text": "Tắt CPU chính và phần lớn khối chức năng. Một số miền hoặc nguồn đánh thức có thể được giữ theo cấu hình."
         },
         {
           "id": "C",
@@ -7276,14 +7376,14 @@
           "end": 33
         }
       ],
-      "explanation": "Trong Deep Sleep, CPU chính tắt. Các miền nguồn RTC hoặc nguồn đánh thức còn hoạt động tùy cấu hình."
+      "explanation": "Thiết bị có thể được đánh thức theo cấu hình bộ định thời hoặc nguồn đánh thức được hỗ trợ."
     },
     {
       "id": "ontap-cau-211",
       "number": 211,
       "topicId": "ontap-muc-5",
       "type": "single_choice",
-      "prompt": "Giao thức MQTT chạy trên nền tảng giao thức vận chuyển nào?",
+      "prompt": "Trong triển khai MQTT trực tiếp trên mạng IP, giao thức vận chuyển điển hình là gì?",
       "choices": [
         {
           "id": "A",
@@ -7310,7 +7410,12 @@
           "start": 33,
           "end": 33
         }
-      ]
+      ],
+      "explanation": "MQTT thường dùng TCP. Đặc tả cho phép phương tiện truyền tải cung cấp luồng byte có thứ tự, không mất dữ liệu và hai chiều.",
+      "answerReference": {
+        "label": "OASIS MQTT 5.0",
+        "url": "https://docs.oasis-open.org/mqtt/mqtt/v5.0/os/mqtt-v5.0-os.html"
+      }
     },
     {
       "id": "ontap-cau-212",
@@ -7393,7 +7498,7 @@
         },
         {
           "id": "B",
-          "text": "Cân bằng áp suất để ngăn hơi ẩm bị hút vào trong, đồng thời chặn nước"
+          "text": "Giúp cân bằng áp suất. Màng thông khí hạn chế nước lỏng đi vào trong giới hạn cấp bảo vệ của cụm vỏ."
         },
         {
           "id": "C",
@@ -7412,14 +7517,15 @@
           "start": 34,
           "end": 34
         }
-      ]
+      ],
+      "explanation": "Màng thoát khí không thay thế yêu cầu chọn và lắp vỏ phù hợp môi trường."
     },
     {
       "id": "ontap-cau-215",
       "number": 215,
       "topicId": "ontap-muc-5",
       "type": "single_choice",
-      "prompt": "AWS IoT Core sử dụng cơ chế bảo mật nào để xác thực thiết bị?",
+      "prompt": "Thiết bị dùng MQTT trực tiếp qua mutual TLS để kết nối AWS IoT Core. AWS xác thực thiết bị bằng gì?",
       "choices": [
         {
           "id": "A",
@@ -7427,7 +7533,7 @@
         },
         {
           "id": "B",
-          "text": "Chứng chỉ số X.509 hai chiều (Mutual TLS)"
+          "text": "Chứng chỉ máy khách X.509 và bằng chứng thiết bị sở hữu khóa riêng tương ứng."
         },
         {
           "id": "C",
@@ -7446,7 +7552,12 @@
           "start": 34,
           "end": 34
         }
-      ]
+      ],
+      "explanation": "Đây là cơ chế cho kết nối MQTT dùng mutual TLS. AWS IoT Core có cơ chế khác cho các kiểu kết nối khác.",
+      "answerReference": {
+        "label": "AWS IoT Core về chứng chỉ X.509",
+        "url": "https://docs.aws.amazon.com/iot/latest/developerguide/x509-client-certs.html"
+      }
     },
     {
       "id": "ontap-cau-216",
@@ -7555,7 +7666,7 @@
       "number": 219,
       "topicId": "ontap-muc-5",
       "type": "single_choice",
-      "prompt": "Tại sao CoAP sử dụng UDP lại phù hợp cho mạng lưới cảm biến diện rộng hơn MQTT sử dụng TCP?",
+      "prompt": "CoAP qua UDP có lợi thế nào trong mạng IP khi cảm biến chỉ thức ngắn để trao đổi bản tin nhỏ?",
       "choices": [
         {
           "id": "A",
@@ -7563,7 +7674,7 @@
         },
         {
           "id": "B",
-          "text": "UDP có overhead (gói tin phụ trợ) nhỏ hơn, giúp tiết kiệm băng thông và năng lượng cho thiết bị hay thức/ngủ"
+          "text": "Có thể gửi bản tin UDP mà không cần bắt tay TCP, nhờ vậy giảm phần trao đổi thiết lập kết nối trong tình huống này."
         },
         {
           "id": "C",
@@ -7583,14 +7694,18 @@
           "end": 35
         }
       ],
-      "explanation": "B đúng theo ngữ cảnh CoAP/UDP và thiết bị thức/ngủ. Hiệu quả còn phụ thuộc độ tin cậy và cấu hình phiên thực tế."
+      "explanation": "Hiệu quả thực tế còn phụ thuộc yêu cầu xác nhận, truyền lại, bảo mật và khả năng duy trì phiên.",
+      "answerReference": {
+        "label": "IETF RFC 7252",
+        "url": "https://www.rfc-editor.org/rfc/rfc7252.html"
+      }
     },
     {
       "id": "ontap-cau-220",
       "number": 220,
       "topicId": "ontap-muc-5",
       "type": "single_choice",
-      "prompt": "Kỹ thuật \"Duty Cycling\" 1% nghĩa là gì?",
+      "prompt": "Nếu chu kỳ thức/ngủ của bộ cảm biến có tỷ lệ thời gian thức (duty cycle) 1%, điều đó có nghĩa gì?",
       "choices": [
         {
           "id": "A",
@@ -7617,14 +7732,15 @@
           "start": 35,
           "end": 35
         }
-      ]
+      ],
+      "explanation": "Tỷ lệ này bằng thời gian thức chia cho thời gian cả chu kỳ."
     },
     {
       "id": "ontap-cau-221",
       "number": 221,
       "topicId": "ontap-muc-5",
       "type": "single_choice",
-      "prompt": "Để bảo mật dữ liệu lưu trữ (Data at Rest) trên Flash của ESP32, giải pháp phần cứng nào được khuyến nghị?",
+      "prompt": "Trên ESP32-S3, tính năng phần cứng nào bảo vệ dữ liệu lưu trên flash?",
       "choices": [
         {
           "id": "A",
@@ -7632,7 +7748,7 @@
         },
         {
           "id": "B",
-          "text": "Sử dụng Flash Encryption với thuật toán AES-XTS và khóa lưu trong eFuse"
+          "text": "Flash Encryption dùng XTS-AES với khóa lưu trong eFuse."
         },
         {
           "id": "C",
@@ -7652,10 +7768,10 @@
           "end": 35
         }
       ],
-      "explanation": "B là phương án gần nhất. ESP32 đời đầu dùng biến thể AES-256 của Espressif, còn các dòng như ESP32-S3 dùng XTS-AES. Chọn theo đúng SoC.",
+      "explanation": "Các biến thể ESP32 có thể dùng thuật toán khác nhau. ESP32-S3 dùng XTS-AES.",
       "answerReference": {
-        "label": "Nguồn đối chiếu",
-        "url": "https://docs.espressif.com/projects/esp-iot-solution/en/latest/security_solution/flash_encryption.html"
+        "label": "Espressif ESP32-S3 Flash Encryption",
+        "url": "https://docs.espressif.com/projects/esp-idf/en/stable/esp32s3/security/flash-encryption.html"
       }
     },
     {
@@ -7697,7 +7813,7 @@
       "number": 223,
       "topicId": "ontap-muc-5",
       "type": "single_choice",
-      "prompt": "Vấn đề \"Last Will and Testament\" (LWT) trong MQTT giải quyết tình huống nào?",
+      "prompt": "Khi client MQTT có đăng ký Will rồi mất kết nối bất thường, broker có thể làm gì?",
       "choices": [
         {
           "id": "A",
@@ -7709,7 +7825,7 @@
         },
         {
           "id": "C",
-          "text": "Broker thông báo cho các Subscriber khi thiết bị ngắt kết nối đột ngột"
+          "text": "Phát bản tin Will tới topic đã cấu hình để subscriber phù hợp nhận thông báo."
         },
         {
           "id": "D",
@@ -7725,7 +7841,11 @@
           "end": 36
         }
       ],
-      "explanation": "Broker phát Will theo điều kiện giao thức khi phiên kết thúc bất thường. Subscriber phải đăng ký topic Will phù hợp."
+      "explanation": "Thời điểm gửi Will phụ thuộc quy tắc phiên và thiết lập Will Delay.",
+      "answerReference": {
+        "label": "OASIS MQTT 5.0",
+        "url": "https://docs.oasis-open.org/mqtt/mqtt/v5.0/os/mqtt-v5.0-os.html"
+      }
     },
     {
       "id": "ontap-cau-224",
@@ -7736,7 +7856,7 @@
       "choices": [
         {
           "id": "A",
-          "text": "Quay lại phiên bản firmware cũ nếu bản mới bị lỗi hoặc không khởi động được"
+          "text": "Khởi động lại bản firmware trước đó đã được chấp nhận nếu bản mới lỗi và chính sách vẫn cho phép."
         },
         {
           "id": "B",
@@ -7760,7 +7880,7 @@
           "end": 36
         }
       ],
-      "explanation": "Rollback phục hồi bản ổn định khi cập nhật thất bại. Anti-rollback có thể chặn quay về bản nằm dưới mức bảo mật tối thiểu."
+      "explanation": "Anti-rollback có thể chặn bản firmware có phiên bản bảo mật thấp hơn mức quy định."
     },
     {
       "id": "ontap-cau-225",
@@ -7771,7 +7891,7 @@
       "choices": [
         {
           "id": "A",
-          "text": "Data Mapping (Ánh xạ dữ liệu) từ thanh ghi Modbus sang định dạng JSON/MQTT"
+          "text": "Đọc thanh ghi Modbus RTU, quy đổi giá trị sang đại lượng ứng dụng, rồi gửi dữ liệu đã ánh xạ, ví dụ JSON qua MQTT."
         },
         {
           "id": "B",
@@ -7794,7 +7914,8 @@
           "start": 36,
           "end": 36
         }
-      ]
+      ],
+      "explanation": "Modbus RTU cung cấp cách đọc thanh ghi. JSON là định dạng bản tin và MQTT vận chuyển bản tin đó."
     },
     {
       "id": "ontap-cau-226",
@@ -7911,7 +8032,7 @@
         },
         {
           "id": "B",
-          "text": "Sử dụng Edge Computing với vi điều khiển mạnh (như STM32 H7/ESP32) để tính toán FFT tại chỗ, chỉ gửi cảnh báo qua MQTT"
+          "text": "Xử lý tại biên trên phần cứng đủ khả năng lấy mẫu và xử lý đúng hạn, ví dụ tính FFT tại chỗ và gửi cảnh báo qua MQTT."
         },
         {
           "id": "C",
@@ -7930,7 +8051,8 @@
           "start": 37,
           "end": 37
         }
-      ]
+      ],
+      "explanation": "Xử lý tại chỗ tránh độ trễ truyền dữ liệu thô. Cần đo khả năng xử lý của thiết kế cụ thể."
     },
     {
       "id": "ontap-cau-230",
@@ -7945,7 +8067,7 @@
         },
         {
           "id": "B",
-          "text": "Sử dụng mã hóa TLS/SSL với xác thực Certificate Pinning hoặc Mutual Auth"
+          "text": "Dùng TLS và xác minh chứng chỉ, danh tính của bên kết nối. Dùng mTLS khi hai bên đều phải được xác thực."
         },
         {
           "id": "C",
@@ -7965,18 +8087,18 @@
           "end": 37
         }
       ],
-      "explanation": "B là lựa chọn phù hợp khi triển khai TLS và xác thực chứng chỉ đúng. Hệ thống mới dùng TLS thay cho các phiên bản SSL đã lỗi thời."
+      "explanation": "Xác thực đầu cuối và kiểm tra tính toàn vẹn của kênh giúp phát hiện giả mạo."
     },
     {
       "id": "ontap-cau-231",
       "number": 231,
       "topicId": "ontap-muc-5",
       "type": "single_choice",
-      "prompt": "Khi thiết kế mạng LoRaWAN cho một thành phố thông minh (Smart City), yếu tố nào ảnh hưởng lớn nhất đến dung lượng mạng (Capacity)?",
+      "prompt": "Các tham số nào thường phải tính khi đánh giá dung lượng mạng LoRaWAN đô thị?",
       "choices": [
         {
           "id": "A",
-          "text": "Số lượng Gateway và việc phân bổ Spreading Factor (SF)"
+          "text": "Số gateway, số kênh, tốc độ phát bản tin và thời gian chiếm kênh theo Spreading Factor."
         },
         {
           "id": "B",
@@ -7999,14 +8121,15 @@
           "start": 37,
           "end": 37
         }
-      ]
+      ],
+      "explanation": "Dung lượng phụ thuộc cả vùng phủ và khả năng phục vụ lưu lượng đồng thời."
     },
     {
       "id": "ontap-cau-232",
       "number": 232,
       "topicId": "ontap-muc-5",
       "type": "single_choice",
-      "prompt": "Tại sao việc sử dụng chip bảo mật chuyên dụng (Secure Element như ATECC608) lại an toàn hơn lưu key trong Flash Encryption của MCU?",
+      "prompt": "Secure Element có lợi ích nào khi giữ khóa riêng dùng để ký cho thiết bị IoT?",
       "choices": [
         {
           "id": "A",
@@ -8014,7 +8137,7 @@
         },
         {
           "id": "B",
-          "text": "Vì nó cung cấp khả năng chống tấn công vật lý (Tamper resistance) và key không bao giờ rời khỏi chip này (kể cả khi vi xử lý chính bị hack)"
+          "text": "Có thể giữ khóa trong vùng được bảo vệ và thực hiện phép ký bên trong chip nếu khóa được cấu hình không cho xuất ra."
         },
         {
           "id": "C",
@@ -8033,14 +8156,15 @@
           "start": 37,
           "end": 37
         }
-      ]
+      ],
+      "explanation": "Khả năng bảo vệ phụ thuộc loại chip, cấu hình vùng khóa và cách ứng dụng dùng chip."
     },
     {
       "id": "ontap-cau-233",
       "number": 233,
       "topicId": "ontap-muc-5",
       "type": "single_choice",
-      "prompt": "Trong mô hình 5 lớp, \"Service Discovery\" (Khám phá dịch vụ) thường nằm ở lớp nào và có vai trò gì?",
+      "prompt": "Theo mô hình IoT 5 lớp có lớp xử lý trung gian, khám phá dịch vụ thường làm nhiệm vụ gì ở lớp này?",
       "choices": [
         {
           "id": "A",
@@ -8048,7 +8172,7 @@
         },
         {
           "id": "B",
-          "text": "Middleware Layer - Tự động phát hiện và cấu hình các thiết bị/dịch vụ mới tham gia mạng"
+          "text": "Lớp trung gian giúp phát hiện và nhận thông tin về thiết bị hoặc dịch vụ khả dụng."
         },
         {
           "id": "C",
@@ -8067,14 +8191,15 @@
           "start": 37,
           "end": 37
         }
-      ]
+      ],
+      "explanation": "Discovery có thể cung cấp tên, điểm kết nối hoặc khả năng. Cấu hình thiết bị là bước riêng."
     },
     {
       "id": "ontap-cau-234",
       "number": 234,
       "topicId": "ontap-muc-5",
       "type": "single_choice",
-      "prompt": "Khi lựa chọn anten cho thiết bị IoT vỏ nhựa đặt ngoài trời, loại anten nào cho hiệu suất tốt nhất và ổn định nhất?",
+      "prompt": "Thiết bị ngoài trời cần thay được anten mà không mở vỏ và điểm xuyên vỏ phải đáp ứng IP67. Phương án nào phù hợp với yêu cầu cơ khí đó?",
       "choices": [
         {
           "id": "A",
@@ -8102,7 +8227,7 @@
           "end": 38
         }
       ],
-      "explanation": "C hợp với giả thiết anten ngoài trời cần lắp đặt ổn định. Hiệu suất thực tế còn phụ thuộc tần số, bố trí anten, cấp bảo vệ và tổn hao cáp."
+      "explanation": "Anten ngoài có thể thay từ bên ngoài. Cấp bảo vệ phụ thuộc cả đầu nối và cách làm kín sau khi lắp."
     },
     {
       "id": "ontap-cau-235",
@@ -8185,7 +8310,7 @@
         },
         {
           "id": "B",
-          "text": "Giảm nhiễu điện từ (EMI) và cải thiện tính toàn vẹn tín hiệu (Signal Integrity)"
+          "text": "Khi bố trí đúng, tạo đường hồi dòng trở kháng thấp và giúp giảm EMI, cải thiện tính toàn vẹn tín hiệu."
         },
         {
           "id": "C",
@@ -8204,18 +8329,19 @@
           "start": 38,
           "end": 38
         }
-      ]
+      ],
+      "explanation": "Hiệu quả phụ thuộc hình học mạch, mặt phẳng tham chiếu, vị trí via và tần số."
     },
     {
       "id": "ontap-cau-238",
       "number": 238,
       "topicId": "ontap-muc-5",
       "type": "single_choice",
-      "prompt": "Sự khác biệt giữa mô hình dữ liệu \"Time-series\" (Chuỗi thời gian) và mô hình quan hệ (Relational) trong lưu trữ dữ liệu IoT?",
+      "prompt": "Khi lưu số đo cảm biến có timestamp và thường xuyên truy vấn theo khoảng thời gian, cách tổ chức dữ liệu nào phù hợp với tải đó?",
       "choices": [
         {
           "id": "A",
-          "text": "Time-series tối ưu cho việc ghi và truy vấn dữ liệu theo mốc thời gian (timestamp), phù hợp với dữ liệu cảm biến liên tục"
+          "text": "Tổ chức theo chuỗi thời gian, dùng timestamp để ghi, phân vùng và truy vấn theo khoảng."
         },
         {
           "id": "B",
@@ -8239,14 +8365,14 @@
           "end": 38
         }
       ],
-      "explanation": "Chuỗi thời gian tối ưu hóa ghi và truy vấn theo timestamp. Một hệ quản trị quan hệ vẫn có thể lưu hoặc tối ưu dữ liệu chuỗi thời gian."
+      "explanation": "Cơ sở dữ liệu quan hệ cũng có thể hỗ trợ chuỗi thời gian. Cách tổ chức dữ liệu và hệ quản trị là hai khía cạnh riêng."
     },
     {
       "id": "ontap-cau-239",
       "number": 239,
       "topicId": "ontap-muc-5",
       "type": "single_choice",
-      "prompt": "Tại sao giao thức HTTP/RESTful thường không được khuyến khích cho các thiết bị IoT chạy pin so với MQTT/CoAP?",
+      "prompt": "Khi cân nhắc HTTP/1.1 cho cảm biến gửi các bản tin nhỏ, nhận định nào đúng về overhead và kết nối?",
       "choices": [
         {
           "id": "A",
@@ -8254,7 +8380,7 @@
         },
         {
           "id": "B",
-          "text": "Vì HTTP có Header lớn (verbose), không giữ kết nối (stateless), gây tốn băng thông và năng lượng thiết lập lại kết nối TCP mỗi lần gửi"
+          "text": "Header HTTP có thể chiếm tỷ lệ lớn so với dữ liệu nhỏ. HTTP/1.1 vẫn có thể dùng lại cùng kết nối TCP."
         },
         {
           "id": "C",
@@ -8274,9 +8400,9 @@
           "end": 39
         }
       ],
-      "explanation": "B gần nhất vì HTTP thường có header lớn hơn. Stateless mô tả ngữ nghĩa ứng dụng. HTTP/1.1 vẫn hỗ trợ kết nối duy trì, nên không cần kết nối TCP mới cho mỗi request.",
+      "explanation": "Stateless mô tả ngữ nghĩa giao thức ứng dụng. Kết nối HTTP/1.1 mặc định có thể duy trì qua nhiều cặp yêu cầu–phản hồi.",
       "answerReference": {
-        "label": "Nguồn đối chiếu",
+        "label": "IETF RFC 9112",
         "url": "https://www.rfc-editor.org/rfc/rfc9112.html"
       }
     },

@@ -298,6 +298,7 @@ function start(form) {
 }
 
 function sourceLabel(ref) {
+  if (ref.label) return ref.label;
   const unit = ref.unit === 'slide' ? 'Slide' : 'Trang';
   return `${unit} ${ref.start}${ref.end === ref.start ? '' : `–${ref.end}`}`;
 }

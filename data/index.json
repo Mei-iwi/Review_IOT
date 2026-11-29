@@ -59,7 +59,14 @@
       "pageCount": 39,
       "imageQuestionCount": 0,
       "answerKey": "suggested"
+    },
+    {
+      "id": "lab",
+      "title": "Thực hành IoT",
+      "file": "lab.json",
+      "questionCount": 96,
+      "imageQuestionCount": 2
     }
   ],
-  "totalQuestionCount": 484
+  "totalQuestionCount": 580
 }

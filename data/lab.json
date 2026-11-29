@@ -1,0 +1,3626 @@
+{
+  "schemaVersion": "1.0.0",
+  "language": "vi-VN",
+  "courseCode": "IT4735",
+  "reviewSet": {
+    "id": "lab",
+    "title": "Thực hành IoT",
+    "file": "lab.json",
+    "questionCount": 96,
+    "imageQuestionCount": 2
+  },
+  "sources": [
+    {
+      "id": "lab-01",
+      "type": "docx",
+      "file": "Lab 1.docx"
+    },
+    {
+      "id": "lab-02",
+      "type": "docx",
+      "file": "Lab 2.docx"
+    },
+    {
+      "id": "lab-03",
+      "type": "docx",
+      "file": "Lab 3.docx"
+    },
+    {
+      "id": "lab-04",
+      "type": "docx",
+      "file": "Lab 4.docx"
+    },
+    {
+      "id": "lab-05",
+      "type": "docx",
+      "file": "Lab 5.docx"
+    },
+    {
+      "id": "lab-05-bo-sung",
+      "type": "docx",
+      "file": "Lab 5_1.docx"
+    },
+    {
+      "id": "lab-06",
+      "type": "docx",
+      "file": "Lab 6.docx"
+    },
+    {
+      "id": "lab-07",
+      "type": "docx",
+      "file": "Lab 7.docx"
+    },
+    {
+      "id": "lab-08",
+      "type": "docx",
+      "file": "Lab 8.docx"
+    },
+    {
+      "id": "lab-09",
+      "type": "docx",
+      "file": "Lab 9.docx"
+    },
+    {
+      "id": "lab-04-slides",
+      "type": "pptx",
+      "file": "Lab4.Tối Ưu HTTP POST Trong IoT.pptx",
+      "slideCount": 12
+    }
+  ],
+  "topics": [
+    {
+      "id": "lab-01",
+      "title": "Lab 1 · GPIO, cảm biến và LCD",
+      "firstQuestion": 1,
+      "lastQuestion": 8
+    },
+    {
+      "id": "lab-02",
+      "title": "Lab 2 · Lập lịch với millis() và PWM",
+      "firstQuestion": 9,
+      "lastQuestion": 16
+    },
+    {
+      "id": "lab-03",
+      "title": "Lab 3 · Wi-Fi và đồng bộ thời gian",
+      "firstQuestion": 17,
+      "lastQuestion": 25
+    },
+    {
+      "id": "lab-04",
+      "title": "Lab 4 · HTTP POST và truyền dữ liệu chịu lỗi",
+      "firstQuestion": 26,
+      "lastQuestion": 44
+    },
+    {
+      "id": "lab-05",
+      "title": "Lab 5 · MQTT trên ESP32",
+      "firstQuestion": 45,
+      "lastQuestion": 53
+    },
+    {
+      "id": "lab-05-bo-sung",
+      "title": "Lab 5 bổ sung · Gateway và Mosquitto cục bộ",
+      "firstQuestion": 54,
+      "lastQuestion": 62
+    },
+    {
+      "id": "lab-06",
+      "title": "Lab 6 · Bản tin JSON và phản hồi lệnh qua MQTT",
+      "firstQuestion": 63,
+      "lastQuestion": 70
+    },
+    {
+      "id": "lab-07",
+      "title": "Lab 7 · Dashboard giám sát và điều khiển",
+      "firstQuestion": 71,
+      "lastQuestion": 78
+    },
+    {
+      "id": "lab-08",
+      "title": "Lab 8 · Đồng bộ trạng thái giữa firmware và ứng dụng",
+      "firstQuestion": 79,
+      "lastQuestion": 87
+    },
+    {
+      "id": "lab-09",
+      "title": "Lab 9 · Rule Chain và vòng đời cảnh báo",
+      "firstQuestion": 88,
+      "lastQuestion": 96
+    }
+  ],
+  "questions": [
+    {
+      "id": "lab-cau-001",
+      "number": 1,
+      "topicId": "lab-01",
+      "type": "single_choice",
+      "prompt": "Đèn giao thông bắt đầu ở pha xanh và chạy lặp xanh 3 s, vàng 1 s, đỏ 3 s. Tại thời điểm 8,5 s, đèn nào đang sáng?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Đèn đỏ"
+        },
+        {
+          "id": "B",
+          "text": "Đèn xanh"
+        },
+        {
+          "id": "C",
+          "text": "Đèn vàng"
+        },
+        {
+          "id": "D",
+          "text": "Cả ba đèn đều tắt"
+        }
+      ],
+      "correctChoiceId": "B",
+      "explanation": "Một chu kỳ dài 7 s. Mốc 8,5 s nằm ở giây 1,5 của pha xanh tiếp theo.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-01",
+          "unit": "exercise",
+          "start": 1,
+          "end": 1,
+          "label": "Lab 1 · Bài 1"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-002",
+      "number": 2,
+      "topicId": "lab-01",
+      "type": "single_choice",
+      "prompt": "Nút nhấn nối GPIO với GND khi được giữ, chân vào dùng INPUT_PULLUP. Muốn LED chỉ sáng trong lúc giữ nút, chương trình cần làm gì?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Bật LED khi đọc HIGH, tắt khi đọc LOW"
+        },
+        {
+          "id": "B",
+          "text": "Bật LED khi đọc LOW, tắt khi đọc HIGH"
+        },
+        {
+          "id": "C",
+          "text": "Đảo LED ở mỗi lần đọc HIGH"
+        },
+        {
+          "id": "D",
+          "text": "Đảo LED ở mỗi lần đọc LOW"
+        }
+      ],
+      "correctChoiceId": "B",
+      "explanation": "Điện trở kéo lên giữ chân ở HIGH khi nhả. Nhấn nút sẽ kéo chân xuống LOW.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-01",
+          "unit": "exercise",
+          "start": 2,
+          "end": 2,
+          "label": "Lab 1 · Bài 2"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-003",
+      "number": 3,
+      "topicId": "lab-01",
+      "type": "single_choice",
+      "prompt": "Một lần nhấn công tắc làm LED đảo trạng thái nhiều lần. Cách xử lý nào cho phép lần nhấn kế tiếp vẫn đảo đèn bình thường?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Đảo ledState ở cả cạnh nhấn và cạnh nhả đã ổn định"
+        },
+        {
+          "id": "B",
+          "text": "Đảo ledState ở mọi vòng lặp có mức nhấn ổn định"
+        },
+        {
+          "id": "C",
+          "text": "Gán ledState bằng mức đọc hiện tại của nút"
+        },
+        {
+          "id": "D",
+          "text": "Chống dội rồi đảo ledState một lần ở cạnh nhấn đã ổn định"
+        }
+      ],
+      "correctChoiceId": "D",
+      "explanation": "Công tắc toggle cần ghi nhớ trạng thái và chỉ ghi nhận một sự kiện cho mỗi lần nhấn.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-01",
+          "unit": "exercise",
+          "start": 3,
+          "end": 3,
+          "label": "Lab 1 · Bài 3"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-004",
+      "number": 4,
+      "topicId": "lab-01",
+      "type": "single_choice",
+      "prompt": "Khi thử DHT22 trên Wokwi, lần lượt đặt 29°C rồi 31°C. Kết quả nào đáp ứng bài cảnh báo nhiệt độ?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "LED tắt ở cả hai mức, thay đổi chỉ hiển thị trên Serial"
+        },
+        {
+          "id": "B",
+          "text": "LED tắt rồi sáng liên tục, Serial ngừng xuất số đo"
+        },
+        {
+          "id": "C",
+          "text": "LED nhấp nháy rồi tắt, Serial vẫn xuất số đo"
+        },
+        {
+          "id": "D",
+          "text": "LED tắt rồi nhấp nháy, Serial vẫn xuất số đo"
+        }
+      ],
+      "correctChoiceId": "D",
+      "explanation": "Ở 31°C, nhiệt độ đã vượt ngưỡng 30°C nên LED phải nhấp nháy.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-01",
+          "unit": "exercise",
+          "start": 4,
+          "end": 4,
+          "label": "Lab 1 · Bài 4"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-005",
+      "number": 5,
+      "topicId": "lab-01",
+      "type": "single_choice",
+      "prompt": "LCD từng hiển thị 100 giây. Sau khi đặt lại thời gian còn 9 giây, màn hình hiện “900”. Cách cập nhật nào khắc phục đúng nguyên nhân?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Ghi đè toàn bộ vùng số cũ, bù khoảng trắng cho phần còn dư"
+        },
+        {
+          "id": "B",
+          "text": "Chuyển biến đếm từ số nguyên sang số thực"
+        },
+        {
+          "id": "C",
+          "text": "In lại ký tự 9 nhiều lần ở cùng vị trí"
+        },
+        {
+          "id": "D",
+          "text": "Đổi phép chia millis() từ 1000 thành 100"
+        }
+      ],
+      "correctChoiceId": "A",
+      "explanation": "LCD giữ các ký tự cũ ở những ô chưa được ghi đè.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-01",
+          "unit": "exercise",
+          "start": 5,
+          "end": 5,
+          "label": "Lab 1 · Bài 5"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-006",
+      "number": 6,
+      "topicId": "lab-01",
+      "type": "single_choice",
+      "prompt": "Trạm thời tiết đọc được 25°C và độ ẩm 82%. Khi vừa nhấn nút đổi đơn vị, trạng thái đúng là gì?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Hiện 77°F trong 5 s, tắt LED báo hút ẩm"
+        },
+        {
+          "id": "B",
+          "text": "Hiện 57°F trong 5 s, tắt LED báo hút ẩm"
+        },
+        {
+          "id": "C",
+          "text": "Hiện 77°F trong 5 s, bật LED báo hút ẩm"
+        },
+        {
+          "id": "D",
+          "text": "Hiện 45°F trong 5 s, bật LED báo hút ẩm"
+        }
+      ],
+      "correctChoiceId": "C",
+      "explanation": "25 × 1,8 + 32 = 77°F. Độ ẩm 82% vượt ngưỡng 80%.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-01",
+          "unit": "homework",
+          "start": 1,
+          "end": 1,
+          "label": "Lab 1 · Về nhà 1"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-007",
+      "number": 7,
+      "topicId": "lab-01",
+      "type": "single_choice",
+      "prompt": "Đồng hồ bấm giờ đang chạy. Người dùng lần lượt nhấn B, nhấn A rồi nhấn B. Theo yêu cầu bài tập, đồng hồ kết thúc ở trạng thái nào?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Tạm dừng tại 00:00:000"
+        },
+        {
+          "id": "B",
+          "text": "Đang chạy từ 00:00:000"
+        },
+        {
+          "id": "C",
+          "text": "Tạm dừng tại thời điểm nhấn A với giá trị khác 0"
+        },
+        {
+          "id": "D",
+          "text": "Tiếp tục chạy từ thời điểm nhấn B lần đầu"
+        }
+      ],
+      "correctChoiceId": "A",
+      "explanation": "B bị bỏ qua khi đang chạy. A tạm dừng đồng hồ, lúc đó B mới được phép đặt lại.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-01",
+          "unit": "homework",
+          "start": 2,
+          "end": 2,
+          "label": "Lab 1 · Về nhà 2"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-008",
+      "number": 8,
+      "topicId": "lab-01",
+      "type": "single_choice",
+      "prompt": "Menu LCD đang hiện độ ẩm ở trang 2. Sau hai lần nhấn hợp lệ, màn hình hiển thị gì?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Trạng thái OK ở trang 3"
+        },
+        {
+          "id": "B",
+          "text": "Độ ẩm ở trang 2"
+        },
+        {
+          "id": "C",
+          "text": "Trang trắng chờ chọn mục"
+        },
+        {
+          "id": "D",
+          "text": "Nhiệt độ ở trang 1"
+        }
+      ],
+      "correctChoiceId": "D",
+      "explanation": "Hai lần chuyển trang đưa menu từ 2 sang 3 rồi quay về 1.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-01",
+          "unit": "homework",
+          "start": 3,
+          "end": 3,
+          "label": "Lab 1 · Về nhà 3"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-009",
+      "number": 9,
+      "topicId": "lab-02",
+      "type": "single_choice",
+      "prompt": "LED ở GPIO 2 cần đảo sau mỗi 500 ms, LED ở GPIO 4 sau mỗi 1200 ms. Nên lưu mốc thời gian như thế nào?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Đổi đồng thời hai LED khi đủ 1200 ms"
+        },
+        {
+          "id": "B",
+          "text": "Chỉ lưu mốc của LED 500 ms và đặt lại mốc đó sau mỗi lần đảo"
+        },
+        {
+          "id": "C",
+          "text": "Chờ lần lượt 500 ms rồi 1200 ms ở mỗi vòng lặp"
+        },
+        {
+          "id": "D",
+          "text": "Mỗi LED có một mốc lần đảo riêng, cùng đọc millis() hiện tại"
+        }
+      ],
+      "correctChoiceId": "D",
+      "explanation": "Hai mốc riêng giúp việc cập nhật LED này không đặt lại thời gian chờ của LED kia.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-02",
+          "unit": "exercise",
+          "start": 1,
+          "end": 1,
+          "label": "Lab 2 · Bài 1"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-010",
+      "number": 10,
+      "topicId": "lab-02",
+      "type": "single_choice",
+      "prompt": "Để chống dội nút GPIO 18 mà vẫn phục vụ được các tác vụ khác, chương trình nên công nhận cạnh nhấn khi nào?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Mức mới duy trì ổn định đủ khoảng chống dội"
+        },
+        {
+          "id": "B",
+          "text": "Ngay khi chân vào đổi mức lần đầu, kể cả xung rất ngắn"
+        },
+        {
+          "id": "C",
+          "text": "Khi đèn báo nguồn hoàn tất chu kỳ sáng"
+        },
+        {
+          "id": "D",
+          "text": "Ngay mỗi lần đọc thấy LOW liên tiếp"
+        }
+      ],
+      "correctChoiceId": "A",
+      "explanation": "So sánh thời gian ổn định bằng millis() cho phép vòng lặp tiếp tục chạy trong lúc lọc dội.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-02",
+          "unit": "exercise",
+          "start": 2,
+          "end": 2,
+          "label": "Lab 2 · Bài 2"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-011",
+      "number": 11,
+      "topicId": "lab-02",
+      "type": "single_choice",
+      "prompt": "Heartbeat đổi trạng thái mỗi giây, còn Serial phải in sau mỗi 3 giây. Nếu lần in trước ở 6000 ms và nhịp LED vừa đổi ở 8000 ms, lần in kế tiếp đến hạn lúc nào?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "10000 ms"
+        },
+        {
+          "id": "B",
+          "text": "8000 ms"
+        },
+        {
+          "id": "C",
+          "text": "11000 ms"
+        },
+        {
+          "id": "D",
+          "text": "9000 ms"
+        }
+      ],
+      "correctChoiceId": "D",
+      "explanation": "Tác vụ Serial tính theo mốc in riêng, nên đến hạn ở 6000 + 3000 ms.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-02",
+          "unit": "exercise",
+          "start": 3,
+          "end": 3,
+          "label": "Lab 2 · Bài 3"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-012",
+      "number": 12,
+      "topicId": "lab-02",
+      "type": "single_choice",
+      "prompt": "Trong lúc chờ đủ 2 s để đọc DHT11 tại GPIO 23, vòng lặp nên làm gì để nút nhấn vẫn phản hồi nhanh?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Chỉ quét nút khi dữ liệu Serial đã đổi"
+        },
+        {
+          "id": "B",
+          "text": "Dừng 2 s rồi quét nút ngay trước khi đọc DHT11"
+        },
+        {
+          "id": "C",
+          "text": "Đọc DHT11 ở mọi vòng rồi mới kiểm tra nút"
+        },
+        {
+          "id": "D",
+          "text": "Tiếp tục quét nút và chỉ đọc DHT11 khi đến hạn"
+        }
+      ],
+      "correctChoiceId": "D",
+      "explanation": "Việc đến hạn đọc cảm biến được kiểm tra độc lập với tác vụ quét nút.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-02",
+          "unit": "exercise",
+          "start": 4,
+          "end": 4,
+          "label": "Lab 2 · Bài 4"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-013",
+      "number": 13,
+      "topicId": "lab-02",
+      "type": "single_choice",
+      "prompt": "Muốn biết mỗi giây loop() đã chạy bao nhiêu lần trong khi LED vẫn đảo mỗi 300 ms, cách đo nào đúng?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Chỉ tăng bộ đếm sau mỗi lần LED đảo, rồi nhân với 300"
+        },
+        {
+          "id": "B",
+          "text": "Chỉ đếm các vòng có nút được nhấn rồi in mỗi giây"
+        },
+        {
+          "id": "C",
+          "text": "Lấy millis() chia 1000 làm số lần chạy loop()"
+        },
+        {
+          "id": "D",
+          "text": "Tăng bộ đếm mỗi vòng, đến mốc 1 s thì in và đặt lại bộ đếm"
+        }
+      ],
+      "correctChoiceId": "D",
+      "explanation": "Số vòng lặp là số lần loop() thực thi trong cửa sổ đo, độc lập với số chuyển trạng thái LED.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-02",
+          "unit": "exercise",
+          "start": 5,
+          "end": 5,
+          "label": "Lab 2 · Bài 5"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-014",
+      "number": 14,
+      "topicId": "lab-02",
+      "type": "single_choice",
+      "prompt": "Đèn giao thông bắt đầu pha đỏ tại giây 0, sau đó đỏ 5 s, xanh 4 s, vàng 2 s. Từ giây 9,5 đến trước giây 10, màu nào được giữ?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Vàng"
+        },
+        {
+          "id": "B",
+          "text": "Đỏ và xanh đồng thời"
+        },
+        {
+          "id": "C",
+          "text": "Xanh"
+        },
+        {
+          "id": "D",
+          "text": "Đỏ"
+        }
+      ],
+      "correctChoiceId": "A",
+      "explanation": "Pha vàng bắt đầu ở giây 9 và kết thúc ở giây 11.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-02",
+          "unit": "homework",
+          "start": 6,
+          "end": 6,
+          "label": "Lab 2 · Về nhà 6"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-015",
+      "number": 15,
+      "topicId": "lab-02",
+      "type": "single_choice",
+      "prompt": "Còi cảnh báo cần bật 200 ms rồi tắt 200 ms khi DHT11 báo quá 30°C. Nếu trạng thái quá nhiệt được duy trì trọn 2 s, còi hoàn thành bao nhiêu chu kỳ bật–tắt?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "10"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "4"
+        }
+      ],
+      "correctChoiceId": "C",
+      "explanation": "Mỗi chu kỳ dài 400 ms, do đó 2000 / 400 = 5.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-02",
+          "unit": "homework",
+          "start": 7,
+          "end": 7,
+          "label": "Lab 2 · Về nhà 7"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-016",
+      "number": 16,
+      "topicId": "lab-02",
+      "type": "single_choice",
+      "prompt": "Mức sáng PWM đang là 75%. Sau hai lần nhấn hợp lệ, mức sáng mới là bao nhiêu theo dãy của Lab 2?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "0%"
+        },
+        {
+          "id": "B",
+          "text": "100%"
+        },
+        {
+          "id": "C",
+          "text": "25%"
+        },
+        {
+          "id": "D",
+          "text": "50%"
+        }
+      ],
+      "correctChoiceId": "A",
+      "explanation": "Dãy chuyển từ 75% lên 100%, rồi quay về 0%. LED báo nguồn có lịch nhấp nháy riêng.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-02",
+          "unit": "homework",
+          "start": 8,
+          "end": 8,
+          "label": "Lab 2 · Về nhà 8"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-017",
+      "number": 17,
+      "topicId": "lab-03",
+      "type": "single_choice",
+      "prompt": "ESP32 dùng SSID và mật khẩu phòng học để tham gia mạng có sẵn. Chế độ nào phù hợp và thông tin nào cần in khi kết nối thành công?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Station và địa chỉ IP của ESP32"
+        },
+        {
+          "id": "B",
+          "text": "Access Point và địa chỉ IP của máy chủ NTP"
+        },
+        {
+          "id": "C",
+          "text": "Station và địa chỉ IP của máy chạy Serial Monitor"
+        },
+        {
+          "id": "D",
+          "text": "Access Point và địa chỉ IP của router"
+        }
+      ],
+      "correctChoiceId": "A",
+      "explanation": "Ở chế độ Station, ESP32 là thiết bị khách. Địa chỉ IP cục bộ giúp xác nhận nó đã tham gia mạng.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-03",
+          "unit": "exercise",
+          "start": 1,
+          "end": 1,
+          "label": "Lab 3 · Bài 1"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-018",
+      "number": 18,
+      "topicId": "lab-03",
+      "type": "single_choice",
+      "prompt": "Router tạm mất nguồn rồi hoạt động trở lại. Thiết kế nào giúp ESP32 tự phục hồi kết nối?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Gọi kết nối một lần trong setup() rồi chỉ chờ số đo mới"
+        },
+        {
+          "id": "B",
+          "text": "Theo dõi trạng thái Wi-Fi và lên lịch thử kết nối lại"
+        },
+        {
+          "id": "C",
+          "text": "Chỉ cập nhật SSID hiển thị trên LCD định kỳ"
+        },
+        {
+          "id": "D",
+          "text": "Xóa thông tin Wi-Fi đã lưu mỗi khi mất một gói"
+        }
+      ],
+      "correctChoiceId": "B",
+      "explanation": "Sự kiện ngắt kết nối hoặc kiểm tra định kỳ cho biết khi nào cần thử lại.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-03",
+          "unit": "exercise",
+          "start": 2,
+          "end": 2,
+          "label": "Lab 3 · Bài 2"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-019",
+      "number": 19,
+      "topicId": "lab-03",
+      "type": "single_choice",
+      "prompt": "Thiết bị mới chưa lưu SSID. Với quy trình WiFiManager trong bài, người dùng cấu hình thiết bị theo trình tự nào?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Kết nối cổng Serial của router để lưu mật khẩu vào LCD"
+        },
+        {
+          "id": "B",
+          "text": "Đợi thiết bị nhận địa chỉ trên mạng đích rồi mới nhập SSID lần đầu"
+        },
+        {
+          "id": "C",
+          "text": "Vào AP do thiết bị phát, nhập thông tin mạng, để thiết bị lưu và kết nối"
+        },
+        {
+          "id": "D",
+          "text": "Vào máy chủ NTP, nhập SSID rồi khởi động LCD"
+        }
+      ],
+      "correctChoiceId": "C",
+      "explanation": "AP và trang cấu hình cung cấp đường truy cập ban đầu. Thông tin được lưu trong bộ nhớ không mất khi ngắt nguồn.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-03",
+          "unit": "exercise",
+          "start": 3,
+          "end": 3,
+          "label": "Lab 3 · Bài 3"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-020",
+      "number": 20,
+      "topicId": "lab-03",
+      "type": "single_choice",
+      "prompt": "ESP32 đã đồng bộ NTP. Khi thời gian UTC là 20:30 ngày 12/4, đồng hồ Việt Nam phải hiện mấy giờ?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "03:30 ngày 12/4"
+        },
+        {
+          "id": "B",
+          "text": "13:30 ngày 12/4"
+        },
+        {
+          "id": "C",
+          "text": "03:30 ngày 13/4"
+        },
+        {
+          "id": "D",
+          "text": "20:30 ngày 13/4"
+        }
+      ],
+      "correctChoiceId": "C",
+      "explanation": "Việt Nam dùng UTC+7. Cộng 7 giờ làm ngày hiển thị chuyển sang 13/4.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-03",
+          "unit": "exercise",
+          "start": 4,
+          "end": 4,
+          "label": "Lab 3 · Bài 4"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-021",
+      "number": 21,
+      "topicId": "lab-03",
+      "type": "single_choice",
+      "prompt": "OLED hiển thị ngày ở dòng 1 và giờ ở dòng 2. Dấu hiệu nào nên điều khiển biểu tượng Wi-Fi ở đồng hồ?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Việc chữ số giây vẫn tăng trên màn hình"
+        },
+        {
+          "id": "B",
+          "text": "Việc màn hình đang có nguồn"
+        },
+        {
+          "id": "C",
+          "text": "Việc từng nhận được thời gian NTP khi khởi động"
+        },
+        {
+          "id": "D",
+          "text": "Trạng thái kết nối mạng hiện tại của ESP32"
+        }
+      ],
+      "correctChoiceId": "D",
+      "explanation": "Đồng hồ nội bộ vẫn có thể chạy khi mất Wi-Fi, nên cần theo dõi trạng thái mạng riêng.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-03",
+          "unit": "exercise",
+          "start": 5,
+          "end": 5,
+          "label": "Lab 3 · Bài 5"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-022",
+      "number": 22,
+      "topicId": "lab-03",
+      "type": "single_choice",
+      "prompt": "ESP32 đã nhận IP nội bộ nhưng không gửi được dữ liệu ra Internet. Phép thử nào bổ sung thông tin hữu ích cho watchdog trong bài?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Kiểm tra định kỳ khả năng tiếp cận một đích Internet tin cậy"
+        },
+        {
+          "id": "B",
+          "text": "Xem tên SSID đã lưu trong Flash"
+        },
+        {
+          "id": "C",
+          "text": "Đo lại mức logic của nút bấm cấu hình"
+        },
+        {
+          "id": "D",
+          "text": "Chỉ đọc lại địa chỉ IP nội bộ đã được cấp"
+        }
+      ],
+      "correctChoiceId": "A",
+      "explanation": "IP nội bộ chỉ cho biết thiết bị đã tham gia LAN. Kết quả thử đích bên ngoài cần được đánh giá qua nhiều lần.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-03",
+          "unit": "homework",
+          "start": 1,
+          "end": 1,
+          "label": "Lab 3 · Về nhà 1"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-023",
+      "number": 23,
+      "topicId": "lab-03",
+      "type": "single_choice",
+      "prompt": "Đồng hồ nhanh dần vài giây dù đã lấy giờ đúng lúc khởi động. Biện pháp nào giải quyết nguyên nhân theo bài?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Giảm tần suất cập nhật LCD xuống mỗi 6 giờ"
+        },
+        {
+          "id": "B",
+          "text": "Ghi đè thời gian khởi động lên đồng hồ mỗi đêm"
+        },
+        {
+          "id": "C",
+          "text": "Cộng thêm 7 giờ sau mỗi vòng lặp"
+        },
+        {
+          "id": "D",
+          "text": "Định kỳ đồng bộ NTP và ghi độ lệch trước, sau khi hiệu chỉnh"
+        }
+      ],
+      "correctChoiceId": "D",
+      "explanation": "Đồng bộ định kỳ, ví dụ mỗi 6 giờ, bù sai số tích lũy của đồng hồ nội bộ.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-03",
+          "unit": "homework",
+          "start": 2,
+          "end": 2,
+          "label": "Lab 3 · Về nhà 2"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-024",
+      "number": 24,
+      "topicId": "lab-03",
+      "type": "single_choice",
+      "prompt": "Một đồng hồ đã lấy giờ chuẩn, vẫn được cấp điện nhưng mất Wi-Fi 10 phút. Hành vi nào đáp ứng bài đồng hồ để bàn?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Tiếp tục đếm giờ cục bộ, báo mất mạng và đồng bộ lại khi có mạng"
+        },
+        {
+          "id": "B",
+          "text": "Xóa giờ hiện tại và luôn bắt đầu lại từ 00:00"
+        },
+        {
+          "id": "C",
+          "text": "Đứng yên ở giây cuối cùng cho đến khi có Wi-Fi"
+        },
+        {
+          "id": "D",
+          "text": "Tăng độ lệch múi giờ theo số phút mất mạng"
+        }
+      ],
+      "correctChoiceId": "A",
+      "explanation": "Khi thiết bị còn điện, đồng hồ nội bộ cho phép tiếp tục hiển thị từ lần đồng bộ gần nhất.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-03",
+          "unit": "homework",
+          "start": 3,
+          "end": 3,
+          "label": "Lab 3 · Về nhà 3"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-025",
+      "number": 25,
+      "topicId": "lab-03",
+      "type": "single_choice",
+      "prompt": "Watchdog kiểm tra Internet mỗi 5 phút và chỉ khởi động lại khi số lần kiểm tra thất bại liên tiếp vượt quá 3. Nếu lần thất bại đầu tiên ở phút 5, mốc khởi động lại sớm nhất trong chuỗi lỗi liên tục là khi nào?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Phút 15"
+        },
+        {
+          "id": "B",
+          "text": "Phút 20"
+        },
+        {
+          "id": "C",
+          "text": "Phút 10"
+        },
+        {
+          "id": "D",
+          "text": "Phút 25"
+        }
+      ],
+      "correctChoiceId": "B",
+      "explanation": "Các lần lỗi rơi vào phút 5, 10, 15 và 20. Lần thứ tư mới thỏa điều kiện vượt quá 3.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-03",
+          "unit": "homework",
+          "start": 1,
+          "end": 1,
+          "label": "Lab 3 · Về nhà 1"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-026",
+      "number": 26,
+      "topicId": "lab-04",
+      "type": "single_choice",
+      "prompt": "Để thử gửi số đo JSON bằng Postman trước khi nạp firmware, cấu hình nào khớp với endpoint nhận POST trong lab?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Chọn POST, dùng URL của endpoint, đặt Content-Type là application/json và nhập JSON vào body"
+        },
+        {
+          "id": "B",
+          "text": "Chọn GET, đưa toàn bộ JSON vào tiêu đề Accept"
+        },
+        {
+          "id": "C",
+          "text": "Chọn GET, đặt Content-Type là application/json và bỏ trống body"
+        },
+        {
+          "id": "D",
+          "text": "Chọn POST, nhập dữ liệu vào tab phản hồi rồi nhấn Send"
+        }
+      ],
+      "correctChoiceId": "A",
+      "explanation": "Phương thức và URL xác định thao tác tại đích. Content-Type mô tả định dạng dữ liệu nằm trong body.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-04",
+          "unit": "exercise",
+          "start": 1,
+          "end": 1,
+          "label": "Lab 4 · Bài 1"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-027",
+      "number": 27,
+      "topicId": "lab-04",
+      "type": "single_choice",
+      "prompt": "Bản tin có node_id và đối tượng sensors chứa temperature, humidity, light_intensity. Khi đã giải mã thành từ điển Python tên data, biểu thức nào lấy đúng độ ẩm?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "data[\"sensors\"][\"humidity\"]"
+        },
+        {
+          "id": "B",
+          "text": "data[\"sensors.humidity\"]"
+        },
+        {
+          "id": "C",
+          "text": "data[\"node_id\"][\"humidity\"]"
+        },
+        {
+          "id": "D",
+          "text": "data[\"humidity\"][\"sensors\"]"
+        }
+      ],
+      "correctChoiceId": "A",
+      "explanation": "humidity là khóa con của sensors. Dấu chấm trong tên khóa không tạo đường dẫn trong từ điển Python.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-04",
+          "unit": "exercise",
+          "start": 2,
+          "end": 2,
+          "label": "Lab 4 · Bài 2"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-028",
+      "number": 28,
+      "topicId": "lab-04",
+      "type": "single_choice",
+      "prompt": "Biến data là một từ điển Python. Cách nào dùng requests để gửi nó dưới dạng JSON và đọc mã trạng thái HTTP?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "r = requests.post(url, headers=data), sau đó đọc r.url làm mã trạng thái"
+        },
+        {
+          "id": "B",
+          "text": "r = requests.get(url, json=data), sau đó đọc r.headers làm mã trạng thái"
+        },
+        {
+          "id": "C",
+          "text": "r = requests.post(url, json=data), sau đó đọc r.status_code"
+        },
+        {
+          "id": "D",
+          "text": "r = requests.post(url, params=data), sau đó đọc r.text làm mã trạng thái"
+        }
+      ],
+      "correctChoiceId": "C",
+      "explanation": "Tham số json yêu cầu thư viện tuần tự hóa dữ liệu. status_code là mã phản hồi, còn text là nội dung phản hồi.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-04",
+          "unit": "exercise",
+          "start": 3,
+          "end": 3,
+          "label": "Lab 4 · Bài 3"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-029",
+      "number": 29,
+      "topicId": "lab-04",
+      "type": "single_choice",
+      "prompt": "Endpoint thử nghiệm yêu cầu khóa trong header X-API-Key. Postman gửi thành công nhưng script chỉ gửi json=data. Cần bổ sung gì vào script?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Đổi tên trường temperature thành X-API-Key trong dữ liệu"
+        },
+        {
+          "id": "B",
+          "text": "Đổi phương thức POST sang GET và giữ nguyên headers"
+        },
+        {
+          "id": "C",
+          "text": "Gửi khóa trong phần nội dung phản hồi của server"
+        },
+        {
+          "id": "D",
+          "text": "Truyền headers chứa X-API-Key theo cấu hình endpoint"
+        }
+      ],
+      "correctChoiceId": "D",
+      "explanation": "Endpoint kiểm tra khóa tại vị trí đã quy định trong header của yêu cầu.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-04",
+          "unit": "exercise",
+          "start": 4,
+          "end": 4,
+          "label": "Lab 4 · Bài 4"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-030",
+      "number": 30,
+      "topicId": "lab-04",
+      "type": "single_choice",
+      "prompt": "Máy chủ thử nghiệm nhận kết nối nhưng quá lâu chưa trả dữ liệu. Lựa chọn nào giúp chương trình tránh chờ vô hạn và ghi được lỗi phù hợp?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Chờ r.status_code bằng 408 mới thoát ở mọi tình huống"
+        },
+        {
+          "id": "B",
+          "text": "In r.text trước khi requests.post trả kết quả"
+        },
+        {
+          "id": "C",
+          "text": "Đặt khoảng nghỉ sau requests.post dài hơn thời gian máy chủ phản hồi"
+        },
+        {
+          "id": "D",
+          "text": "Đặt timeout cho requests.post và bắt ngoại lệ Timeout"
+        }
+      ],
+      "correctChoiceId": "D",
+      "explanation": "Timeout giới hạn thời gian chờ trong thao tác mạng. Khi hết hạn, client có thể nhận ngoại lệ trước khi có phản hồi HTTP.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-04",
+          "unit": "exercise",
+          "start": 5,
+          "end": 5,
+          "label": "Lab 4 · Bài 5"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-031",
+      "number": 31,
+      "topicId": "lab-04",
+      "type": "single_choice",
+      "prompt": "Bộ gửi định kỳ phải tạo nhiệt độ từ 20 đến 40°C và độ ẩm từ 50 đến 90% mỗi 10 s. Nhật ký nào phù hợp để kiểm tra một lượt gửi?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Chỉ ghi URL và bỏ qua số đo đã tạo"
+        },
+        {
+          "id": "B",
+          "text": "Chỉ in chữ “thành công” trước khi gọi POST"
+        },
+        {
+          "id": "C",
+          "text": "Thời điểm gửi, các giá trị đã gửi và kết quả phản hồi HTTP"
+        },
+        {
+          "id": "D",
+          "text": "Chỉ thời điểm khởi động và phiên bản Python"
+        }
+      ],
+      "correctChoiceId": "C",
+      "explanation": "Ba thông tin cho phép kiểm tra chu kỳ, miền giá trị và kết quả của cùng một lần gửi.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-04",
+          "unit": "homework",
+          "start": 1,
+          "end": 1,
+          "label": "Lab 4 · Về nhà 1"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-032",
+      "number": 32,
+      "topicId": "lab-04",
+      "type": "single_choice",
+      "prompt": "Flask trên máy tính chỉ khai báo GET cho /api/sensor. POST tới đúng đường dẫn thường nhận 405. Cần sửa phần nào?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Đổi trường humidity thành temperature"
+        },
+        {
+          "id": "B",
+          "text": "Cho route nhận POST rồi đọc JSON từ request"
+        },
+        {
+          "id": "C",
+          "text": "Đổi độ phân giải của cảm biến trong body"
+        },
+        {
+          "id": "D",
+          "text": "Chèn mã 200 vào header do client gửi lên"
+        }
+      ],
+      "correctChoiceId": "B",
+      "explanation": "Mã 405 báo đường dẫn không chấp nhận phương thức đó. Route phải cho phép POST.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-04",
+          "unit": "homework",
+          "start": 2,
+          "end": 2,
+          "label": "Lab 4 · Về nhà 2"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-033",
+      "number": 33,
+      "topicId": "lab-04",
+      "type": "single_choice",
+      "prompt": "Postman trên máy tính gửi được tới 127.0.0.1:5000. ESP32 thật cùng mạng LAN cần gửi đến Flask trên máy đó. Cấu hình nào phù hợp?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Giữ 127.0.0.1 trên ESP32 vì hai máy dùng cùng Wi-Fi"
+        },
+        {
+          "id": "B",
+          "text": "Dùng 0.0.0.0 làm địa chỉ máy chủ đích trong firmware"
+        },
+        {
+          "id": "C",
+          "text": "Dùng IP LAN của máy tính và cho Flask lắng nghe trên giao diện LAN"
+        },
+        {
+          "id": "D",
+          "text": "Dùng IP của ESP32 làm đích nhận POST"
+        }
+      ],
+      "correctChoiceId": "C",
+      "explanation": "Địa chỉ loopback trên ESP32 trỏ về chính ESP32. Dịch vụ trên máy tính phải tiếp nhận được kết nối từ LAN.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-04",
+          "unit": "homework",
+          "start": 3,
+          "end": 3,
+          "label": "Lab 4 · Về nhà 3"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-034",
+      "number": 34,
+      "topicId": "lab-04",
+      "type": "single_choice",
+      "prompt": "Trong hình, mũi tên “Connection Acknowledgement” đi theo chiều nào và cho biết điều gì ở bước đó?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Server về client, xác nhận đã lưu số đo vào cơ sở dữ liệu"
+        },
+        {
+          "id": "B",
+          "text": "Client tới server, gửi số đo cảm biến đầu tiên"
+        },
+        {
+          "id": "C",
+          "text": "Client tới server, yêu cầu đóng kết nối"
+        },
+        {
+          "id": "D",
+          "text": "Server về client, xác nhận yêu cầu thiết lập kết nối"
+        }
+      ],
+      "image": {
+        "path": "images/lab-04-slide-03.png",
+        "alt": "Trao đổi giữa client và server",
+        "sourceRef": {
+          "sourceId": "lab-04-slides",
+          "unit": "slide",
+          "start": 3,
+          "end": 3,
+          "label": "Lab 4 · Slide 3"
+        }
+      },
+      "correctChoiceId": "D",
+      "explanation": "Mũi tên xác nhận kết nối nằm trước Data Request. Ở bước này chưa có bằng chứng số đo đã được lưu.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-04-slides",
+          "unit": "slide",
+          "start": 3,
+          "end": 3,
+          "label": "Lab 4 · Slide 3"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-035",
+      "number": 35,
+      "topicId": "lab-04",
+      "type": "single_choice",
+      "prompt": "Một gói SenML chứa nhiều phép đo của cùng thiết bị và chung mốc thời gian. Lợi ích của các trường cơ sở như bn và bt là gì?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Tự động xác thực danh tính thiết bị gửi gói"
+        },
+        {
+          "id": "B",
+          "text": "Loại bỏ hoàn toàn nhu cầu lưu thời gian của từng mẫu"
+        },
+        {
+          "id": "C",
+          "text": "Biến mọi số đo thành chuỗi văn bản có cùng độ dài"
+        },
+        {
+          "id": "D",
+          "text": "Chia sẻ phần tên và mốc thời gian chung cho các bản ghi liên quan"
+        }
+      ],
+      "correctChoiceId": "D",
+      "explanation": "Các trường cơ sở giảm phần siêu dữ liệu lặp. Mức tiết kiệm phụ thuộc tập bản ghi. Tham chiếu RFC 8428.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-04-slides",
+          "unit": "slide",
+          "start": 4,
+          "end": 4,
+          "label": "Lab 4 · Slide 4"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-036",
+      "number": 36,
+      "topicId": "lab-04",
+      "type": "single_choice",
+      "prompt": "Máy chủ đã đưa số đo vào hàng đợi để xử lý sau. Mã nào diễn đạt đúng việc đã tiếp nhận nhưng chưa hoàn tất xử lý?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "201 Created"
+        },
+        {
+          "id": "B",
+          "text": "202 Accepted"
+        },
+        {
+          "id": "C",
+          "text": "400 Bad Request"
+        },
+        {
+          "id": "D",
+          "text": "503 Service Unavailable"
+        }
+      ],
+      "correctChoiceId": "B",
+      "explanation": "202 mô tả yêu cầu được nhận để xử lý. 201 biểu thị đã tạo được tài nguyên. Tham chiếu RFC 9110.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-04-slides",
+          "unit": "slide",
+          "start": 5,
+          "end": 5,
+          "label": "Lab 4 · Slide 5"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-037",
+      "number": 37,
+      "topicId": "lab-04",
+      "type": "single_choice",
+      "prompt": "Khi gửi thử, thiết bị lần lượt nhận 400 vì JSON sai và 429 vì gửi quá dày. Hai phản ứng nào phù hợp nhất theo đúng thứ tự?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Giữ nguyên JSON và thử lại ngay liên tục ở cả hai trường hợp"
+        },
+        {
+          "id": "B",
+          "text": "Thay đổi khóa xác thực ở cả hai trường hợp"
+        },
+        {
+          "id": "C",
+          "text": "Sửa JSON rồi gửi lại khi hợp lệ, sau đó giảm nhịp gửi khi gặp 429"
+        },
+        {
+          "id": "D",
+          "text": "Tăng tần suất gửi ở cả hai trường hợp"
+        }
+      ],
+      "correctChoiceId": "C",
+      "explanation": "Lỗi định dạng cần sửa dữ liệu. Giới hạn tần suất cần điều tiết số yêu cầu theo chính sách máy chủ.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-04-slides",
+          "unit": "slide",
+          "start": 5,
+          "end": 5,
+          "label": "Lab 4 · Slide 5"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-038",
+      "number": 38,
+      "topicId": "lab-04",
+      "type": "single_choice",
+      "prompt": "Thiết bị tính HMAC trên bản tin nhưng server kiểm tra một biểu diễn khác của cùng nội dung JSON. Dù dùng đúng khóa, vì sao hai mã có thể khác?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "HMAC tự sắp xếp lại khóa JSON theo mặc định"
+        },
+        {
+          "id": "B",
+          "text": "HMAC được tính trên dãy byte, nên hai bên phải thống nhất dữ liệu đầu vào"
+        },
+        {
+          "id": "C",
+          "text": "HMAC chỉ phụ thuộc vào khóa và bỏ qua nội dung"
+        },
+        {
+          "id": "D",
+          "text": "HMAC yêu cầu gửi khóa bí mật kèm mọi bản tin"
+        }
+      ],
+      "correctChoiceId": "B",
+      "explanation": "Hai bên cần dùng cùng khóa và cùng dãy byte đã quy ước để có thể xác minh mã.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-04-slides",
+          "unit": "slide",
+          "start": 6,
+          "end": 6,
+          "label": "Lab 4 · Slide 6"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-039",
+      "number": 39,
+      "topicId": "lab-04",
+      "type": "single_choice",
+      "prompt": "Một hệ thống muốn từ chối bản tin cũ được gửi lại dù HMAC của nó vẫn hợp lệ. Server cần kiểm tra thêm điều gì?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Kích thước body có bằng bản tin ngay trước hay không"
+        },
+        {
+          "id": "B",
+          "text": "Độ mới của timestamp và việc nonce đã được dùng, với cả hai nằm trong dữ liệu xác thực"
+        },
+        {
+          "id": "C",
+          "text": "Số ký tự trong tên thiết bị"
+        },
+        {
+          "id": "D",
+          "text": "Giá trị Content-Type có phải text/plain hay không"
+        }
+      ],
+      "correctChoiceId": "B",
+      "explanation": "HMAC xác thực nội dung. Kiểm tra thời gian và nonce giúp nhận ra bản tin quá cũ hoặc đã được tiếp nhận.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-04-slides",
+          "unit": "slide",
+          "start": 6,
+          "end": 6,
+          "label": "Lab 4 · Slide 6"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-040",
+      "number": 40,
+      "topicId": "lab-04",
+      "type": "single_choice",
+      "prompt": "Phản hồi HTTP lớn hơn vùng RAM trống của ESP32. Nếu ứng dụng có thể xử lý tuần tự, cách đọc nào giảm mức RAM cần dùng?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Đọc và xử lý từng khối nhỏ rồi tái sử dụng bộ đệm"
+        },
+        {
+          "id": "B",
+          "text": "Sao chép toàn bộ phản hồi sang hai chuỗi để so sánh"
+        },
+        {
+          "id": "C",
+          "text": "Đọc hết phản hồi vào chuỗi rồi mới cắt chuỗi thành khối"
+        },
+        {
+          "id": "D",
+          "text": "Tăng kích thước mỗi yêu cầu mà giữ nguyên cách đọc toàn bộ"
+        }
+      ],
+      "correctChoiceId": "A",
+      "explanation": "Xử lý dạng luồng hạn chế lượng dữ liệu phải giữ trong RAM tại cùng thời điểm.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-04-slides",
+          "unit": "slide",
+          "start": 8,
+          "end": 8,
+          "label": "Lab 4 · Slide 8"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-041",
+      "number": 41,
+      "topicId": "lab-04",
+      "type": "single_choice",
+      "prompt": "Khi đường truyền lên đám mây bị ngắt ở mô hình Storage trong hình, gateway nên xử lý mẫu mới như thế nào?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Xóa hàng đợi cũ rồi gửi duy nhất mẫu mới nhất"
+        },
+        {
+          "id": "B",
+          "text": "Lưu bền vững ở gateway, gửi bù khi có mạng và xác nhận kết quả"
+        },
+        {
+          "id": "C",
+          "text": "Dừng lấy mẫu đến khi đám mây hoạt động trở lại"
+        },
+        {
+          "id": "D",
+          "text": "Đánh dấu đã gửi vì mẫu đã nằm trong RAM"
+        }
+      ],
+      "image": {
+        "path": "images/lab-04-slide-09.png",
+        "alt": "Lưu trữ và chuyển tiếp",
+        "sourceRef": {
+          "sourceId": "lab-04-slides",
+          "unit": "slide",
+          "start": 9,
+          "end": 9,
+          "label": "Lab 4 · Slide 9"
+        }
+      },
+      "correctChoiceId": "B",
+      "explanation": "Store-and-forward tách việc thu thập khỏi việc gửi. Hàng đợi cục bộ như SQLite giữ được các bản ghi đã commit qua lần khởi động lại.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-04-slides",
+          "unit": "slide",
+          "start": 9,
+          "end": 9,
+          "label": "Lab 4 · Slide 9"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-042",
+      "number": 42,
+      "topicId": "lab-04",
+      "type": "single_choice",
+      "prompt": "Một luồng đang gửi các mẫu cũ từ hàng đợi SQLite thì mạng chậm. Cấu trúc nào giúp tác vụ đo vẫn giữ được lịch lấy mẫu?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Xóa mẫu khỏi hàng đợi ngay khi bắt đầu gửi"
+        },
+        {
+          "id": "B",
+          "text": "Cho tác vụ đo chờ toàn bộ thời gian backoff của mạng"
+        },
+        {
+          "id": "C",
+          "text": "Tách tác vụ ghi mẫu vào hàng đợi khỏi tác vụ lấy mẫu đã lưu để gửi"
+        },
+        {
+          "id": "D",
+          "text": "Chỉ bắt đầu lần đo mới sau khi server xác nhận toàn bộ hàng đợi"
+        }
+      ],
+      "correctChoiceId": "C",
+      "explanation": "Store-and-forward cho phép việc thu mẫu và việc truyền mẫu tiến hành theo lịch riêng. SQLite WAL là cơ chế ghi nhật ký được nêu trong slide.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-04-slides",
+          "unit": "slide",
+          "start": 9,
+          "end": 9,
+          "label": "Lab 4 · Slide 9"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-043",
+      "number": 43,
+      "topicId": "lab-04",
+      "type": "single_choice",
+      "prompt": "Nhiều gateway cùng nhận 503. Vì sao thêm jitter vào thời gian chờ tăng dần trước khi thử lại?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Để các gateway phân tán thời điểm gửi lại"
+        },
+        {
+          "id": "B",
+          "text": "Để thay thế hoàn toàn hàng đợi cục bộ"
+        },
+        {
+          "id": "C",
+          "text": "Để mọi gateway gửi lại đúng cùng một thời điểm"
+        },
+        {
+          "id": "D",
+          "text": "Để máy chủ tự chuyển 503 thành 201"
+        }
+      ],
+      "correctChoiceId": "A",
+      "explanation": "Backoff giãn khoảng thử lại, còn jitter làm lệch thời điểm giữa các gateway.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-04-slides",
+          "unit": "slide",
+          "start": 10,
+          "end": 10,
+          "label": "Lab 4 · Slide 10"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-044",
+      "number": 44,
+      "topicId": "lab-04",
+      "type": "single_choice",
+      "prompt": "Server đã ghi mẫu nhưng phản hồi thất lạc, khiến gateway gửi lại cùng POST. Thiết kế nào tránh đếm mẫu hai lần?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Đặt Content-Type là application/json ở cả hai lần"
+        },
+        {
+          "id": "B",
+          "text": "Gắn mã mẫu ổn định và để server nhận diện mã đã xử lý"
+        },
+        {
+          "id": "C",
+          "text": "Tạo mã mẫu mới mỗi lần thử lại"
+        },
+        {
+          "id": "D",
+          "text": "Rút ngắn timeout về mức nhỏ nhất"
+        }
+      ],
+      "correctChoiceId": "B",
+      "explanation": "POST không mặc định lũy đẳng. Mã mẫu ổn định cho phép server nhận diện lần gửi lặp.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-04-slides",
+          "unit": "slide",
+          "start": 3,
+          "end": 3,
+          "label": "Lab 4 · Slide 3"
+        },
+        {
+          "sourceId": "lab-04-slides",
+          "unit": "slide",
+          "start": 10,
+          "end": 10,
+          "label": "Lab 4 · Slide 10"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-045",
+      "number": 45,
+      "topicId": "lab-05",
+      "type": "single_choice",
+      "prompt": "Serial đã in địa chỉ IP của ESP32 nhưng MQTT Explorer chưa thấy số đo. Việc có IP xác nhận được bước nào?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "ESP32 đã có kết nối IP cục bộ"
+        },
+        {
+          "id": "B",
+          "text": "Topic dữ liệu đã có subscriber"
+        },
+        {
+          "id": "C",
+          "text": "Bản tin đầu tiên đã được broker lưu lại"
+        },
+        {
+          "id": "D",
+          "text": "Broker đã chấp nhận phiên MQTT"
+        }
+      ],
+      "correctChoiceId": "A",
+      "explanation": "Kết nối Wi-Fi là điều kiện mạng ban đầu. Cần kiểm tra riêng phiên MQTT và luồng publish.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-05",
+          "unit": "exercise",
+          "start": 1,
+          "end": 1,
+          "label": "Lab 5 · Bài 1"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-046",
+      "number": 46,
+      "topicId": "lab-05",
+      "type": "single_choice",
+      "prompt": "Khi dùng PubSubClient, kết nối TCP nền đã được cấu hình nhưng client.connect() trả về false. Kiểm tra gì trước để thu hẹp nguyên nhân?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Khoảng thời gian cập nhật biểu đồ độ ẩm"
+        },
+        {
+          "id": "B",
+          "text": "Thứ tự đấu chân LED báo nguồn"
+        },
+        {
+          "id": "C",
+          "text": "Giá trị client.state() và cấu hình host, cổng, thông tin kết nối"
+        },
+        {
+          "id": "D",
+          "text": "Hệ số đổi ADC ra lux"
+        }
+      ],
+      "correctChoiceId": "C",
+      "explanation": "Trạng thái MQTT và cấu hình broker liên quan trực tiếp đến bước thiết lập phiên.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-05",
+          "unit": "exercise",
+          "start": 2,
+          "end": 2,
+          "label": "Lab 5 · Bài 2"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-047",
+      "number": 47,
+      "topicId": "lab-05",
+      "type": "single_choice",
+      "prompt": "ESP32 publish lên esp32/sensor/temperature. Muốn thấy đúng bản tin đó, MQTT Explorer cần làm gì?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Kết nối tới cùng broker và subscribe đúng topic đó"
+        },
+        {
+          "id": "B",
+          "text": "Subscribe vào esp32/control/led trên cùng broker"
+        },
+        {
+          "id": "C",
+          "text": "Chỉ mở Serial Monitor của ESP32"
+        },
+        {
+          "id": "D",
+          "text": "Publish một chuỗi nhiệt độ lên chính topic đó"
+        }
+      ],
+      "correctChoiceId": "A",
+      "explanation": "Broker chuyển bản tin tới các client có đăng ký phù hợp. Hai client cần truy cập cùng hệ thống broker.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-05",
+          "unit": "exercise",
+          "start": 3,
+          "end": 3,
+          "label": "Lab 5 · Bài 3"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-048",
+      "number": 48,
+      "topicId": "lab-05",
+      "type": "single_choice",
+      "prompt": "MQTT Explorer gửi “ON” đến esp32/control/led. Với LED mắc tích cực mức cao ở GPIO 2, ESP32 cần xử lý ở đâu?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Trong hàm khởi tạo Wi-Fi, đặt GPIO 2 lên HIGH cố định"
+        },
+        {
+          "id": "B",
+          "text": "Trong callback nhận bản tin của topic điều khiển, đặt GPIO 2 lên HIGH"
+        },
+        {
+          "id": "C",
+          "text": "Trong hàm đọc ADC, đặt GPIO 2 về INPUT"
+        },
+        {
+          "id": "D",
+          "text": "Trong hàm gửi nhiệt độ, ghi “ON” vào bộ đệm Serial"
+        }
+      ],
+      "correctChoiceId": "B",
+      "explanation": "Callback xử lý lệnh vừa đến. Mức HIGH đáp ứng yêu cầu bật của cách mắc đã nêu.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-05",
+          "unit": "exercise",
+          "start": 4,
+          "end": 4,
+          "label": "Lab 5 · Bài 4"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-049",
+      "number": 49,
+      "topicId": "lab-05",
+      "type": "single_choice",
+      "prompt": "ESP32 gửi ADC mỗi 5 s nhưng nhận lệnh rất chậm vì có delay(5000). Thay đổi nào đáp ứng cả hai luồng?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Lên lịch publish bằng millis() và gọi client.loop() thường xuyên"
+        },
+        {
+          "id": "B",
+          "text": "Chỉ subscribe sau khi cảm biến thay đổi"
+        },
+        {
+          "id": "C",
+          "text": "Tăng delay lên 10 s rồi subscribe lại sau mỗi lần chờ"
+        },
+        {
+          "id": "D",
+          "text": "Chỉ gọi client.loop() một lần trong setup()"
+        }
+      ],
+      "correctChoiceId": "A",
+      "explanation": "Tách chu kỳ đo khỏi việc phục vụ kết nối giúp bản tin đến được xử lý kịp thời.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-05",
+          "unit": "exercise",
+          "start": 5,
+          "end": 5,
+          "label": "Lab 5 · Bài 5"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-050",
+      "number": 50,
+      "topicId": "lab-05",
+      "type": "single_choice",
+      "prompt": "Trạm DHT11 phải gửi cả nhiệt độ và độ ẩm lên topic riêng mỗi 10 s. Phép kiểm tra nào xác nhận đủ yêu cầu?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Chỉ xem số đo hiển thị trên LCD"
+        },
+        {
+          "id": "B",
+          "text": "Chỉ gửi lệnh ON đến topic điều khiển"
+        },
+        {
+          "id": "C",
+          "text": "Subscribe topic đó, kiểm tra hai trường JSON và khoảng thời gian giữa các mẫu"
+        },
+        {
+          "id": "D",
+          "text": "Chỉ xác nhận broker chấp nhận kết nối"
+        }
+      ],
+      "correctChoiceId": "C",
+      "explanation": "Subscriber quan sát được cả nội dung thực nhận và nhịp xuất hiện của bản tin.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-05",
+          "unit": "homework",
+          "start": 1,
+          "end": 1,
+          "label": "Lab 5 · Về nhà 1"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-051",
+      "number": 51,
+      "topicId": "lab-05",
+      "type": "single_choice",
+      "prompt": "ESP32 đã khai báo Last Will là “Offline”, sau đó mất nguồn đột ngột. Ai phát thông điệp Will khi phát hiện mất kết nối theo điều kiện MQTT?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Cảm biến DHT11"
+        },
+        {
+          "id": "B",
+          "text": "ESP32 sau khi đã mất nguồn"
+        },
+        {
+          "id": "C",
+          "text": "MQTT Explorer thay mặt ESP32"
+        },
+        {
+          "id": "D",
+          "text": "Broker MQTT"
+        }
+      ],
+      "correctChoiceId": "D",
+      "explanation": "Broker giữ thông tin Will từ lúc thiết lập phiên và phát khi phát hiện kết nối kết thúc bất thường.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-05",
+          "unit": "homework",
+          "start": 2,
+          "end": 2,
+          "label": "Lab 5 · Về nhà 2"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-052",
+      "number": 52,
+      "topicId": "lab-05",
+      "type": "single_choice",
+      "prompt": "Muốn client vừa đăng ký topic trạng thái nhận ngay giá trị “Online” đã gửi trước đó, cờ nào phải được đặt khi publish giá trị này?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Clean Session"
+        },
+        {
+          "id": "B",
+          "text": "DUP"
+        },
+        {
+          "id": "C",
+          "text": "Retain"
+        },
+        {
+          "id": "D",
+          "text": "Keep Alive"
+        }
+      ],
+      "correctChoiceId": "C",
+      "explanation": "Retain yêu cầu broker giữ giá trị retained của topic để chuyển cho subscriber mới.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-05",
+          "unit": "homework",
+          "start": 2,
+          "end": 2,
+          "label": "Lab 5 · Về nhà 2"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-053",
+      "number": 53,
+      "topicId": "lab-05",
+      "type": "single_choice",
+      "prompt": "Cluster yêu cầu tài khoản và TLS ở cổng 8883. Cấu hình nào đáp ứng cả việc xác thực tài khoản lẫn bảo vệ đường truyền?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Dùng TCP thường ở 1883 với mật khẩu đúng"
+        },
+        {
+          "id": "B",
+          "text": "Dùng TCP thường ở 8883 và chỉ truyền tên người dùng"
+        },
+        {
+          "id": "C",
+          "text": "Dùng TLS đúng cổng nhưng bỏ tài khoản vì đã mã hóa"
+        },
+        {
+          "id": "D",
+          "text": "Dùng client TLS xác minh máy chủ, đúng cổng và đúng tài khoản MQTT"
+        }
+      ],
+      "correctChoiceId": "D",
+      "explanation": "TLS bảo vệ kênh. Username và password đáp ứng chính sách đăng nhập của cluster.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-05",
+          "unit": "homework",
+          "start": 3,
+          "end": 3,
+          "label": "Lab 5 · Về nhà 3"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-054",
+      "number": 54,
+      "topicId": "lab-05-bo-sung",
+      "type": "single_choice",
+      "prompt": "Trên gateway Linux đã cài Mosquitto, lệnh nào trong bài dùng để xem dịch vụ broker có đang chạy?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "pip show paho-mqtt"
+        },
+        {
+          "id": "B",
+          "text": "systemctl status node-red"
+        },
+        {
+          "id": "C",
+          "text": "mosquitto_sub -t status"
+        },
+        {
+          "id": "D",
+          "text": "systemctl status mosquitto"
+        }
+      ],
+      "correctChoiceId": "D",
+      "explanation": "systemctl hiển thị trạng thái dịch vụ Mosquitto do hệ điều hành quản lý.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-05-bo-sung",
+          "unit": "exercise",
+          "start": 1,
+          "end": 1,
+          "label": "Lab 5 bổ sung · Bài 1"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-055",
+      "number": 55,
+      "topicId": "lab-05-bo-sung",
+      "type": "single_choice",
+      "prompt": "Hai terminal trên cùng gateway kết nối tới localhost. Cặp thao tác nào kiểm tra được luồng dữ liệu qua broker?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Cả hai terminal chỉ publish gateway/test"
+        },
+        {
+          "id": "B",
+          "text": "Terminal 1 subscribe gateway/test trước, terminal 2 publish vào gateway/test"
+        },
+        {
+          "id": "C",
+          "text": "Cả hai terminal chỉ subscribe gateway/test"
+        },
+        {
+          "id": "D",
+          "text": "Terminal 1 subscribe gateway/data, terminal 2 publish gateway/test"
+        }
+      ],
+      "correctChoiceId": "B",
+      "explanation": "Cần một phía nhận đăng ký đúng topic và một phía gửi. Đăng ký trước giúp quan sát bản tin thử trực tiếp.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-05-bo-sung",
+          "unit": "exercise",
+          "start": 2,
+          "end": 2,
+          "label": "Lab 5 bổ sung · Bài 2"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-056",
+      "number": 56,
+      "topicId": "lab-05-bo-sung",
+      "type": "single_choice",
+      "prompt": "Mosquitto và script Python cùng chạy trên Raspberry Pi. Paho-MQTT đảm nhiệm vai trò nào trong script?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Trình thiết kế giao diện cho Node-RED"
+        },
+        {
+          "id": "B",
+          "text": "Thư viện client để kết nối, gửi và nhận bản tin MQTT"
+        },
+        {
+          "id": "C",
+          "text": "Bộ điều khiển phần cứng để đo RAM"
+        },
+        {
+          "id": "D",
+          "text": "Dịch vụ broker thay cho tiến trình Mosquitto"
+        }
+      ],
+      "correctChoiceId": "B",
+      "explanation": "Script dùng Paho làm MQTT client, trong khi Mosquitto xử lý vai trò broker.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-05-bo-sung",
+          "unit": "exercise",
+          "start": 3,
+          "end": 3,
+          "label": "Lab 5 bổ sung · Bài 3"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-057",
+      "number": 57,
+      "topicId": "lab-05-bo-sung",
+      "type": "single_choice",
+      "prompt": "Muốn hiển thị tải CPU và RAM của gateway mỗi 5 s, luồng xử lý nào khớp với bài?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Dùng Node-RED gửi lệnh reset bộ nhớ sau mỗi 5 s"
+        },
+        {
+          "id": "B",
+          "text": "Đọc bằng psutil, đóng gói JSON, publish lên gateway/system/metrics"
+        },
+        {
+          "id": "C",
+          "text": "Lấy CPU từ DHT11 rồi subscribe gateway/system/metrics"
+        },
+        {
+          "id": "D",
+          "text": "Đọc bằng Paho, ghi trực tiếp thanh ghi CPU của broker"
+        }
+      ],
+      "correctChoiceId": "B",
+      "explanation": "psutil thu thập chỉ số hệ thống. MQTT chuyển các chỉ số đó tới bên giám sát.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-05-bo-sung",
+          "unit": "exercise",
+          "start": 4,
+          "end": 4,
+          "label": "Lab 5 bổ sung · Bài 4"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-058",
+      "number": 58,
+      "topicId": "lab-05-bo-sung",
+      "type": "single_choice",
+      "prompt": "Gateway đăng ký bộ lọc gateway/command/#. Bản tin nào sau đây sẽ đến callback on_message theo bộ lọc này?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "gateway/commands/fan"
+        },
+        {
+          "id": "B",
+          "text": "gateway/status/command"
+        },
+        {
+          "id": "C",
+          "text": "gateway/command/room1/fan"
+        },
+        {
+          "id": "D",
+          "text": "sensor/command/room1"
+        }
+      ],
+      "correctChoiceId": "C",
+      "explanation": "Ký tự # ở cuối khớp các cấp phía sau gateway/command, với tiền tố khớp nguyên từng cấp.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-05-bo-sung",
+          "unit": "exercise",
+          "start": 5,
+          "end": 5,
+          "label": "Lab 5 bổ sung · Bài 5"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-059",
+      "number": 59,
+      "topicId": "lab-05-bo-sung",
+      "type": "single_choice",
+      "prompt": "Gateway đăng ký sensor/+/data. Topic nào khớp?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "sensor/node7/status"
+        },
+        {
+          "id": "B",
+          "text": "sensor/kho/node7/data"
+        },
+        {
+          "id": "C",
+          "text": "sensor/data"
+        },
+        {
+          "id": "D",
+          "text": "sensor/node7/data"
+        }
+      ],
+      "correctChoiceId": "D",
+      "explanation": "Dấu + khớp đúng một cấp giữa sensor và data. Gateway có thể gom các mẫu rồi xuất báo cáo mỗi 10 s.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-05-bo-sung",
+          "unit": "homework",
+          "start": 1,
+          "end": 1,
+          "label": "Lab 5 bổ sung · Về nhà 1"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-060",
+      "number": 60,
+      "topicId": "lab-05-bo-sung",
+      "type": "single_choice",
+      "prompt": "Local broker đã cấu hình tệp mật khẩu và tắt đăng nhập ẩn danh. Cặp kết quả nào xác nhận yêu cầu xác thực hoạt động?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Client có tài khoản hợp lệ kết nối được, client thiếu thông tin bị từ chối"
+        },
+        {
+          "id": "B",
+          "text": "Client ẩn danh đọc được mọi topic còn client hợp lệ bị từ chối kết nối"
+        },
+        {
+          "id": "C",
+          "text": "Hai client đều kết nối được dù bỏ trống mật khẩu"
+        },
+        {
+          "id": "D",
+          "text": "Hai client đều mất kết nối vì broker đã dừng"
+        }
+      ],
+      "correctChoiceId": "A",
+      "explanation": "Cần thử cả trường hợp hợp lệ và trường hợp thiếu thông tin để phân biệt kiểm soát truy cập với lỗi dịch vụ.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-05-bo-sung",
+          "unit": "homework",
+          "start": 2,
+          "end": 2,
+          "label": "Lab 5 bổ sung · Về nhà 2"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-061",
+      "number": 61,
+      "topicId": "lab-05-bo-sung",
+      "type": "single_choice",
+      "prompt": "Dashboard Node-RED chạy ngay trên gateway. Cấu hình nào phân biệt đúng cổng broker trong bài và cổng giao diện Node-RED?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Node mqtt in nối localhost:1883, trình duyệt truy cập dịch vụ Node-RED ở 1880"
+        },
+        {
+          "id": "B",
+          "text": "Cả mqtt in và trình duyệt đều dùng cổng 8883 cho Dashboard"
+        },
+        {
+          "id": "C",
+          "text": "Cả mqtt in và trình duyệt đều dùng cổng 1883 của broker"
+        },
+        {
+          "id": "D",
+          "text": "Node mqtt in nối localhost:1880, trình duyệt vào broker ở 1883"
+        }
+      ],
+      "correctChoiceId": "A",
+      "explanation": "Trong cấu hình bài lab, 1883 phục vụ MQTT và 1880 phục vụ giao diện web của Node-RED.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-05-bo-sung",
+          "unit": "homework",
+          "start": 3,
+          "end": 3,
+          "label": "Lab 5 bổ sung · Về nhà 3"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-062",
+      "number": 62,
+      "topicId": "lab-05-bo-sung",
+      "type": "single_choice",
+      "prompt": "Trong cửa sổ 10 s, gateway đã nhận số đo từ ba node. Đầu ra nào đúng với bài Data Aggregator?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Ba bản tin lệnh riêng gửi xuống gateway/command"
+        },
+        {
+          "id": "B",
+          "text": "Một bản tin retained rỗng trên mỗi topic cảm biến"
+        },
+        {
+          "id": "C",
+          "text": "Một báo cáo JSON tổng hợp lên gateway/aggregated_report"
+        },
+        {
+          "id": "D",
+          "text": "Một bản tin chỉ chứa CPU và RAM của gateway"
+        }
+      ],
+      "correctChoiceId": "C",
+      "explanation": "Gateway thu thập bản tin từ các node con và định kỳ xuất một báo cáo chứa dữ liệu tổng hợp.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-05-bo-sung",
+          "unit": "homework",
+          "start": 1,
+          "end": 1,
+          "label": "Lab 5 bổ sung · Về nhà 1"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-063",
+      "number": 63,
+      "topicId": "lab-06",
+      "type": "single_choice",
+      "prompt": "ESP32 đã gán device_id, temperature, humidity và timestamp vào đối tượng ArduinoJson. Bước nào tạo được chuỗi JSON để in ra Serial?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Gọi serializeJson() với đối tượng và bộ đệm đầu ra"
+        },
+        {
+          "id": "B",
+          "text": "Gọi deserializeJson() trên một chuỗi rỗng"
+        },
+        {
+          "id": "C",
+          "text": "Gọi client.subscribe() với tên của thiết bị"
+        },
+        {
+          "id": "D",
+          "text": "Đọc giá trị trả về từ millis() làm nội dung toàn bộ chuỗi"
+        }
+      ],
+      "correctChoiceId": "A",
+      "explanation": "serializeJson() chuyển cấu trúc dữ liệu trong bộ nhớ thành biểu diễn JSON để hiển thị hoặc gửi.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-06",
+          "unit": "exercise",
+          "start": 1,
+          "end": 1,
+          "label": "Lab 6 · Bài 1"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-064",
+      "number": 64,
+      "topicId": "lab-06",
+      "type": "single_choice",
+      "prompt": "MQTT Explorer nhận dữ liệu tại home/living_room/sensor nhưng nhiệt độ hiện dưới dạng chuỗi. Nếu schema yêu cầu kiểu số, payload nào phù hợp?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "{\"temperature\":\"28.5\"}"
+        },
+        {
+          "id": "B",
+          "text": "{\"temperature\":28.5}"
+        },
+        {
+          "id": "C",
+          "text": "{\"temperature\":\"28.5°C\"}"
+        },
+        {
+          "id": "D",
+          "text": "{\"temperature\":true}"
+        }
+      ],
+      "correctChoiceId": "B",
+      "explanation": "Giá trị 28.5 không có dấu ngoặc kép là số JSON, phù hợp cho tính toán.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-06",
+          "unit": "exercise",
+          "start": 2,
+          "end": 2,
+          "label": "Lab 6 · Bài 2"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-065",
+      "number": 65,
+      "topicId": "lab-06",
+      "type": "single_choice",
+      "prompt": "Callback nhận byte* payload và unsigned int length. Khi chuyển dữ liệu thành nội dung lệnh, nên đọc phạm vi nào?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Toàn bộ bộ đệm đến byte bằng 0 đầu tiên trong bộ nhớ"
+        },
+        {
+          "id": "B",
+          "text": "Một byte cuối vì MQTT chỉ gửi giá trị trạng thái"
+        },
+        {
+          "id": "C",
+          "text": "Đúng số byte bằng chiều dài topic"
+        },
+        {
+          "id": "D",
+          "text": "Đúng length byte bắt đầu tại payload"
+        }
+      ],
+      "correctChoiceId": "D",
+      "explanation": "length xác định số byte của payload nhận được. Payload không nhất thiết có ký tự kết thúc chuỗi C.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-06",
+          "unit": "exercise",
+          "start": 3,
+          "end": 3,
+          "label": "Lab 6 · Bài 3"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-066",
+      "number": 66,
+      "topicId": "lab-06",
+      "type": "single_choice",
+      "prompt": "Lệnh nhận được là {\"device\":\"relay_1\",\"state\":\"OFF\"}. Với relay tích cực mức cao, xử lý nào đúng?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Kiểm tra device, đọc state và đặt chân relay_1 về LOW"
+        },
+        {
+          "id": "B",
+          "text": "Đọc trường temperature rồi so với 0"
+        },
+        {
+          "id": "C",
+          "text": "Chỉ thấy relay_1 trong chuỗi là đặt chân lên HIGH"
+        },
+        {
+          "id": "D",
+          "text": "Đảo trạng thái hiện tại bất kể giá trị state"
+        }
+      ],
+      "correctChoiceId": "A",
+      "explanation": "OFF là yêu cầu đặt trạng thái xác định. Với cách mắc đã nêu, mức LOW làm relay tắt.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-06",
+          "unit": "exercise",
+          "start": 4,
+          "end": 4,
+          "label": "Lab 6 · Bài 4"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-067",
+      "number": 67,
+      "topicId": "lab-06",
+      "type": "single_choice",
+      "prompt": "ESP32 gửi dữ liệu định kỳ lên topic sensor nhưng không nhận được lệnh sau khi nối lại bằng phiên mới. Hành động nào khôi phục đúng chiều nhận?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Chỉ gọi serializeJson() thêm một lần khi nối lại"
+        },
+        {
+          "id": "B",
+          "text": "Đổi mọi bản tin sensor thành bản tin retained"
+        },
+        {
+          "id": "C",
+          "text": "Đăng ký lại topic control sau khi kết nối và tiếp tục phục vụ client.loop()"
+        },
+        {
+          "id": "D",
+          "text": "Tăng chu kỳ đo cảm biến từ 5 s lên 10 s"
+        }
+      ],
+      "correctChoiceId": "C",
+      "explanation": "Phiên mới cần đăng ký luồng điều khiển. client.loop() giúp nhận và xử lý bản tin đến.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-06",
+          "unit": "exercise",
+          "start": 5,
+          "end": 5,
+          "label": "Lab 6 · Bài 5"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-068",
+      "number": 68,
+      "topicId": "lab-06",
+      "type": "single_choice",
+      "prompt": "Trạm đo đã gửi nhiệt độ, độ ẩm và số đọc LDR. Để theo dõi thêm cường độ tín hiệu Wi-Fi như bài yêu cầu, cần bổ sung trường nào?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Tốc độ Baud của cổng Serial"
+        },
+        {
+          "id": "B",
+          "text": "Số byte trong tên topic"
+        },
+        {
+          "id": "C",
+          "text": "Địa chỉ chân ADC của LDR"
+        },
+        {
+          "id": "D",
+          "text": "RSSI của kết nối Wi-Fi"
+        }
+      ],
+      "correctChoiceId": "D",
+      "explanation": "RSSI biểu thị cường độ tín hiệu thu. LDR cung cấp số đo ánh sáng qua ngõ analog.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-06",
+          "unit": "homework",
+          "start": 1,
+          "end": 1,
+          "label": "Lab 6 · Về nhà 1"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-069",
+      "number": 69,
+      "topicId": "lab-06",
+      "type": "single_choice",
+      "prompt": "Bộ điều khiển nhận {\"target\":\"fan\",\"speed\":2}. Đèn phòng khách đang bật. Cách xử lý nào thể hiện đúng việc điều khiển độc lập?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Định tuyến theo target, đặt tốc độ quạt bằng 2 và giữ trạng thái đèn"
+        },
+        {
+          "id": "B",
+          "text": "Tắt cả hai thiết bị trước khi xử lý mọi lệnh"
+        },
+        {
+          "id": "C",
+          "text": "Dùng speed làm trạng thái bật/tắt chung cho cả hai thiết bị"
+        },
+        {
+          "id": "D",
+          "text": "Đảo trạng thái đèn rồi đặt tốc độ quạt bằng 2"
+        }
+      ],
+      "correctChoiceId": "A",
+      "explanation": "Trường target xác định đối tượng chịu tác động. Lệnh của quạt chỉ thay đổi nhánh điều khiển quạt.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-06",
+          "unit": "homework",
+          "start": 2,
+          "end": 2,
+          "label": "Lab 6 · Về nhà 2"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-070",
+      "number": 70,
+      "topicId": "lab-06",
+      "type": "single_choice",
+      "prompt": "App đã gửi lệnh bật đèn lên home/device/cmd. Bằng chứng nào cho thấy firmware đã xử lý xong lệnh theo vòng phản hồi trong bài?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "MQTT Explorer hiển thị tên topic dù chưa có trạng thái"
+        },
+        {
+          "id": "B",
+          "text": "Broker chấp nhận kết nối ban đầu từ App"
+        },
+        {
+          "id": "C",
+          "text": "Sau khi thực thi, ESP32 publish trạng thái ON lên home/device/status"
+        },
+        {
+          "id": "D",
+          "text": "App nhìn thấy chính bản tin lệnh trên topic cmd"
+        }
+      ],
+      "correctChoiceId": "C",
+      "explanation": "Phản hồi do thiết bị gửi sau khi thực thi xác nhận kết quả ở tầng ứng dụng.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-06",
+          "unit": "homework",
+          "start": 3,
+          "end": 3,
+          "label": "Lab 6 · Về nhà 3"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-071",
+      "number": 71,
+      "topicId": "lab-07",
+      "type": "single_choice",
+      "prompt": "Trong mẫu thiết bị “Smart Environment”, vì sao phải định nghĩa các datastream trước khi liên kết widget?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Để tự nối dây cảm biến vào GPIO vật lý"
+        },
+        {
+          "id": "B",
+          "text": "Để đổi mật khẩu Wi-Fi mỗi lần thêm cảm biến"
+        },
+        {
+          "id": "C",
+          "text": "Để tạo một firmware khác nhau cho từng widget"
+        },
+        {
+          "id": "D",
+          "text": "Để xác định kênh và kiểu dữ liệu mà từng widget sẽ đọc hoặc ghi"
+        }
+      ],
+      "correctChoiceId": "D",
+      "explanation": "Datastream là kênh dữ liệu của nền tảng. Thiết bị sử dụng thông tin xác thực tương ứng khi kết nối.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-07",
+          "unit": "exercise",
+          "start": 1,
+          "end": 1,
+          "label": "Lab 7 · Bài 1"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-072",
+      "number": 72,
+      "topicId": "lab-07",
+      "type": "single_choice",
+      "prompt": "Firmware gửi nhiệt độ lên V0 và độ ẩm lên V1. Gauge “Nhiệt độ” lại hiển thị 72 khi độ ẩm là 72%. Cần kiểm tra gì trước?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Độ rộng của widget trên màn hình di động"
+        },
+        {
+          "id": "B",
+          "text": "Datastream gán cho Gauge và đơn vị hiển thị"
+        },
+        {
+          "id": "C",
+          "text": "Màu của đường biểu diễn lịch sử"
+        },
+        {
+          "id": "D",
+          "text": "Tên người nhận email cảnh báo"
+        }
+      ],
+      "correctChoiceId": "B",
+      "explanation": "Widget có thể đang đọc V1. Gauge nhiệt độ cần chọn đúng V0 với đơn vị °C.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-07",
+          "unit": "exercise",
+          "start": 2,
+          "end": 2,
+          "label": "Lab 7 · Bài 2"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-073",
+      "number": 73,
+      "topicId": "lab-07",
+      "type": "single_choice",
+      "prompt": "Người dùng cần biết độ ẩm tăng dần hay đột ngột trong một giờ qua. Widget nào cung cấp thông tin trực tiếp nhất?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Value Display chỉ hiện thời điểm kết nối"
+        },
+        {
+          "id": "B",
+          "text": "Line Chart lấy chuỗi độ ẩm với cửa sổ một giờ"
+        },
+        {
+          "id": "C",
+          "text": "Switch bật/tắt cảm biến ẩm"
+        },
+        {
+          "id": "D",
+          "text": "Gauge chỉ hiện giá trị độ ẩm hiện tại"
+        }
+      ],
+      "correctChoiceId": "B",
+      "explanation": "Xu hướng cần chuỗi số đo theo thời gian và khoảng lịch sử phù hợp.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-07",
+          "unit": "exercise",
+          "start": 3,
+          "end": 3,
+          "label": "Lab 7 · Bài 3"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-074",
+      "number": 74,
+      "topicId": "lab-07",
+      "type": "single_choice",
+      "prompt": "Muốn điều khiển một công tắc ở V3 và chỉnh độ sáng từ 0 đến 100 ở V4, nên dùng cặp widget nào?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Value Display trên V3 và Gauge trên V4"
+        },
+        {
+          "id": "B",
+          "text": "Switch trên V3 và Slider trên V4"
+        },
+        {
+          "id": "C",
+          "text": "Gauge trên V3 và Line Chart trên V4"
+        },
+        {
+          "id": "D",
+          "text": "Slider trên V3 và Event Log trên V4"
+        }
+      ],
+      "correctChoiceId": "B",
+      "explanation": "Switch biểu diễn hai trạng thái. Slider cho phép chọn một giá trị trong khoảng.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-07",
+          "unit": "exercise",
+          "start": 4,
+          "end": 4,
+          "label": "Lab 7 · Bài 4"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-075",
+      "number": 75,
+      "topicId": "lab-07",
+      "type": "single_choice",
+      "prompt": "Dashboard dễ thao tác trên web nhưng nút điều khiển bị khuất trên điện thoại. Thao tác nào kiểm tra đúng yêu cầu của bài?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Chỉ thu nhỏ cửa sổ Serial Monitor trên máy tính"
+        },
+        {
+          "id": "B",
+          "text": "Đổi loại cảm biến nhưng giữ nguyên bố cục"
+        },
+        {
+          "id": "C",
+          "text": "Kiểm tra duy nhất việc firmware đã biên dịch thành công"
+        },
+        {
+          "id": "D",
+          "text": "Mở giao diện di động, chỉnh bố cục và thử thao tác với đúng datastream"
+        }
+      ],
+      "correctChoiceId": "D",
+      "explanation": "Lab yêu cầu kiểm tra cả hai giao diện và bố trí rõ nhóm giám sát, nhóm điều khiển.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-07",
+          "unit": "exercise",
+          "start": 5,
+          "end": 5,
+          "label": "Lab 7 · Bài 5"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-076",
+      "number": 76,
+      "topicId": "lab-07",
+      "type": "single_choice",
+      "prompt": "Trạm môi trường yêu cầu độ trễ hiển thị tối đa 5 s. Với hai đồng hồ đã đồng bộ, mẫu ghi lúc 14:20:10 xuất hiện trên web lúc 14:20:16. Kết luận nào đúng?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Mẫu này trễ 6 s, vượt giới hạn 1 s"
+        },
+        {
+          "id": "B",
+          "text": "Mẫu này trễ 1 s, đạt yêu cầu"
+        },
+        {
+          "id": "C",
+          "text": "Mẫu này trễ 4 s, đạt yêu cầu"
+        },
+        {
+          "id": "D",
+          "text": "Mẫu này trễ 16 s, vượt giới hạn 11 s"
+        }
+      ],
+      "correctChoiceId": "A",
+      "explanation": "Độ trễ quan sát được là 16 − 10 = 6 s. Kết quả của mẫu này vượt giới hạn 5 s.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-07",
+          "unit": "homework",
+          "start": 1,
+          "end": 1,
+          "label": "Lab 7 · Về nhà 1"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-077",
+      "number": 77,
+      "topicId": "lab-07",
+      "type": "single_choice",
+      "prompt": "Quy tắc cảnh báo kích hoạt khi nhiệt độ > 35°C. Tình huống nào kiểm tra được cả thông báo tức thời lẫn lịch sử sự kiện?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Tắt kết nối ứng dụng rồi chỉ nhìn giá trị cuối cùng"
+        },
+        {
+          "id": "B",
+          "text": "Đổi đơn vị hiển thị sang °F rồi quan sát màu nền"
+        },
+        {
+          "id": "C",
+          "text": "Giữ cố định ở 35°C rồi chỉ kiểm tra biểu đồ"
+        },
+        {
+          "id": "D",
+          "text": "Tăng từ 34 lên 36°C, kiểm tra push, Gauge đỏ và Event Log"
+        }
+      ],
+      "correctChoiceId": "D",
+      "explanation": "Mẫu 36°C thỏa điều kiện. Push và màu Gauge thể hiện cảnh báo trực tiếp, Event Log dùng để tra lại.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-07",
+          "unit": "homework",
+          "start": 2,
+          "end": 2,
+          "label": "Lab 7 · Về nhà 2"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-078",
+      "number": 78,
+      "topicId": "lab-07",
+      "type": "single_choice",
+      "prompt": "Tài khoản phụ được cấp quyền chỉ xem. Kết quả kiểm thử nào chứng minh phân quyền hoạt động?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Đọc được số đo và bật/tắt được relay"
+        },
+        {
+          "id": "B",
+          "text": "Đọc được số đo nhưng lệnh điều khiển từ tài khoản đó không được phép thực thi"
+        },
+        {
+          "id": "C",
+          "text": "Nút Switch đổi màu trên giao diện và relay cũng thay đổi"
+        },
+        {
+          "id": "D",
+          "text": "Không đăng nhập được bằng bất kỳ tài khoản nào"
+        }
+      ],
+      "correctChoiceId": "B",
+      "explanation": "Quyền chỉ xem cho phép giám sát và phải hạn chế thao tác điều khiển của tài khoản.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-07",
+          "unit": "homework",
+          "start": 3,
+          "end": 3,
+          "label": "Lab 7 · Về nhà 3"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-079",
+      "number": 79,
+      "topicId": "lab-08",
+      "type": "single_choice",
+      "prompt": "Firmware dùng relayState và temperatureValue. Bảng ánh xạ trong bài cần ghi liên hệ nào?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Mỗi chân GPIO với một địa chỉ IP công cộng riêng"
+        },
+        {
+          "id": "B",
+          "text": "Mỗi biến firmware với Virtual Pin hoặc topic tương ứng trên nền tảng"
+        },
+        {
+          "id": "C",
+          "text": "Mỗi biến firmware với một tên người dùng ngẫu nhiên"
+        },
+        {
+          "id": "D",
+          "text": "Mỗi lần đo nhiệt độ với một broker độc lập"
+        }
+      ],
+      "correctChoiceId": "B",
+      "explanation": "Bảng ánh xạ giúp firmware và Dashboard hiểu cùng một kênh dữ liệu. Các định danh có thể đặt tập trung trong config.h.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-08",
+          "unit": "exercise",
+          "start": 1,
+          "end": 1,
+          "label": "Lab 8 · Bài 1"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-080",
+      "number": 80,
+      "topicId": "lab-08",
+      "type": "single_choice",
+      "prompt": "Đã cấu hình đúng thông tin nền tảng trong setup(). Phần nào còn cần được thực hiện thường xuyên trong vòng lặp chính?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Nạp lại thư viện từ Internet sau mỗi lần đo"
+        },
+        {
+          "id": "B",
+          "text": "Gọi lại setup() cho từng giá trị cảm biến"
+        },
+        {
+          "id": "C",
+          "text": "Phục vụ client mạng trong khi vẫn lập lịch đọc cảm biến"
+        },
+        {
+          "id": "D",
+          "text": "Tạo mới toàn bộ datastream sau mỗi vòng lặp"
+        }
+      ],
+      "correctChoiceId": "C",
+      "explanation": "Xử lý kết nối định kỳ giúp nhận sự kiện mạng mà vẫn duy trì tác vụ phần cứng.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-08",
+          "unit": "exercise",
+          "start": 2,
+          "end": 2,
+          "label": "Lab 8 · Bài 2"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-081",
+      "number": 81,
+      "topicId": "lab-08",
+      "type": "single_choice",
+      "prompt": "Người dùng bấm nút vật lý làm relay chuyển từ OFF sang ON, nhưng App vẫn hiện OFF. Bước nào đang thiếu trong luồng cập nhật?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Đổi tên widget mỗi khi nhấn nút"
+        },
+        {
+          "id": "B",
+          "text": "Gửi trạng thái ON từ thiết bị sau khi thực hiện thay đổi"
+        },
+        {
+          "id": "C",
+          "text": "Xóa lịch sử nhiệt độ của cảm biến"
+        },
+        {
+          "id": "D",
+          "text": "Đợi người dùng nhấn nút ON trên App thêm lần nữa"
+        }
+      ],
+      "correctChoiceId": "B",
+      "explanation": "Thay đổi cục bộ chỉ xuất hiện trên App khi firmware báo lại trạng thái mới qua kênh đã ánh xạ.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-08",
+          "unit": "exercise",
+          "start": 3,
+          "end": 3,
+          "label": "Lab 8 · Bài 3"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-082",
+      "number": 82,
+      "topicId": "lab-08",
+      "type": "single_choice",
+      "prompt": "Sau reset, firmware xác định relay đang OFF, còn App vẫn hiển thị ON từ lần trước. Theo bài đồng bộ trạng thái thiết bị lên App, nên xử lý thế nào khi kết nối thành công?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Đảo relay một lần để tạo sự kiện bất kể trạng thái"
+        },
+        {
+          "id": "B",
+          "text": "Đọc trạng thái hiện tại của thiết bị và gửi OFF lên App"
+        },
+        {
+          "id": "C",
+          "text": "Giữ ON trên App đến khi người dùng bấm nút vật lý"
+        },
+        {
+          "id": "D",
+          "text": "Xóa dữ liệu Wi-Fi rồi yêu cầu cấu hình thiết bị lại"
+        }
+      ],
+      "correctChoiceId": "B",
+      "explanation": "Trong kịch bản này, giá trị cục bộ là nguồn để cập nhật lại giao diện sau khởi động.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-08",
+          "unit": "exercise",
+          "start": 4,
+          "end": 4,
+          "label": "Lab 8 · Bài 4"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-083",
+      "number": 83,
+      "topicId": "lab-08",
+      "type": "single_choice",
+      "prompt": "App gửi lệnh lúc 12:00:00.100 và nhận trạng thái xác nhận lúc 12:00:00.580 theo cùng đồng hồ. Độ trễ toàn vòng là bao nhiêu?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "480 ms"
+        },
+        {
+          "id": "B",
+          "text": "580 ms"
+        },
+        {
+          "id": "C",
+          "text": "680 ms"
+        },
+        {
+          "id": "D",
+          "text": "48 ms"
+        }
+      ],
+      "correctChoiceId": "A",
+      "explanation": "Độ trễ vòng phản hồi được tính từ lúc phát lệnh đến lúc nhận xác nhận, bằng 580 − 100 ms.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-08",
+          "unit": "exercise",
+          "start": 5,
+          "end": 5,
+          "label": "Lab 8 · Bài 5"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-084",
+      "number": 84,
+      "topicId": "lab-08",
+      "type": "single_choice",
+      "prompt": "Hai người lần lượt điều khiển cùng một đèn bằng nút vật lý và bằng App. Cách tổ chức nào giúp hai phía phản ánh cùng trạng thái?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Nút vật lý chỉ sửa GPIO, App chỉ sửa màu của widget"
+        },
+        {
+          "id": "B",
+          "text": "App tự đảo trạng thái mỗi giây để đợi trùng với relay"
+        },
+        {
+          "id": "C",
+          "text": "Cả hai đường vào dùng chung logic cập nhật relay rồi báo trạng thái đã áp dụng"
+        },
+        {
+          "id": "D",
+          "text": "Mỗi nguồn sự kiện duy trì một biến trạng thái riêng và không đối chiếu"
+        }
+      ],
+      "correctChoiceId": "C",
+      "explanation": "Một luồng áp dụng và báo kết quả chung hạn chế sự sai lệch giữa phần cứng và giao diện.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-08",
+          "unit": "homework",
+          "start": 1,
+          "end": 1,
+          "label": "Lab 8 · Về nhà 1"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-085",
+      "number": 85,
+      "topicId": "lab-08",
+      "type": "single_choice",
+      "prompt": "Khi mạng mất, người dùng vẫn thay đổi relay bằng nút vật lý nhiều lần. Ngay sau khi kết nối lại, việc nào đáp ứng yêu cầu tự phục hồi?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Gửi trạng thái cục bộ hiện tại của các biến cần đồng bộ lên nền tảng"
+        },
+        {
+          "id": "B",
+          "text": "Luôn đưa relay về trạng thái trên App trước lúc mất mạng"
+        },
+        {
+          "id": "C",
+          "text": "Gọi delay dài trong lúc chờ người dùng khởi động lại"
+        },
+        {
+          "id": "D",
+          "text": "Chỉ gửi SSID rồi chờ lệnh điều khiển tiếp theo"
+        }
+      ],
+      "correctChoiceId": "A",
+      "explanation": "Bản đồng bộ sau khi nối lại giúp App nhận trạng thái cuối cùng đang có ở thiết bị.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-08",
+          "unit": "homework",
+          "start": 2,
+          "end": 2,
+          "label": "Lab 8 · Về nhà 2"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-086",
+      "number": 86,
+      "topicId": "lab-08",
+      "type": "single_choice",
+      "prompt": "Giá trị nhiệt độ gần nhất đã gửi là 25,0°C. Firmware chỉ gửi khi độ lệch tuyệt đối so với lần gửi cuối > 0,5°C. Với dãy 25,3 → 25,5 → 25,7°C, mẫu nào được gửi đầu tiên?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Không mẫu nào được gửi"
+        },
+        {
+          "id": "B",
+          "text": "25,7°C"
+        },
+        {
+          "id": "C",
+          "text": "25,5°C"
+        },
+        {
+          "id": "D",
+          "text": "25,3°C"
+        }
+      ],
+      "correctChoiceId": "B",
+      "explanation": "Hai độ lệch đầu là 0,3 và 0,5°C. Chỉ 0,7°C vượt ngưỡng so với mốc vẫn là 25,0°C.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-08",
+          "unit": "homework",
+          "start": 3,
+          "end": 3,
+          "label": "Lab 8 · Về nhà 3"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-087",
+      "number": 87,
+      "topicId": "lab-08",
+      "type": "single_choice",
+      "prompt": "Nút cơ tạo nhiều cạnh trong một lần nhấn, còn cảm biến dao động nhẹ quanh số đo cũ. Cặp biện pháp nào xử lý đúng từng nguồn cập nhật thừa?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Tăng tần suất gửi cho cả nút và cảm biến"
+        },
+        {
+          "id": "B",
+          "text": "Chống dội cho nút và áp dụng vùng sai số cho số đo"
+        },
+        {
+          "id": "C",
+          "text": "Ghi mọi thay đổi lên App rồi chỉ ẩn bớt các giá trị trên widget"
+        },
+        {
+          "id": "D",
+          "text": "Dùng vùng sai số nhiệt độ cho nút và đảo relay theo mọi cạnh"
+        }
+      ],
+      "correctChoiceId": "B",
+      "explanation": "Chống dội gom các dao động tiếp điểm thành một lần nhấn. Vùng sai số lọc các thay đổi số đo quá nhỏ.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-08",
+          "unit": "homework",
+          "start": 3,
+          "end": 3,
+          "label": "Lab 8 · Về nhà 3"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-088",
+      "number": 88,
+      "topicId": "lab-09",
+      "type": "single_choice",
+      "prompt": "Rule Chain Smart_Environment_Alert đã tạo nhưng không nhận telemetry. Cần kiểm tra kết nối logic nào trước?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Thiết lập độ sáng của Gauge"
+        },
+        {
+          "id": "B",
+          "text": "Dây nối giữa widget và máy chủ email"
+        },
+        {
+          "id": "C",
+          "text": "Liên kết giữa SMTP và chân ADC"
+        },
+        {
+          "id": "D",
+          "text": "Luồng chuyển bản tin từ Root Rule Chain sang chuỗi mới"
+        }
+      ],
+      "correctChoiceId": "D",
+      "explanation": "Tạo các node mới chưa đủ để đưa dữ liệu vào chuỗi. Root Rule Chain cần định tuyến bản tin tới đó.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-09",
+          "unit": "exercise",
+          "start": 1,
+          "end": 1,
+          "label": "Lab 9 · Bài 1"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-089",
+      "number": 89,
+      "topicId": "lab-09",
+      "type": "single_choice",
+      "prompt": "Filter dùng biểu thức msg.temperature > 35. Hai bản tin 35,0°C và 35,1°C lần lượt đi nhánh nào?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "False rồi False"
+        },
+        {
+          "id": "B",
+          "text": "True rồi False"
+        },
+        {
+          "id": "C",
+          "text": "False rồi True"
+        },
+        {
+          "id": "D",
+          "text": "True rồi True"
+        }
+      ],
+      "correctChoiceId": "C",
+      "explanation": "Dấu lớn hơn loại giá trị đúng bằng 35 khỏi nhánh True.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-09",
+          "unit": "exercise",
+          "start": 2,
+          "end": 2,
+          "label": "Lab 9 · Bài 2"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-090",
+      "number": 90,
+      "topicId": "lab-09",
+      "type": "single_choice",
+      "prompt": "Mục tiêu là tạo cảnh báo HighTemperatureAlert mức Critical khi nhiệt độ vượt ngưỡng. Node nào cần nối vào nhánh True?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Clear Alarm với cùng loại cảnh báo"
+        },
+        {
+          "id": "B",
+          "text": "Send Email mà không tạo Alarm"
+        },
+        {
+          "id": "C",
+          "text": "Create Alarm với loại và mức độ tương ứng"
+        },
+        {
+          "id": "D",
+          "text": "Transformation chỉ đổi °C sang °F"
+        }
+      ],
+      "correctChoiceId": "C",
+      "explanation": "Create Alarm ghi nhận cảnh báo trong hệ thống. Có thể kiểm tra kết quả ở tab Alarms.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-09",
+          "unit": "exercise",
+          "start": 3,
+          "end": 3,
+          "label": "Lab 9 · Bài 3"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-091",
+      "number": 91,
+      "topicId": "lab-09",
+      "type": "single_choice",
+      "prompt": "Email phải nêu tên thiết bị và nhiệt độ vừa gây cảnh báo. Nguồn giá trị nào phù hợp để điền vào mẫu thư trong bài?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Cả hai từ địa chỉ máy chủ SMTP"
+        },
+        {
+          "id": "B",
+          "text": "Tên từ msg.temperature và nhiệt độ từ metadata.deviceName"
+        },
+        {
+          "id": "C",
+          "text": "Tên từ metadata.deviceName và nhiệt độ từ msg.temperature"
+        },
+        {
+          "id": "D",
+          "text": "Cả hai từ mức Critical của Alarm"
+        }
+      ],
+      "correctChoiceId": "C",
+      "explanation": "Metadata mang thông tin ngữ cảnh thiết bị, còn msg mang giá trị telemetry của lần đo.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-09",
+          "unit": "exercise",
+          "start": 4,
+          "end": 4,
+          "label": "Lab 9 · Bài 4"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-092",
+      "number": 92,
+      "topicId": "lab-09",
+      "type": "single_choice",
+      "prompt": "Debug cho thấy bản tin 40°C đã đi nhánh True và Alarm đã được tạo, nhưng người nhận chưa thấy email. Nên kiểm tra tiếp ở đâu?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Thay cảm biến trước khi xem log của node email"
+        },
+        {
+          "id": "B",
+          "text": "Bỏ Create Alarm vì trạng thái Critical đã xuất hiện"
+        },
+        {
+          "id": "C",
+          "text": "Đường nối đến Send Email, cấu hình SMTP và kết quả gửi của node"
+        },
+        {
+          "id": "D",
+          "text": "Đổi dấu > thành < ở Filter ngay lập tức"
+        }
+      ],
+      "correctChoiceId": "C",
+      "explanation": "Bản tin đã vượt qua bộ lọc và bước tạo cảnh báo. Cần lần theo công đoạn gửi thư tiếp theo.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-09",
+          "unit": "exercise",
+          "start": 5,
+          "end": 5,
+          "label": "Lab 9 · Bài 5"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-093",
+      "number": 93,
+      "topicId": "lab-09",
+      "type": "single_choice",
+      "prompt": "Quy tắc phân tầng quy định 30–35°C là Warning và trên 35°C là Critical. Khi lần lượt thử 35°C và 36°C, kết quả nào đúng?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Cả hai đều ghi Critical và gửi email"
+        },
+        {
+          "id": "B",
+          "text": "Cả hai chỉ ghi Warning"
+        },
+        {
+          "id": "C",
+          "text": "35°C chỉ ghi Warning, 36°C ghi Critical và gửi email"
+        },
+        {
+          "id": "D",
+          "text": "35°C xóa Alarm, 36°C ghi Warning"
+        }
+      ],
+      "correctChoiceId": "C",
+      "explanation": "Mốc 35°C vẫn thuộc Warning. Chỉ nhiệt độ lớn hơn 35°C đi nhánh Critical.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-09",
+          "unit": "homework",
+          "start": 1,
+          "end": 1,
+          "label": "Lab 9 · Về nhà 1"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-094",
+      "number": 94,
+      "topicId": "lab-09",
+      "type": "single_choice",
+      "prompt": "Cần chuyển cảnh báo sang nhóm Telegram kèm thời gian và nhiệt độ. Thành phần nào của Rule Chain thực hiện yêu cầu ra dịch vụ ngoài trong bài?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Create Alarm chỉ lưu sự cố nội bộ"
+        },
+        {
+          "id": "B",
+          "text": "Gauge hiển thị nhiệt độ trên Dashboard"
+        },
+        {
+          "id": "C",
+          "text": "Filter chỉ trả về True hoặc False"
+        },
+        {
+          "id": "D",
+          "text": "REST API Call tới Telegram Bot API"
+        }
+      ],
+      "correctChoiceId": "D",
+      "explanation": "Node gọi REST chuyển dữ liệu sự kiện sang API của Telegram để gửi thông báo.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-09",
+          "unit": "homework",
+          "start": 2,
+          "end": 2,
+          "label": "Lab 9 · Về nhà 2"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-095",
+      "number": 95,
+      "topicId": "lab-09",
+      "type": "single_choice",
+      "prompt": "Một Alarm quá nhiệt đang mở. Quy tắc phục hồi chỉ chạy khi nhiệt độ < 28°C. Sau hai mẫu 28,0°C rồi 27,9°C, mẫu nào kích hoạt Clear Alarm?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Mẫu 28,0°C, ngay khi nhiệt độ bằng ngưỡng"
+        },
+        {
+          "id": "B",
+          "text": "Chỉ lần khởi động lại thiết bị mới đóng được Alarm"
+        },
+        {
+          "id": "C",
+          "text": "Mẫu 27,9°C, sau đó có thể gửi thông báo phục hồi"
+        },
+        {
+          "id": "D",
+          "text": "Cả hai mẫu đều tạo thêm một Critical"
+        }
+      ],
+      "correctChoiceId": "C",
+      "explanation": "Điều kiện dùng dấu nhỏ hơn. Mẫu 27,9°C đóng cảnh báo đang mở và cho phép báo hệ thống đã ổn định.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-09",
+          "unit": "homework",
+          "start": 3,
+          "end": 3,
+          "label": "Lab 9 · Về nhà 3"
+        }
+      ]
+    },
+    {
+      "id": "lab-cau-096",
+      "number": 96,
+      "topicId": "lab-09",
+      "type": "single_choice",
+      "prompt": "Một Alarm Critical đang mở sau mốc 38°C. Quy tắc chỉ xóa Alarm khi nhiệt độ < 28°C. Vì sao 29°C chưa thể được coi là đã hoàn thành quy trình phục hồi?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "29°C đã dưới ngưỡng kích hoạt nhưng vẫn chưa thỏa ngưỡng xóa Alarm"
+        },
+        {
+          "id": "B",
+          "text": "29°C vẫn nằm trong vùng Critical trên 35°C"
+        },
+        {
+          "id": "C",
+          "text": "Điều kiện nhỏ hơn 28°C cũng đúng với giá trị 29°C"
+        },
+        {
+          "id": "D",
+          "text": "Quy tắc phục hồi chỉ chạy sau khi gửi lại một Critical"
+        }
+      ],
+      "correctChoiceId": "A",
+      "explanation": "Tạo cảnh báo và xóa cảnh báo dùng hai điều kiện riêng. Rời ngưỡng Critical chưa tự động kích hoạt nhánh Clear Alarm.",
+      "sourceRefs": [
+        {
+          "sourceId": "lab-09",
+          "unit": "homework",
+          "start": 1,
+          "end": 1,
+          "label": "Lab 9 · Về nhà 1"
+        },
+        {
+          "sourceId": "lab-09",
+          "unit": "homework",
+          "start": 3,
+          "end": 3,
+          "label": "Lab 9 · Về nhà 3"
+        }
+      ]
+    }
+  ]
+}

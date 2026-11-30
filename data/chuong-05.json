@@ -46,23 +46,23 @@
       "topicId": "chuong-05-muc-01",
       "type": "single_choice",
       "difficulty": "nhan-biet",
-      "prompt": "Project-Based Learning trong chương 5 được tổ chức quanh hoạt động nào?",
+      "prompt": "Một nhóm học theo Project-Based Learning trong chương 5. Sản phẩm nào thể hiện nhóm đã giải quyết được bài toán IoT?",
       "choices": [
         {
           "id": "A",
-          "text": "Chỉ lắp sẵn một bộ mạch theo mẫu mà không xác định bài toán"
+          "text": "Danh mục chức năng của các loại bo mạch"
         },
         {
           "id": "B",
-          "text": "Giải quyết một bài toán hoặc dự án IoT cụ thể"
+          "text": "Mô hình chạy được theo yêu cầu của bài toán"
         },
         {
           "id": "C",
-          "text": "Chỉ học thuộc danh sách tên bo mạch"
+          "text": "Bảng so sánh giá của các dịch vụ cloud"
         },
         {
           "id": "D",
-          "text": "Chỉ so sánh giao thức bằng bảng lý thuyết"
+          "text": "Bản tóm tắt các giao thức truyền dữ liệu"
         }
       ],
       "correctChoiceId": "B",
@@ -154,23 +154,23 @@
       "topicId": "chuong-05-muc-01",
       "type": "single_choice",
       "difficulty": "thong-hieu",
-      "prompt": "Điểm khác biệt giữa thiết kế kiến trúc tổng quan và thiết kế chi tiết là gì?",
+      "prompt": "Ở giai đoạn thiết kế dự án, tài liệu nào mô tả kiến trúc tổng quan?",
       "choices": [
         {
           "id": "A",
-          "text": "Kiến trúc tổng quan lập trình giao diện, thiết kế chi tiết chỉ vẽ cảm biến"
+          "text": "Bảng ánh xạ từng chân GPIO trên một nút"
         },
         {
           "id": "B",
-          "text": "Cả hai chỉ thực hiện sau khi đã nộp báo cáo"
+          "text": "Danh sách kiểu dữ liệu của từng trường tin"
         },
         {
           "id": "C",
-          "text": "Kiến trúc tổng quan chỉ chọn hình thức báo cáo, thiết kế chi tiết chỉ chọn tên nhóm"
+          "text": "Lưu đồ xử lý một lần nhấn nút"
         },
         {
           "id": "D",
-          "text": "Kiến trúc tổng quan xác định khối và luồng dữ liệu, thiết kế chi tiết xác định giao tiếp và cách từng khối hoạt động"
+          "text": "Sơ đồ các khối và luồng dữ liệu giữa chúng"
         }
       ],
       "correctChoiceId": "D",
@@ -194,19 +194,19 @@
       "choices": [
         {
           "id": "A",
-          "text": "Tạo mọi topic trước rồi mới hỏi hệ thống phải làm gì"
+          "text": "Chọn khoảng lấy mẫu theo dung lượng RAM hiện có"
         },
         {
           "id": "B",
-          "text": "Mua tất cả cảm biến có thể nối với ESP32"
+          "text": "Đặt mua cảm biến theo số chân còn trống"
         },
         {
           "id": "C",
-          "text": "Xác định bài toán, biến cần đo và hành động hệ thống phải hỗ trợ"
+          "text": "Xác định đại lượng cần đo và quyết định cần hỗ trợ"
         },
         {
           "id": "D",
-          "text": "Chọn màu dashboard rồi bỏ qua yêu cầu đo"
+          "text": "Tạo tài khoản cloud theo dung lượng miễn phí"
         }
       ],
       "correctChoiceId": "C",
@@ -226,27 +226,27 @@
       "topicId": "chuong-05-muc-01",
       "type": "single_choice",
       "difficulty": "thong-hieu",
-      "prompt": "Công việc nào đúng với giai đoạn xây dựng hệ thống sau khi có thiết kế?",
+      "prompt": "Đã phê duyệt thiết kế cho một trạm đo. Mốc nào chứng tỏ nhóm đã tích hợp được đường truyền từ đầu đo tới giao diện?",
       "choices": [
         {
           "id": "A",
-          "text": "Lập lại nhóm để thay toàn bộ yêu cầu đã xác định"
+          "text": "Bản vẽ đã ghi đủ tên cổng và địa chỉ của trạm"
         },
         {
           "id": "B",
-          "text": "Lập trình và tích hợp các thành phần, vận dụng dịch vụ và công nghệ IoT đã chọn"
+          "text": "Mẫu từ đầu đo thật xuất hiện đúng trên giao diện"
         },
         {
           "id": "C",
-          "text": "Chỉ liệt kê tên dự án và tên thành viên"
+          "text": "Giao diện hiển thị đúng dữ liệu nhập bằng tay"
         },
         {
           "id": "D",
-          "text": "Chỉ quyết định cỡ chữ của báo cáo"
+          "text": "Bo đã đọc được số đo qua Serial tại bàn thử"
         }
       ],
       "correctChoiceId": "B",
-      "explanation": "Giai đoạn xây dựng biến thiết kế thành hệ thống chạy được.",
+      "explanation": "Thấy mẫu thật trên giao diện chứng tỏ dữ liệu đã đi qua đầu đo, đường truyền và khâu hiển thị. Các mốc khác chỉ kiểm tra từng phần.",
       "sourceRefs": [
         {
           "sourceId": "chuong-05",
@@ -266,19 +266,19 @@
       "choices": [
         {
           "id": "A",
-          "text": "Nguồn điện lưới với cửa thanh toán RFID"
+          "text": "Trình duyệt và màn hình của người trực"
         },
         {
           "id": "B",
-          "text": "Chỉ dashboard với máy in báo cáo"
+          "text": "Đầu đo analog và bộ ADC trên cùng nút"
         },
         {
           "id": "C",
-          "text": "Thiết bị đo và điều khiển tại hiện trường với dịch vụ nền tảng"
+          "text": "Thiết bị hiện trường và dịch vụ nền tảng"
         },
         {
           "id": "D",
-          "text": "Chỉ tấm quang điện với bóng đèn trong nhà"
+          "text": "Cơ sở dữ liệu và tệp sao lưu của máy chủ"
         }
       ],
       "correctChoiceId": "C",
@@ -302,19 +302,19 @@
       "choices": [
         {
           "id": "A",
-          "text": "Dashboard nối dây công suất trực tiếp tới quạt ở mọi điểm"
+          "text": "Bộ điều khiển → gateway → nền tảng → giao diện"
         },
         {
           "id": "B",
-          "text": "Cảm biến tự thay dashboard và luôn chạy quạt liên tục"
+          "text": "Gateway → bộ điều khiển → giao diện → nền tảng"
         },
         {
           "id": "C",
-          "text": "Giao diện gửi yêu cầu qua nền tảng và gateway tới thiết bị điều khiển thông gió"
+          "text": "Giao diện → nền tảng → gateway → bộ điều khiển"
         },
         {
           "id": "D",
-          "text": "Gateway đợi dữ liệu từ máy in rồi gửi lệnh cho trình duyệt"
+          "text": "Nền tảng → giao diện → bộ điều khiển → gateway"
         }
       ],
       "correctChoiceId": "C",
@@ -352,15 +352,15 @@
         },
         {
           "id": "B",
-          "text": "ESP32, đầu đo pH, MySQL, MQTT"
+          "text": "Bơm, đèn, quạt, đầu đo pH"
         },
         {
           "id": "C",
-          "text": "Đầu đo EC, đầu đo pH, cảm biến nhiệt độ, cảm biến độ ẩm"
+          "text": "Bơm, đầu đo EC, quạt, bộ gia nhiệt"
         },
         {
           "id": "D",
-          "text": "Broker, MySQL, dashboard, giao diện web"
+          "text": "Đầu đo pH, đèn, quạt, bộ gia nhiệt"
         }
       ],
       "correctChoiceId": "A",
@@ -380,27 +380,27 @@
       "topicId": "chuong-05-muc-02",
       "type": "single_choice",
       "difficulty": "thong-hieu",
-      "prompt": "Máy chủ trong thiết kế thủy canh tổ chức các dịch vụ MQTT nào?",
+      "prompt": "Thiết bị thủy canh vẫn báo đang hoạt động và nhận lệnh bơm, nhưng dashboard không có mẫu mới. Dịch vụ MQTT nào phụ trách tiếp nhận số đo?",
       "choices": [
         {
           "id": "A",
-          "text": "Xác thực, thu số đo, điều khiển, theo dõi keep_alive"
+          "text": "Collect"
         },
         {
           "id": "B",
-          "text": "Cấp nguồn USB, điều chế PWM, canh chỉnh anten, đổi IP"
+          "text": "Control"
         },
         {
           "id": "C",
-          "text": "Nhận diện thẻ, quét QR, mở khóa, thanh toán"
+          "text": "Authentication"
         },
         {
           "id": "D",
-          "text": "Thu hình ảnh, nén video, ghi NVR, chia VLAN"
+          "text": "Keep_alive"
         }
       ],
       "correctChoiceId": "A",
-      "explanation": "Sơ đồ phân tách bốn nhóm dịch vụ và topic theo nhiệm vụ.",
+      "explanation": "Dịch vụ collect nhận số đo. Authentication xử lý xác thực, control chuyển lệnh và keep_alive theo dõi thiết bị còn hoạt động.",
       "sourceRefs": [
         {
           "sourceId": "chuong-05",
@@ -420,19 +420,19 @@
       "choices": [
         {
           "id": "A",
-          "text": "Thiết bị gửi tất cả số đo vào control topic trước khi nhận kết quả xác thực"
+          "text": "Publish số đo → gửi xác thực → nhận PASS"
         },
         {
           "id": "B",
-          "text": "Trình duyệt tự lấy tín hiệu analog từ ESP32 mà không dùng broker"
+          "text": "Nhận PASS → gửi xác thực → publish số đo"
         },
         {
           "id": "C",
-          "text": "Server gửi số đo cho ESP32 rồi thiết bị thay MySQL xử lý kết quả xác thực"
+          "text": "Gửi xác thực → publish số đo → chờ PASS"
         },
         {
           "id": "D",
-          "text": "Thiết bị gửi yêu cầu xác thực và nhận kết quả, sau đó publish số đo tới luồng collect để server tiếp nhận"
+          "text": "Xác thực → nhận PASS → publish số đo"
         }
       ],
       "correctChoiceId": "D",
@@ -452,27 +452,27 @@
       "topicId": "chuong-05-muc-02",
       "type": "single_choice",
       "difficulty": "van-dung",
-      "prompt": "Nhóm muốn hiện đồ thị, truy vấn lịch sử và bật bơm từ web. Bộ phận nào phụ trách ba chức năng giao diện đó?",
+      "prompt": "Người dùng muốn xem đường biểu diễn độ pH của tuần trước trên web. Thành phần nào cung cấp các mẫu cũ cho ứng dụng?",
       "choices": [
         {
           "id": "A",
-          "text": "Module pH truy vấn lịch sử và tạo trang HTML"
+          "text": "Hàng đợi lệnh bật bơm"
         },
         {
           "id": "B",
-          "text": "Firmware đọc cảm biến thay toàn bộ giao diện"
+          "text": "Dịch vụ kiểm tra keep_alive"
         },
         {
           "id": "C",
-          "text": "Web server app, dùng cơ sở dữ liệu cho lịch sử và dịch vụ điều khiển cho lệnh"
+          "text": "Cơ sở dữ liệu lịch sử"
         },
         {
           "id": "D",
-          "text": "MySQL ghi thẳng mức logic vào bơm"
+          "text": "Relay điều khiển châm dung dịch"
         }
       ],
       "correctChoiceId": "C",
-      "explanation": "Web app đảm nhiệm biểu diễn, quản lý dữ liệu và GUI điều khiển.",
+      "explanation": "Web server truy vấn cơ sở dữ liệu để dựng đồ thị theo thời gian. Lệnh bật bơm đi qua dịch vụ điều khiển riêng.",
       "sourceRefs": [
         {
           "sourceId": "chuong-05",
@@ -488,27 +488,27 @@
       "topicId": "chuong-05-muc-02",
       "type": "single_choice",
       "difficulty": "thong-hieu",
-      "prompt": "Điện thoại điều khiển rèm, đèn, bộ điều nhiệt và cửa garage theo sơ đồ thuộc dự án nào?",
+      "prompt": "Trong dự án nhà thông minh, người dùng đóng cửa garage từ điện thoại. Dữ liệu nào cho biết cửa đã đến vị trí đóng thực tế?",
       "choices": [
         {
           "id": "A",
-          "text": "P2. Smart Home"
+          "text": "Trạng thái từ cảm biến vị trí cửa"
         },
         {
           "id": "B",
-          "text": "P1. Smart Agriculture"
+          "text": "Thông báo điện thoại đã gửi lệnh"
         },
         {
           "id": "C",
-          "text": "P5. Smart Transportation"
+          "text": "Dấu thời gian người dùng chạm nút"
         },
         {
           "id": "D",
-          "text": "P3. Smart Water Supply Monitoring"
+          "text": "Trạng thái kết nối mạng của bộ điều khiển"
         }
       ],
       "correctChoiceId": "A",
-      "explanation": "Smart Home kết nối thiết bị gia dụng, an ninh và môi trường trong nhà.",
+      "explanation": "Lệnh đóng thể hiện yêu cầu. Phản hồi vị trí mới cho biết cửa đã đến trạng thái mong muốn.",
       "sourceRefs": [
         {
           "sourceId": "chuong-05",
@@ -632,27 +632,27 @@
       "topicId": "chuong-05-muc-03",
       "type": "single_choice",
       "difficulty": "van-dung",
-      "prompt": "Hệ thống cấp nước cần tổng hợp số liệu tiêu thụ và cảnh báo khi dòng nước bất thường. Kiến trúc nào phù hợp với ví dụ?",
+      "prompt": "Đơn vị cấp nước cần phát hiện lưu lượng bất thường tại từng nhánh. Phương án nào cung cấp dữ liệu trực tiếp nhất?",
       "choices": [
         {
           "id": "A",
-          "text": "Camera và bộ mã hóa video là hai nguồn duy nhất để đo lưu lượng"
+          "text": "Đọc công tơ tổng ở đầu mạng mỗi giờ"
         },
         {
           "id": "B",
-          "text": "Đồng hồ nước hoặc lưu lượng kế nối gateway, nền tảng xử lý và dashboard"
+          "text": "Đặt lưu lượng kế có định danh ở từng nhánh"
         },
         {
           "id": "C",
-          "text": "Nút bấm GPIO đóng mọi van mỗi khi có bản ghi mới"
+          "text": "Ghi lịch đóng mở van ở từng nhánh"
         },
         {
           "id": "D",
-          "text": "Cảm biến pH gửi dữ liệu tới trình duyệt mà bỏ khâu xử lý"
+          "text": "Ghi thời gian hoạt động của bơm đầu nguồn"
         }
       ],
       "correctChoiceId": "B",
-      "explanation": "Hình nêu đồng hồ nước, lưu lượng kế, gateway và nền tảng cho trình bày, phân tích hoặc cảnh báo.",
+      "explanation": "Lưu lượng kế tại mỗi nhánh đo trực tiếp đại lượng cần theo dõi. Mã nhánh cho phép gateway và nền tảng gắn cảnh báo đúng vị trí.",
       "sourceRefs": [
         {
           "sourceId": "chuong-05",
@@ -668,27 +668,27 @@
       "topicId": "chuong-05-muc-03",
       "type": "single_choice",
       "difficulty": "thong-hieu",
-      "prompt": "Sơ đồ smart grid trải qua những khâu nào của hệ thống điện?",
+      "prompt": "Theo sơ đồ smart grid, điện đi qua các khâu nào từ nhà máy đến hộ dùng?",
       "choices": [
         {
           "id": "A",
-          "text": "Chỉ phát điện, không có liên kết đến phụ tải"
+          "text": "Phát → phân phối → truyền tải → tiêu thụ"
         },
         {
           "id": "B",
-          "text": "Phát điện, truyền tải, phân phối và các đối tượng tiêu thụ"
+          "text": "Phát → truyền tải → phân phối → tiêu thụ"
         },
         {
           "id": "C",
-          "text": "Cấp nước, đo pH, bơm và xử lý rác"
+          "text": "Phân phối → phát → truyền tải → tiêu thụ"
         },
         {
           "id": "D",
-          "text": "Chỉ đèn trong nhà và bảng điều khiển cá nhân"
+          "text": "Truyền tải → phát → phân phối → tiêu thụ"
         }
       ],
       "correctChoiceId": "B",
-      "explanation": "Hạ tầng IoT có thể phủ nhiều phần của lưới điện và hỗ trợ trao đổi dữ liệu xuyên suốt.",
+      "explanation": "Theo chiều cấp điện, nguồn phát đưa điện lên lưới truyền tải rồi tới mạng phân phối và hộ tiêu thụ. Các điểm đo có thể xuất hiện ở nhiều khâu.",
       "sourceRefs": [
         {
           "sourceId": "chuong-05",
@@ -708,7 +708,7 @@
       "choices": [
         {
           "id": "A",
-          "text": "Tấm pin mặt trời"
+          "text": "Công tơ tại một hộ tiêu thụ"
         },
         {
           "id": "B",
@@ -716,11 +716,11 @@
         },
         {
           "id": "C",
-          "text": "Công tắc từng ngôi nhà"
+          "text": "Đầu đo ở một nhà máy phát điện"
         },
         {
           "id": "D",
-          "text": "Một tua-bin gió riêng lẻ"
+          "text": "Bộ điều khiển cục bộ của một tua-bin"
         }
       ],
       "correctChoiceId": "B",
@@ -750,23 +750,23 @@
       "topicId": "chuong-05-muc-03",
       "type": "single_choice",
       "difficulty": "thong-hieu",
-      "prompt": "Trong hình tích hợp tại cấp phân phối, AMI và DMS lần lượt gắn với chức năng nào?",
+      "prompt": "Trong hình về lưới điện, phần nào phụ trách hạ tầng đo đếm và phần nào quản lý mạng phân phối?",
       "choices": [
         {
           "id": "A",
-          "text": "Hạ tầng đo đếm tiên tiến và hệ thống quản lý phân phối"
+          "text": "AMI rồi DMS"
         },
         {
           "id": "B",
-          "text": "Cảm biến mưa và hệ thống đỗ xe"
+          "text": "DMS rồi AMI"
         },
         {
           "id": "C",
-          "text": "Mã hóa video và máy chủ tệp"
+          "text": "AMI rồi NVR"
         },
         {
           "id": "D",
-          "text": "Báo động cháy và đo độ pH"
+          "text": "NVR rồi DMS"
         }
       ],
       "correctChoiceId": "A",
@@ -786,27 +786,27 @@
       "topicId": "chuong-05-muc-03",
       "type": "single_choice",
       "difficulty": "van-dung",
-      "prompt": "Đơn vị vận tải cần quan sát phương tiện và tình trạng vận hành từ xa. Nhóm thành phần nào xuất hiện trong mô hình Smart Transportation?",
+      "prompt": "Đội xe cần số liệu chẩn đoán vận hành từ chính xe. Đầu vào nào trong mô hình vận tải cung cấp dữ liệu này trực tiếp?",
       "choices": [
         {
           "id": "A",
-          "text": "Thẻ phòng, rèm, đèn ngủ và bộ điều nhiệt gia đình"
+          "text": "Camera quan sát nhà xe"
         },
         {
           "id": "B",
-          "text": "Lưu lượng kế nước, nhà máy điện và ổ cắm gia dụng"
+          "text": "Máy định vị tại cổng bến"
         },
         {
           "id": "C",
-          "text": "Cảm biến hoặc thiết bị OBD, camera, gateway, nền tảng và dashboard"
+          "text": "Giao diện OBD của xe"
         },
         {
           "id": "D",
-          "text": "Đầu đo pH, bơm, quạt, van tưới và thư viện PWM"
+          "text": "Lịch phân công xe trong ngày"
         }
       ],
       "correctChoiceId": "C",
-      "explanation": "Slide có thiết bị hiện trường, IoT gateway, dịch vụ cloud và báo cáo hoặc điều khiển từ xa.",
+      "explanation": "OBD cung cấp dữ liệu chẩn đoán từ xe. Gateway có thể chuyển dữ liệu cùng thông tin từ camera lên nền tảng theo dõi.",
       "sourceRefs": [
         {
           "sourceId": "chuong-05",
@@ -822,27 +822,27 @@
       "topicId": "chuong-05-muc-03",
       "type": "single_choice",
       "difficulty": "nhan-biet",
-      "prompt": "Nhóm đại lượng nào thuộc các số đo ô nhiễm trong trạm đo chất lượng không khí ở slide?",
+      "prompt": "Trạm chất lượng không khí cần báo cáo bụi mịn. Kênh nào trong danh sách đại lượng ở slide phải có dữ liệu?",
       "choices": [
         {
           "id": "A",
-          "text": "pH, EC, TDS, mức nước và góc quay"
+          "text": "NO₂"
         },
         {
           "id": "B",
-          "text": "NO₂, CO₂, CO, SO₂, O₃, NH₃ và PM2.5"
+          "text": "PM2.5"
         },
         {
           "id": "C",
-          "text": "Điện áp USB, tốc độ COM và duty cycle"
+          "text": "SO₂"
         },
         {
           "id": "D",
-          "text": "Nguồn điện, bộ nhớ, vị trí cổng mạng và kích thước JSON"
+          "text": "O₃"
         }
       ],
       "correctChoiceId": "B",
-      "explanation": "Sơ đồ liệt kê sáu loại khí và bụi mịn PM2.5.",
+      "explanation": "PM2.5 là kênh bụi mịn. Trạm trong slide còn theo dõi các khí NO₂, CO₂, CO, SO₂, O₃ và NH₃.",
       "sourceRefs": [
         {
           "sourceId": "chuong-05",
@@ -858,23 +858,23 @@
       "topicId": "chuong-05-muc-03",
       "type": "single_choice",
       "difficulty": "thong-hieu",
-      "prompt": "Quan sát hình trạm đo không khí. Chọn cách ghép đúng giữa GPS, mô-đun GSM 4G/Wi-Fi và server.",
+      "prompt": "Quan sát hình trạm đo. Đầu đo vẫn đo được, GPS vẫn cho tọa độ, nhưng đường GSM 4G/Wi-Fi mất kết nối. Chức năng nào bị ảnh hưởng trực tiếp?",
       "choices": [
         {
           "id": "A",
-          "text": "GPS đo PM2.5, mô-đun mạng định lượng khí, server cấp nguồn cho GPS"
+          "text": "Lấy tọa độ cục bộ từ GPS"
         },
         {
           "id": "B",
-          "text": "GPS làm cơ sở dữ liệu, mô-đun mạng vẽ đồ thị, server trực tiếp đo khí"
+          "text": "Đọc giá trị tại cảm biến khí"
         },
         {
           "id": "C",
-          "text": "GPS cung cấp vị trí, mô-đun truyền dữ liệu, server lưu và cung cấp dịch vụ web"
+          "text": "Gửi mẫu từ trạm tới server"
         },
         {
           "id": "D",
-          "text": "GPS xuất cảnh báo bằng còi, mô-đun mạng điều khiển PWM, server chạy trên từng đầu đo"
+          "text": "Lấy lại dữ liệu cũ đã có trên server"
         }
       ],
       "correctChoiceId": "C",
@@ -904,23 +904,23 @@
       "topicId": "chuong-05-muc-03",
       "type": "single_choice",
       "difficulty": "van-dung",
-      "prompt": "Hệ thống không khí đã ghi dữ liệu nhưng chỉ hiển thị bảng thô. Cần bổ sung gì để thực hiện các mục tiêu khác trong sơ đồ?",
+      "prompt": "Trạm không khí đã lưu đúng giá trị, nhưng người trực không được báo khi nồng độ vượt mức cho phép. Khâu nào cần bổ sung?",
       "choices": [
         {
           "id": "A",
-          "text": "Giám sát và cảnh báo môi trường, đồng thời bổ sung phân tích dữ liệu khi cần"
+          "text": "So ngưỡng rồi phát cảnh báo"
         },
         {
           "id": "B",
-          "text": "Chuyển mỗi bản ghi thành lệnh bật bơm"
+          "text": "Tăng thời gian lưu mẫu thô"
         },
         {
           "id": "C",
-          "text": "Bỏ trạm đo và dùng mỗi GPS để phát hiện khí"
+          "text": "Thêm tọa độ vào tên của trạm"
         },
         {
           "id": "D",
-          "text": "Chỉ tăng số cổng USB mà không xử lý dữ liệu"
+          "text": "Giảm số chữ số sau dấu phẩy"
         }
       ],
       "correctChoiceId": "A",
@@ -940,27 +940,27 @@
       "topicId": "chuong-05-muc-03",
       "type": "single_choice",
       "difficulty": "thong-hieu",
-      "prompt": "Cặp đề tài nào ghép đúng với yêu cầu ứng dụng?",
+      "prompt": "Bãi xe cần báo số chỗ còn trống theo thời gian thực. Đầu vào nào cho phép suy ra số chỗ trống nếu đã biết tổng số chỗ?",
       "choices": [
         {
           "id": "A",
-          "text": "Thu gom rác theo mức đầy → Smart Garbage Monitoring. Xác định chỗ trống → Smart Parking"
+          "text": "Trạng thái có xe của từng vị trí"
         },
         {
           "id": "B",
-          "text": "Thu gom rác theo mức đầy → Smart Grid. Xác định chỗ trống → Smart Agriculture"
+          "text": "Số lượt xe đã vào trong ngày"
         },
         {
           "id": "C",
-          "text": "Thu gom rác theo mức đầy → Smart Home. Xác định chỗ trống → Smart Water Supply"
+          "text": "Tổng số vé tháng còn hiệu lực"
         },
         {
           "id": "D",
-          "text": "Thu gom rác theo mức đầy → Smart Parking. Xác định chỗ trống → Smart Health Monitoring"
+          "text": "Thời gian đỗ trung bình hôm trước"
         }
       ],
       "correctChoiceId": "A",
-      "explanation": "Hai dự án lần lượt hỗ trợ quản lý thùng rác và giám sát chỗ đỗ xe.",
+      "explanation": "Đếm những vị trí chưa có xe cho kết quả tại thời điểm cần hiển thị.",
       "sourceRefs": [
         {
           "sourceId": "chuong-05",
@@ -976,27 +976,27 @@
       "topicId": "chuong-05-muc-03",
       "type": "single_choice",
       "difficulty": "thong-hieu",
-      "prompt": "Hai nhu cầu theo dõi dấu hiệu sức khỏe và sử dụng robot trong kho khớp với hai đề tài nào?",
+      "prompt": "Kho muốn dùng robot đưa kiện hàng tới đúng giá. Đại lượng nào hệ thống phải theo dõi để điều phối chuyển động của từng robot?",
       "choices": [
         {
           "id": "A",
-          "text": "Smart Home và Smart Parking"
+          "text": "Tổng số kiện đã nhận trong ca"
         },
         {
           "id": "B",
-          "text": "Smart Air Monitoring và Smart Utilities"
+          "text": "Đơn giá lưu kho của từng kiện"
         },
         {
           "id": "C",
-          "text": "Smart Transportation và Smart Water Supply Monitoring"
+          "text": "Số nhân viên có mặt trong ca"
         },
         {
           "id": "D",
-          "text": "Smart Health Monitoring và Smart Robotic Warehouse"
+          "text": "Vị trí từng robot trong kho"
         }
       ],
       "correctChoiceId": "D",
-      "explanation": "Slide liệt kê cả giám sát sức khỏe và nhà kho thông minh có robot.",
+      "explanation": "Vị trí robot giúp điều phối đường đi và thực hiện nhiệm vụ vận chuyển trong Smart Robotic Warehouse.",
       "sourceRefs": [
         {
           "sourceId": "chuong-05",
@@ -1012,23 +1012,23 @@
       "topicId": "chuong-05-muc-03",
       "type": "single_choice",
       "difficulty": "thong-hieu",
-      "prompt": "Nếu ý tưởng IoT khác các đề tài liệt kê, slide cho phép cách nào?",
+      "prompt": "Nhóm muốn đề xuất đề tài IoT riêng theo quy định ở slide. Nội dung nào cần xác định trước để có cơ sở thiết kế?",
       "choices": [
         {
           "id": "A",
-          "text": "Buộc đổi sang Smart Home mới được xây dựng"
+          "text": "Màu chủ đạo của dashboard khi chạy"
         },
         {
           "id": "B",
-          "text": "Nhóm tự đề xuất ứng dụng khác và xác định bài toán cụ thể"
+          "text": "Bài toán cụ thể mà hệ thống sẽ giải quyết"
         },
         {
           "id": "C",
-          "text": "Chỉ được nêu ý tưởng và không làm báo cáo"
+          "text": "Tên miền sử dụng cho bản triển khai"
         },
         {
           "id": "D",
-          "text": "Chỉ đổi tên một dự án có sẵn rồi bỏ bước phân tích"
+          "text": "Kích thước ảnh trong báo cáo kết quả"
         }
       ],
       "correctChoiceId": "B",
@@ -1048,27 +1048,27 @@
       "topicId": "chuong-05-muc-04",
       "type": "single_choice",
       "difficulty": "van-dung",
-      "prompt": "Một kho có nhiều cửa cuốn, giá kệ kim loại và Wi-Fi không phủ ổn định. Yêu cầu nào đầy đủ nhất cho hệ thống giám sát?",
+      "prompt": "Kho có nhiều cửa và nhận hàng ban đêm theo lịch. Chỉ biết trạng thái đóng/mở chưa đủ để quyết định báo động. Cần ghép sự kiện với dữ liệu nào?",
       "choices": [
         {
           "id": "A",
-          "text": "Chỉ tăng tần suất Wi-Fi để làm lịch bốc dỡ"
+          "text": "Số camera và thời hạn lưu video"
         },
         {
           "id": "B",
-          "text": "Chỉ xem camera và bỏ trạng thái cửa"
+          "text": "Cường độ tín hiệu trung bình của kho"
         },
         {
           "id": "C",
-          "text": "Mỗi cửa ghi riêng, không có theo dõi tập trung hay phân loại sự kiện"
+          "text": "Mã ca và tổng xe vào kho trong ngày"
         },
         {
           "id": "D",
-          "text": "Quản lý nhiều cửa, phân biệt mở hợp lệ và bất thường, truyền ổn định, tập trung giám sát"
+          "text": "Mã cửa và khung bốc dỡ được phép"
         }
       ],
       "correctChoiceId": "D",
-      "explanation": "Tài liệu đặt đồng thời yêu cầu về sự kiện, kết nối ổn định và phòng điều khiển tập trung.",
+      "explanation": "Phải đối chiếu đúng cửa và thời điểm mở với lịch cho phép. Trạng thái mở giống nhau có thể là bốc dỡ hợp lệ hoặc sự cố.",
       "sourceRefs": [
         {
           "sourceId": "huong-dan-de-tai",
@@ -1084,27 +1084,27 @@
       "topicId": "chuong-05-muc-04",
       "type": "single_choice",
       "difficulty": "van-dung",
-      "prompt": "Cửa cuốn có độ rơ và xe nâng thường đi qua. Cấu hình cảm biến cửa nào khớp ví dụ thiết kế?",
+      "prompt": "Cửa kho có độ rơ, lúc đóng vẫn có thể cách đầu dò khoảng 5 cm. Khi chọn cảm biến từ theo tài liệu, thông số nào phải đối chiếu trực tiếp với độ rơ?",
       "choices": [
         {
           "id": "A",
-          "text": "Cảm biến ánh sáng trong phòng điều khiển, không có đầu đo ở cửa"
+          "text": "Cấp bảo vệ bụi và nước của vỏ"
         },
         {
           "id": "B",
-          "text": "Công tắc trong nhà không bảo vệ bụi nước và khoảng nhận rất ngắn"
+          "text": "Chiều dài cáp từ công tắc tới nút"
         },
         {
           "id": "C",
-          "text": "Nút nhấn nhựa rời đặt giữa đường xe nâng"
+          "text": "Khả năng chịu tải cơ học của vỏ"
         },
         {
           "id": "D",
-          "text": "Cảm biến từ công nghiệp vỏ chịu lực, IP67, khoảng hoạt động 5–7 cm, lắp cố định phù hợp ở nền và đáy cửa"
+          "text": "Khoảng cách tác động của cặp từ"
         }
       ],
       "correctChoiceId": "D",
-      "explanation": "Ví dụ chọn công tắc từ chịu môi trường kho. Nam châm gắn phần đáy cửa, phần công tắc cố định xuống nền.",
+      "explanation": "Ví dụ yêu cầu khoảng tác động 5–7 cm để phù hợp độ rơ. Cấp IP67 và vỏ chịu lực là các tiêu chí riêng về môi trường và va chạm.",
       "sourceRefs": [
         {
           "sourceId": "huong-dan-de-tai",
@@ -1126,23 +1126,23 @@
       "topicId": "chuong-05-muc-04",
       "type": "single_choice",
       "difficulty": "thong-hieu",
-      "prompt": "Thiết bị nào được đề xuất để bảo vệ vùng cửa, thay cho PIR dễ gây báo sai trong tình huống tài liệu mô tả?",
+      "prompt": "Theo thiết kế kho, cần phát hiện vật thể đi qua mặt phẳng ở mép cửa. Thiết bị nào dùng đường tia giữa đầu phát và đầu thu cho mục đích này?",
       "choices": [
         {
           "id": "A",
-          "text": "Đồng hồ nước"
+          "text": "Công tắc từ gắn ở đáy cửa"
         },
         {
           "id": "B",
-          "text": "Thiết bị đeo theo dõi ECG"
+          "text": "Cảm biến PIR gắn trên trần"
         },
         {
           "id": "C",
-          "text": "Cảm biến EC của dung dịch"
+          "text": "Camera IP quan sát toàn cảnh"
         },
         {
           "id": "D",
-          "text": "Hàng rào tia hồng ngoại photoelectric beam"
+          "text": "Hàng rào tia hồng ngoại"
         }
       ],
       "correctChoiceId": "D",
@@ -1166,19 +1166,19 @@
       "choices": [
         {
           "id": "A",
-          "text": "NVR ghi hình, máy chủ Edge AI hỗ trợ xử lý hình ảnh tập trung"
+          "text": "NVR ghi hình, Edge AI phân tích hình ảnh"
         },
         {
           "id": "B",
-          "text": "NVR làm mạch báo cháy, Edge AI thay VLAN"
+          "text": "NVR phân tích lịch bốc dỡ, Edge AI cấp nguồn"
         },
         {
           "id": "C",
-          "text": "NVR là cảm biến từ, Edge AI cấp điện cho mọi camera"
+          "text": "NVR truyền sự kiện cửa, Edge AI thu tín hiệu LoRa"
         },
         {
           "id": "D",
-          "text": "NVR ghi pH, Edge AI chạy cơ sở dữ liệu của mỗi nút đo"
+          "text": "NVR nhận khóa MQTT, Edge AI phân vùng mạng"
         }
       ],
       "correctChoiceId": "A",
@@ -1202,19 +1202,19 @@
       "choices": [
         {
           "id": "A",
-          "text": "Cảm biến cửa vào NVR bằng HDMI, camera gửi video qua RFID"
+          "text": "Cảm biến dùng Cat6, camera dùng LoRa về gateway"
         },
         {
           "id": "B",
-          "text": "Cảm biến gửi trạng thái qua LoRa đến gateway, camera IP nối Cat6 đến switch PoE"
+          "text": "Cảm biến dùng LoRa, camera dùng Cat6 tới switch PoE"
         },
         {
           "id": "C",
-          "text": "Cả hai chỉ dùng Wi-Fi dân dụng và không đi qua gateway hoặc switch"
+          "text": "Cảm biến dùng Wi-Fi, camera dùng LoRa về gateway"
         },
         {
           "id": "D",
-          "text": "Cảm biến truyền video qua NFC, camera đo cửa qua LoRa"
+          "text": "Cảm biến dùng LoRa, camera dùng Wi-Fi về gateway"
         }
       ],
       "correctChoiceId": "B",
@@ -1234,23 +1234,23 @@
       "topicId": "chuong-05-muc-04",
       "type": "single_choice",
       "difficulty": "thong-hieu",
-      "prompt": "Tài liệu đề xuất dùng cáp Cat6 FTP và switch PoE cho camera IP. Hai lựa chọn hỗ trợ điều gì?",
+      "prompt": "Một camera IP nhận được cả điện và dữ liệu qua cùng sợi Cat6. Tính năng nào của switch thực hiện việc cấp điện?",
       "choices": [
         {
           "id": "A",
-          "text": "Cáp chỉ cấp nguồn, PoE chỉ định vị GPS"
+          "text": "VLAN"
         },
         {
           "id": "B",
-          "text": "Cáp phân quyền WMS, PoE xác minh gói firmware"
+          "text": "ACL"
         },
         {
           "id": "C",
-          "text": "Cáp có che chắn hỗ trợ giảm nhiễu, PoE truyền nguồn và dữ liệu trên kết nối Ethernet"
+          "text": "PoE"
         },
         {
           "id": "D",
-          "text": "Cáp phát LoRa ở 923 MHz, PoE giải mã video trực tiếp"
+          "text": "Port mirroring"
         }
       ],
       "correctChoiceId": "C",
@@ -1284,15 +1284,15 @@
         },
         {
           "id": "B",
-          "text": "GSM 900 MHz và cáp âm thanh"
+          "text": "LoRa 868 MHz và Cat6"
         },
         {
           "id": "C",
-          "text": "NFC 13,56 MHz và HDMI"
+          "text": "LoRa 923 MHz và cáp đồng trục"
         },
         {
           "id": "D",
-          "text": "Bluetooth 2,4 GHz và USB"
+          "text": "LoRa 433 MHz và cáp đồng trục"
         }
       ],
       "correctChoiceId": "A",
@@ -1316,19 +1316,19 @@
       "choices": [
         {
           "id": "A",
-          "text": "MQTT dạng rõ trên Internet công cộng"
+          "text": "MQTT qua TCP thuần"
         },
         {
           "id": "B",
-          "text": "PoE để thay toàn bộ mã hóa và xác thực"
+          "text": "MQTT có đặt cờ retain"
         },
         {
           "id": "C",
-          "text": "MQTT over TLS"
+          "text": "MQTT qua TLS"
         },
         {
           "id": "D",
-          "text": "Chỉ đổi chủ đề JSON thành XML"
+          "text": "MQTT có QoS 2 trên TCP thuần"
         }
       ],
       "correctChoiceId": "C",
@@ -1348,23 +1348,23 @@
       "topicId": "chuong-05-muc-04",
       "type": "single_choice",
       "difficulty": "van-dung",
-      "prompt": "Vì sao tách VLAN an ninh IoT khỏi VLAN WMS và mạng văn phòng?",
+      "prompt": "IoT và WMS đã nằm khác VLAN. Để chỉ các luồng nghiệp vụ được phép đi qua giữa hai vùng, cần cấu hình gì ở điểm định tuyến?",
       "choices": [
         {
           "id": "A",
-          "text": "Hỗ trợ phân vùng mạng. ACL hoặc firewall kiểm soát cụ thể luồng được phép giữa các vùng."
+          "text": "Quy tắc ACL hoặc firewall"
         },
         {
           "id": "B",
-          "text": "Để cảm biến từ đọc được dữ liệu nhân sự"
+          "text": "Tên VLAN mô tả chức năng từng vùng"
         },
         {
           "id": "C",
-          "text": "Làm cho mọi ứng dụng tự có quyền quản trị camera"
+          "text": "Tốc độ cổng uplink của các switch"
         },
         {
           "id": "D",
-          "text": "Dùng VLAN thay nhật ký và xác thực thiết bị"
+          "text": "Thời gian giữ bảng địa chỉ MAC"
         }
       ],
       "correctChoiceId": "A",
@@ -1384,23 +1384,23 @@
       "topicId": "chuong-05-muc-04",
       "type": "single_choice",
       "difficulty": "thong-hieu",
-      "prompt": "Hai việc nào thuộc bước triển khai hạ tầng LoRaWAN theo tình huống?",
+      "prompt": "Gateway đã thu được tín hiệu vô tuyến của cảm biến mới nhưng cảm biến chưa được khai báo trong hệ thống LoRaWAN. Bước nào còn thiếu theo thiết kế?",
       "choices": [
         {
           "id": "A",
-          "text": "Đưa từng camera vào thư mục templates rồi chạy Flask"
+          "text": "Ánh xạ camera tương ứng vào VMS"
         },
         {
           "id": "B",
-          "text": "Đặt gateway tại vị trí phù hợp và provision cảm biến trên network server"
+          "text": "Provision thiết bị trên network server"
         },
         {
           "id": "C",
-          "text": "Gán mọi cảm biến chung một định danh bất kể vị trí"
+          "text": "Cấp địa chỉ VLAN cho màn hình trực"
         },
         {
           "id": "D",
-          "text": "Dùng bo Arduino làm switch PoE cho cả kho"
+          "text": "Gán lịch bốc dỡ cho cửa trong WMS"
         }
       ],
       "correctChoiceId": "B",
@@ -1420,23 +1420,23 @@
       "topicId": "chuong-05-muc-04",
       "type": "single_choice",
       "difficulty": "van-dung",
-      "prompt": "Khi broker nhận sự kiện cửa số 3 mở trái phép, cách tích hợp VMS nào khớp ví dụ?",
+      "prompt": "Broker nhận sự kiện mở trái phép tại cửa 3. Theo ví dụ VMS, màn hình trực phải chọn nguồn hình dựa trên gì?",
       "choices": [
         {
           "id": "A",
-          "text": "Hiển thị mọi camera ở mọi sự kiện mà không xác định cửa"
+          "text": "Camera gửi khung hình gần nhất tới NVR"
         },
         {
           "id": "B",
-          "text": "Chỉ lưu tốc độ đường truyền và bỏ sự kiện cửa"
+          "text": "Camera có cường độ tín hiệu cao nhất"
         },
         {
           "id": "C",
-          "text": "Đóng tất cả camera để giảm băng thông đúng lúc cần kiểm tra"
+          "text": "Camera của cửa có lượt nhập hàng kế tiếp"
         },
         {
           "id": "D",
-          "text": "Liên kết sự kiện cửa 3 với camera 3 để VMS đưa hình tương ứng lên màn hình"
+          "text": "Ánh xạ cửa 3 tới camera phụ trách cửa 3"
         }
       ],
       "correctChoiceId": "D",
@@ -1460,19 +1460,19 @@
       "choices": [
         {
           "id": "A",
-          "text": "Ánh xạ định danh cửa hoặc topic sang đúng camera trong VMS"
+          "text": "Ánh xạ cửa hoặc topic tới camera trong VMS"
         },
         {
           "id": "B",
-          "text": "Hiệu chuẩn lại cảm biến pH của trạm thủy canh"
+          "text": "Tần suất gửi heartbeat tại cảm biến cửa"
         },
         {
           "id": "C",
-          "text": "Thay khóa cửa bằng điều khiển PWM"
+          "text": "Khung giờ đồng bộ lịch nhập hàng từ WMS"
         },
         {
           "id": "D",
-          "text": "Đổi toàn bộ cửa sang Bypass ngay trong ca"
+          "text": "Thời hạn lưu nhật ký trạng thái cửa"
         }
       ],
       "correctChoiceId": "A",
@@ -1496,19 +1496,19 @@
       "choices": [
         {
           "id": "A",
-          "text": "Kích còi và cảnh báo đỏ như đột nhập ở mọi lần mở"
+          "text": "Ghi đang bốc dỡ, đồng thời bật còi"
         },
         {
           "id": "B",
-          "text": "Chuyển camera sang cửa số 8 và xóa trạng thái cửa 2"
+          "text": "Ghi đột nhập, chuyển camera sang cửa khác"
         },
         {
           "id": "C",
-          "text": "Bỏ ghi nhận trạng thái và tắt mọi cửa trong ca"
+          "text": "Bỏ sự kiện mở cửa khỏi nhật ký ca"
         },
         {
           "id": "D",
-          "text": "Ghi trạng thái đang bốc dỡ, không kích còi báo động cho lần mở hợp lệ"
+          "text": "Ghi đang bốc dỡ, giữ còi tắt"
         }
       ],
       "correctChoiceId": "D",
@@ -1532,19 +1532,19 @@
       "choices": [
         {
           "id": "A",
-          "text": "Chuyển tất cả cửa sang Bypass và xóa dữ liệu"
+          "text": "Bật cảnh báo, hiện camera của cửa, xóa sự kiện"
         },
         {
           "id": "B",
-          "text": "Gắn nhãn đang bốc dỡ và tắt toàn bộ cảnh báo"
+          "text": "Ghi đang bốc dỡ, giữ còi tắt, lưu giờ mở"
         },
         {
           "id": "C",
-          "text": "Chỉ cập nhật tệp CSS sau khi hết ca"
+          "text": "Đặt Bypass, hiện camera của cửa, giữ còi tắt"
         },
         {
           "id": "D",
-          "text": "Kích hoạt cảnh báo, hiển thị camera tương ứng và ghi thời điểm vào audit trail"
+          "text": "Bật cảnh báo, hiện camera của cửa, ghi giờ sự cố"
         }
       ],
       "correctChoiceId": "D",
@@ -1564,27 +1564,27 @@
       "topicId": "chuong-05-muc-04",
       "type": "single_choice",
       "difficulty": "van-dung",
-      "prompt": "Để demo chứng minh hệ thống phân biệt được mở hợp lệ và đột nhập, nên trình bày hai trường hợp nào?",
+      "prompt": "Muốn kiểm tra riêng ảnh hưởng của lịch bốc dỡ đến báo động, phép thử nào kiểm soát tốt nhất các yếu tố khác?",
       "choices": [
         {
           "id": "A",
-          "text": "Hai cửa luôn đóng trong suốt demo"
+          "text": "Mở hai cửa khác nhau cùng trong khung Bypass"
         },
         {
           "id": "B",
-          "text": "Hai cửa cùng có lịch Bypass và không quan sát cảnh báo"
+          "text": "Mở hai cửa khác nhau cùng ngoài khung Bypass"
         },
         {
           "id": "C",
-          "text": "Một cửa có lịch trong khung cho phép và một cửa Armed không có lịch, rồi đối chiếu dashboard và cảnh báo"
+          "text": "Mở cùng một cửa trong và ngoài khung Bypass"
         },
         {
           "id": "D",
-          "text": "Hai camera phát lại video bất kỳ, không liên kết trạng thái cửa"
+          "text": "Mở cùng một cửa hai lần trong khung Bypass"
         }
       ],
       "correctChoiceId": "C",
-      "explanation": "Hai kịch bản trái trạng thái cho thấy quy tắc lịch và phản ứng cảnh báo hoạt động đúng.",
+      "explanation": "Đổi trạng thái lịch trong khi giữ cửa và cách kích hoạt như nhau cho phép so sánh còi, dashboard và nhật ký giữa hai trường hợp.",
       "sourceRefs": [
         {
           "sourceId": "huong-dan-de-tai",
@@ -1604,19 +1604,19 @@
       "choices": [
         {
           "id": "A",
-          "text": "Nồng độ khí PM2.5 từ trạm môi trường"
+          "text": "Thời gian lưu video theo camera"
         },
         {
           "id": "B",
-          "text": "Tần số PWM của đèn báo cho mọi cửa"
+          "text": "Mức pin theo cảm biến của từng cửa"
         },
         {
           "id": "C",
-          "text": "Video trực tiếp thay toàn bộ lịch vận hành"
+          "text": "Cấu hình vô tuyến của từng gateway"
         },
         {
           "id": "D",
-          "text": "Lịch xe và kế hoạch bốc dỡ theo cửa, dùng để thiết lập khung Bypass hoặc Armed"
+          "text": "Lịch bốc dỡ theo cửa và theo giờ"
         }
       ],
       "correctChoiceId": "D",

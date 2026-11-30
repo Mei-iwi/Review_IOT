@@ -108,27 +108,27 @@
       "topicId": "chuong-01-muc-01",
       "type": "single_choice",
       "difficulty": "thong-hieu",
-      "prompt": "Cặp chức năng nào mô tả đúng vai trò của phần mềm và kết nối Internet trong định nghĩa IoT?",
+      "prompt": "Nút đo gửi mẫu qua Internet tới máy chủ. Khâu nào quyết định mẫu có vượt ngưỡng đã đặt?",
       "choices": [
         {
           "id": "A",
-          "text": "Phần mềm định vị cảm biến, kết nối Internet sinh số đo"
+          "text": "Giao diện mạng đóng gói mẫu để truyền"
         },
         {
           "id": "B",
-          "text": "Phần mềm cấp nguồn, kết nối Internet phân loại đối tượng"
+          "text": "Cơ chế định danh gắn mã cho nút đo"
         },
         {
           "id": "C",
-          "text": "Phần mềm truyền tín hiệu RF, kết nối Internet thay định danh"
+          "text": "Cảm biến chuyển đại lượng thành tín hiệu"
         },
         {
           "id": "D",
-          "text": "Phần mềm phân tích dữ liệu, kết nối Internet hỗ trợ giao tiếp truyền thông"
+          "text": "Phần mềm so sánh số đo với ngưỡng"
         }
       ],
       "correctChoiceId": "D",
-      "explanation": "Phần mềm tạo giá trị từ dữ liệu. Kết nối cho phép các thành phần trao đổi dữ liệu.",
+      "explanation": "Việc đo, truyền và nhận dạng tạo đầu vào. Phép so sánh với ngưỡng thuộc phần xử lý của phần mềm.",
       "sourceRefs": [
         {
           "sourceId": "chuong-01",
@@ -144,27 +144,27 @@
       "topicId": "chuong-01-muc-01",
       "type": "single_choice",
       "difficulty": "thong-hieu",
-      "prompt": "Những đối tượng nào có thể trở thành “things” trong hệ thống IoT khi có cơ chế thu thập và kết nối phù hợp?",
+      "prompt": "Trang trại muốn theo dõi riêng từng bò sữa. Thành phần nào đại diện cho một “thing” ở mức từng con?",
       "choices": [
         {
           "id": "A",
-          "text": "Chỉ xe và tòa nhà có sẵn máy chủ riêng"
+          "text": "Bộ đếm tổng số bò đi qua cổng mỗi ngày"
         },
         {
           "id": "B",
-          "text": "Chỉ máy tính và điện thoại kết nối bằng cáp"
+          "text": "Công tơ điện cấp cho cả khu chuồng"
         },
         {
           "id": "C",
-          "text": "Chỉ thiết bị gia dụng có màn hình và hệ điều hành"
+          "text": "Đầu đo nhiệt độ không khí chung của trại"
         },
         {
           "id": "D",
-          "text": "Thiết bị gia dụng, xe, tòa nhà, con người, động vật và cây trồng"
+          "text": "Vòng cổ có mã riêng gửi số đo của con bò"
         }
       ],
       "correctChoiceId": "D",
-      "explanation": "Đối tượng IoT có thể rất đa dạng. Chuẩn và quy trình giúp kết nối và trao đổi dữ liệu.",
+      "explanation": "Vòng cổ liên kết một đối tượng vật lý với định danh và dữ liệu riêng.",
       "sourceRefs": [
         {
           "sourceId": "chuong-01",
@@ -292,19 +292,19 @@
       "choices": [
         {
           "id": "A",
-          "text": "Cấp địa chỉ vật lý cho thiết bị"
+          "text": "Gán mã nhận dạng cho từng nút"
         },
         {
           "id": "B",
-          "text": "Đo nhiệt độ trực tiếp tại mọi nút"
+          "text": "Biến nhiệt độ thành tín hiệu điện"
         },
         {
           "id": "C",
-          "text": "Giao tiếp giữa các thành phần"
+          "text": "Trao đổi dữ liệu giữa các nút"
         },
         {
           "id": "D",
-          "text": "Hiển thị và điều khiển trên đồng hồ"
+          "text": "Biến lệnh thành chuyển động cơ học"
         }
       ],
       "correctChoiceId": "C",
@@ -334,15 +334,15 @@
       "topicId": "chuong-01-muc-01",
       "type": "single_choice",
       "difficulty": "van-dung",
-      "prompt": "Cảm biến đã có địa chỉ, đo được và truyền dữ liệu đến máy chủ. Người dùng cần nhận cảnh báo vượt ngưỡng và điều khiển từ xa. Hệ thống cần bổ sung khối nào?",
+      "prompt": "Cảm biến đã có địa chỉ và máy chủ đã nhận mẫu. Để người trực biết lúc vượt ngưỡng và có thể bật quạt từ xa, khối nào còn thiếu?",
       "choices": [
         {
           "id": "A",
-          "text": "Địa chỉ duy nhất"
+          "text": "Thu thập và lưu trữ mẫu"
         },
         {
           "id": "B",
-          "text": "Khả năng giao tiếp giữa hai nút"
+          "text": "Định danh và định tuyến"
         },
         {
           "id": "C",
@@ -350,7 +350,7 @@
         },
         {
           "id": "D",
-          "text": "Cảm biến và chấp hành"
+          "text": "Hiệu chuẩn và lấy mẫu"
         }
       ],
       "correctChoiceId": "C",
@@ -370,7 +370,7 @@
       "topicId": "chuong-01-muc-01",
       "type": "single_choice",
       "difficulty": "nhan-biet",
-      "prompt": "Chuỗi tiến hóa trong hình của bài giảng đi từ Internet nội dung, qua dịch vụ và con người, rồi đến giai đoạn nào?",
+      "prompt": "Trong chuỗi phát triển ở hình, giai đoạn nào mở rộng kết nối tới các vật thể có thể đo hoặc tác động vào môi trường?",
       "choices": [
         {
           "id": "A",
@@ -378,11 +378,11 @@
         },
         {
           "id": "B",
-          "text": "Internet of People"
+          "text": "Internet of Content"
         },
         {
           "id": "C",
-          "text": "Mạng điện thoại trước Internet"
+          "text": "Internet of People"
         },
         {
           "id": "D",
@@ -406,27 +406,27 @@
       "topicId": "chuong-01-muc-01",
       "type": "single_choice",
       "difficulty": "thong-hieu",
-      "prompt": "Sự chuyển dịch từ Internet of People sang Internet of Things được mô tả như thế nào?",
+      "prompt": "Trang trại đã có cổng Internet cho nhân viên. Thay đổi nào minh họa bước chuyển sang Internet of Things?",
       "choices": [
         {
           "id": "A",
-          "text": "Mở rộng kết nối từ người với người sang các đối tượng, tận dụng hạ tầng đã có"
+          "text": "Nối cảm biến đất vào cổng để gửi số đo"
         },
         {
           "id": "B",
-          "text": "Thay mạng thiết bị bằng mạng chỉ phục vụ người dùng"
+          "text": "Mở diễn đàn để các hộ trao đổi kỹ thuật"
         },
         {
           "id": "C",
-          "text": "Chuyển toàn bộ hệ thống sang kết nối ngoại tuyến"
+          "text": "Cho nhân viên họp qua video tại cổng trại"
         },
         {
           "id": "D",
-          "text": "Chuẩn hóa mọi đối tượng thành cùng một loại cảm biến"
+          "text": "Đăng tài liệu canh tác lên cổng thông tin"
         }
       ],
       "correctChoiceId": "A",
-      "explanation": "IoT tận dụng hạ tầng mạng và có thể kết nối tài nguyên, thiết bị, mạng không đồng nhất.",
+      "explanation": "Mạng sẵn có nay kết nối một vật thể thu nhận và tự gửi số đo. Ba hoạt động còn lại là trao đổi nội dung hoặc dịch vụ giữa người dùng.",
       "sourceRefs": [
         {
           "sourceId": "chuong-01",
@@ -442,23 +442,23 @@
       "topicId": "chuong-01-muc-01",
       "type": "single_choice",
       "difficulty": "van-dung",
-      "prompt": "Nhiều cảm biến chuyển động và một cảm biến ECG cùng trao đổi dữ liệu qua Internet. Đặc điểm nào cần tính đến khi tích hợp?",
+      "prompt": "Hai hãng gửi dữ liệu chuyển động và ECG tới cùng máy chủ. Khi ghép các luồng, cần đối chiếu gì để diễn giải đúng giá trị từng mẫu?",
       "choices": [
         {
           "id": "A",
-          "text": "Nguồn dữ liệu, thiết bị và mạng có thể không đồng nhất"
+          "text": "Định dạng, đơn vị và nhịp lấy mẫu"
         },
         {
           "id": "B",
-          "text": "Tất cả bản tin có cùng đơn vị và tần suất"
+          "text": "Địa chỉ IP, cổng và tên miền đích"
         },
         {
           "id": "C",
-          "text": "Mỗi cảm biến phải kết nối trực tiếp với mọi cảm biến khác"
+          "text": "Tần suất sao lưu và dung lượng lưu trữ"
         },
         {
           "id": "D",
-          "text": "Mọi thiết bị dùng chung một định danh"
+          "text": "Số lần truyền lại và thời gian chờ"
         }
       ],
       "correctChoiceId": "A",
@@ -482,19 +482,19 @@
       "choices": [
         {
           "id": "A",
-          "text": "Biến toàn bộ đường truyền thành một cảm biến đơn"
+          "text": "Lưu bản sao sau khi cloud đã xử lý"
         },
         {
           "id": "B",
-          "text": "Thay đầu đo nhiệt độ bằng một địa chỉ mạng"
+          "text": "Cung cấp đầu đo vật lý ở từng cảm biến"
         },
         {
           "id": "C",
-          "text": "Tạo giao diện chuyên biệt cho mọi người dùng cuối"
+          "text": "Nhập lệnh vận hành trên dashboard"
         },
         {
           "id": "D",
-          "text": "Xử lý hoặc tổng hợp dữ liệu gần nguồn trước khi chuyển lên cloud"
+          "text": "Tổng hợp số đo trước khi gửi lên cloud"
         }
       ],
       "correctChoiceId": "D",
@@ -632,27 +632,27 @@
       "topicId": "chuong-01-muc-02",
       "type": "single_choice",
       "difficulty": "nhan-biet",
-      "prompt": "Bộ nhóm công nghệ nào đầy đủ theo bài giảng?",
+      "prompt": "Đội dự án đã chọn bo đo, liên kết Wi-Fi và MQTT. Hai nhóm công nghệ nào trong chương còn cần cho việc khai thác số đo trên cloud?",
       "choices": [
         {
           "id": "A",
-          "text": "Truyền thông, lập lịch, sao lưu, quản lý in, định vị"
+          "text": "Phần cứng nhúng và giao thức ứng dụng"
         },
         {
           "id": "B",
-          "text": "Cảm biến, màn hình, dịch vụ thoại, bộ lưu điện, trình duyệt"
+          "text": "Truyền thông vô tuyến và nền tảng nhúng"
         },
         {
           "id": "C",
-          "text": "Phần cứng, truyền thông, giao thức, phân tích dữ liệu, nền tảng cloud"
+          "text": "Phân tích dữ liệu và nền tảng cloud"
         },
         {
           "id": "D",
-          "text": "Phần cứng, giao thức, cơ khí, đồ họa, hệ thống tệp"
+          "text": "Giao thức giao vận và liên kết vô tuyến"
         }
       ],
       "correctChoiceId": "C",
-      "explanation": "Bài giảng phân công nghệ IoT thành năm nhóm từ phần cứng đến cloud.",
+      "explanation": "Bo đo thuộc phần cứng, Wi-Fi là công nghệ truyền thông, MQTT là giao thức. Hai phần còn lại là nền tảng cloud và phân tích dữ liệu.",
       "sourceRefs": [
         {
           "sourceId": "chuong-01",
@@ -668,23 +668,23 @@
       "topicId": "chuong-01-muc-02",
       "type": "single_choice",
       "difficulty": "nhan-biet",
-      "prompt": "Nhóm nào gồm các nền tảng phần cứng nhúng minh họa trong chương?",
+      "prompt": "Trong nhóm công nghệ của bài giảng, Raspberry Pi, BeagleBone Black, Intel Galileo, ESP32 và Arduino Uno là ví dụ cho nhóm nào?",
       "choices": [
         {
           "id": "A",
-          "text": "Intel Galileo, CoAP, ESP32, Raspberry Pi, AWS IoT"
+          "text": "Nền tảng phân tích dữ liệu"
         },
         {
           "id": "B",
-          "text": "Raspberry Pi, Arduino Uno, Azure IoT, Intel Galileo, ESP32"
+          "text": "Bộ giao thức truyền thông"
         },
         {
           "id": "C",
-          "text": "BeagleBone Black, Raspberry Pi, Intel Galileo, Arduino Uno, ESP32"
+          "text": "Nền tảng phần cứng nhúng"
         },
         {
           "id": "D",
-          "text": "BeagleBone Black, MQTT, Intel Galileo, Arduino Uno, ESP32"
+          "text": "Dịch vụ lưu trữ đám mây"
         }
       ],
       "correctChoiceId": "C",
@@ -708,19 +708,19 @@
       "choices": [
         {
           "id": "A",
-          "text": "Cảm biến, dashboard, quản trị tài khoản"
+          "text": "Quản lý nguồn, đầu đo, bộ định tuyến WAN"
         },
         {
           "id": "B",
-          "text": "Quản lý năng lượng, kho dữ liệu, trình duyệt"
+          "text": "Đầu đo, thu phát RF, dịch vụ lưu trữ cloud"
         },
         {
           "id": "C",
-          "text": "Truyền nhận RF, xử lý thanh toán, lập lịch"
+          "text": "Quản lý nguồn, thu phát RF, broker trung tâm"
         },
         {
           "id": "D",
-          "text": "Quản lý năng lượng, cảm biến, truyền nhận RF"
+          "text": "Quản lý nguồn, đầu đo, thu phát RF"
         }
       ],
       "correctChoiceId": "D",
@@ -776,23 +776,23 @@
       "topicId": "chuong-01-muc-02",
       "type": "single_choice",
       "difficulty": "thong-hieu",
-      "prompt": "Cặp cảm biến và đại lượng nào ghép đúng?",
+      "prompt": "Thiết bị đeo cần đo gia tốc tịnh tiến rồi đo tốc độ quay của cổ tay. Cặp linh kiện nào đúng thứ tự?",
       "choices": [
         {
           "id": "A",
-          "text": "Cảm biến áp suất với ánh sáng, cảm biến âm học với pH"
+          "text": "Con quay hồi chuyển và gia tốc kế"
         },
         {
           "id": "B",
-          "text": "Cảm biến tiệm cận với độ ẩm, cảm biến hình ảnh với áp suất"
+          "text": "Từ kế và con quay hồi chuyển"
         },
         {
           "id": "C",
-          "text": "Gia tốc kế với độ ẩm, con quay hồi chuyển với nhiệt độ"
+          "text": "Gia tốc kế và từ kế"
         },
         {
           "id": "D",
-          "text": "Gia tốc kế với gia tốc, con quay hồi chuyển với tốc độ góc"
+          "text": "Gia tốc kế và con quay hồi chuyển"
         }
       ],
       "correctChoiceId": "D",
@@ -852,11 +852,11 @@
       "choices": [
         {
           "id": "A",
-          "text": "Tracking và Rotary Encoders"
+          "text": "Flame và Rotary Encoder"
         },
         {
           "id": "B",
-          "text": "Laser Emit và RGB LED"
+          "text": "Tilt Switch và Photoresistor"
         },
         {
           "id": "C",
@@ -864,7 +864,7 @@
         },
         {
           "id": "D",
-          "text": "Tilt Switch và Hall Magnetic"
+          "text": "Tracking và Hall Magnetic"
         }
       ],
       "correctChoiceId": "C",
@@ -894,27 +894,27 @@
       "topicId": "chuong-01-muc-02",
       "type": "single_choice",
       "difficulty": "nhan-biet",
-      "prompt": "Ví dụ nào ghép đúng thiết bị đeo với vị trí sử dụng trong bài giảng?",
+      "prompt": "Cần ghi tiếp xúc của bàn chân với mặt đất theo từng bước. Vị trí nào trên thiết bị đeo đo trực tiếp nhất?",
       "choices": [
         {
           "id": "A",
-          "text": "Kính ở đầu, vòng đeo ở cổ tay, giày ở bàn chân"
+          "text": "Đế giày"
         },
         {
           "id": "B",
-          "text": "Áo ở đầu, dây cổ ở bàn chân, tất ở tay"
+          "text": "Gọng kính"
         },
         {
           "id": "C",
-          "text": "Ba lô ở cổ tay, mũ ở bàn chân, nhẫn ở thân"
+          "text": "Vòng cổ tay"
         },
         {
           "id": "D",
-          "text": "Kính ở cổ, vòng tay ở thân, giày ở đầu"
+          "text": "Đai thắt lưng"
         }
       ],
       "correctChoiceId": "A",
-      "explanation": "Bài giảng minh họa wearables ở đầu, cổ, tay, thân và bàn chân.",
+      "explanation": "Cảm biến ở đế giày nằm ngay điểm tiếp xúc. Ở cổ tay hoặc thắt lưng có thể ước lượng bước gián tiếp.",
       "sourceRefs": [
         {
           "sourceId": "chuong-01",
@@ -1002,23 +1002,23 @@
       "topicId": "chuong-01-muc-02",
       "type": "single_choice",
       "difficulty": "thong-hieu",
-      "prompt": "Trong luồng phân tích dữ liệu IoT, thứ tự nào hợp lý?",
+      "prompt": "Trạm bơm phải tự bật theo độ ẩm vừa đo. Thứ tự nào làm cho lệnh bật dựa trên chính mẫu vừa thu?",
       "choices": [
         {
           "id": "A",
-          "text": "Điều khiển → tắt đo → chuẩn hóa định danh"
+          "text": "So ngưỡng → gửi lệnh → đọc mẫu"
         },
         {
           "id": "B",
-          "text": "Hiển thị kết quả → thu nhận → xác định đại lượng đo"
+          "text": "Gửi lệnh → đọc mẫu → so ngưỡng"
         },
         {
           "id": "C",
-          "text": "Phân tích → lấy số đo → loại bỏ kết quả"
+          "text": "Đọc mẫu → gửi lệnh → so ngưỡng"
         },
         {
           "id": "D",
-          "text": "Thu nhận số đo → phân tích → giám sát hoặc kích hoạt ứng dụng"
+          "text": "Đọc mẫu → so ngưỡng → gửi lệnh"
         }
       ],
       "correctChoiceId": "D",
@@ -1038,19 +1038,19 @@
       "topicId": "chuong-01-muc-02",
       "type": "single_choice",
       "difficulty": "thong-hieu",
-      "prompt": "Sơ đồ Data Analytic đặt IoT cùng hai lĩnh vực nào để minh họa quá trình tạo giá trị từ số đo?",
+      "prompt": "Kho đã lưu nhiều năm số đo IoT và cần tìm quy luật theo mùa. Trong sơ đồ Data Analytic, hai lĩnh vực nào phối hợp để khai thác kho số đo?",
       "choices": [
         {
           "id": "A",
-          "text": "USB và Serial"
+          "text": "Big Data và định tuyến mạng"
         },
         {
           "id": "B",
-          "text": "NFC và RFID"
+          "text": "Analytics và điều chế vô tuyến"
         },
         {
           "id": "C",
-          "text": "HTML và CSS"
+          "text": "Định tuyến mạng và điều chế vô tuyến"
         },
         {
           "id": "D",
@@ -1058,7 +1058,7 @@
         }
       ],
       "correctChoiceId": "D",
-      "explanation": "Luồng IoT sinh dữ liệu, còn kỹ thuật phân tích sử dụng dữ liệu đó để tạo kết quả giám sát.",
+      "explanation": "Big Data gắn với lưu trữ, khai thác tập dữ liệu lớn. Analytics dùng các mẫu tích lũy để phát hiện quy luật.",
       "sourceRefs": [
         {
           "sourceId": "chuong-01",
@@ -1074,27 +1074,27 @@
       "topicId": "chuong-01-muc-02",
       "type": "single_choice",
       "difficulty": "nhan-biet",
-      "prompt": "Trong slide giới thiệu nền tảng đám mây IoT, nhóm nào gồm toàn bộ các ví dụ được liệt kê?",
+      "prompt": "Trong danh sách nền tảng cloud tại thời điểm biên soạn slide, tên nào là ví dụ của IBM?",
       "choices": [
         {
           "id": "A",
-          "text": "AWS IoT, Arduino IDE, Flask, NFC"
+          "text": "Azure IoT"
         },
         {
           "id": "B",
-          "text": "IBM BlueMix, RabbitMQ, Bluetooth, Azure IoT"
+          "text": "AWS IoT"
         },
         {
           "id": "C",
-          "text": "Google Cloud IoT, ESP32, Ethernet, Azure IoT"
+          "text": "Google Cloud IoT"
         },
         {
           "id": "D",
-          "text": "IBM BlueMix, AWS IoT, Google Cloud IoT, Azure IoT"
+          "text": "BlueMix"
         }
       ],
       "correctChoiceId": "D",
-      "explanation": "Đây là danh sách ví dụ tại thời điểm soạn bài giảng. Google Cloud IoT Core đã ngừng cung cấp.",
+      "explanation": "Slide liệt kê IBM BlueMix cùng các ví dụ của Microsoft, Amazon và Google.",
       "sourceRefs": [
         {
           "sourceId": "chuong-01",
@@ -1110,27 +1110,27 @@
       "topicId": "chuong-01-muc-03",
       "type": "single_choice",
       "difficulty": "van-dung",
-      "prompt": "Cảm biến ECG và thiết bị đeo truyền dấu hiệu sinh tồn tới nhân viên y tế để theo dõi bệnh nhân. Đây là nhóm ứng dụng nào?",
+      "prompt": "Người trực cần xem diễn biến hoạt động điện tim của người đeo. Luồng dữ liệu nào nên hiển thị?",
       "choices": [
         {
           "id": "A",
-          "text": "Giám sát lưu lượng giao thông"
+          "text": "Số bước chân cộng dồn trong ngày"
         },
         {
           "id": "B",
-          "text": "Quản lý hàng tồn kho bán lẻ"
+          "text": "Chuỗi mức pin của thiết bị đeo"
         },
         {
           "id": "C",
-          "text": "Chăm sóc sức khỏe thông minh"
+          "text": "Chuỗi mẫu ECG có mốc thời gian"
         },
         {
           "id": "D",
-          "text": "An toàn sản phẩm trong sản xuất"
+          "text": "Vị trí gần nhất của người đeo"
         }
       ],
       "correctChoiceId": "C",
-      "explanation": "Theo dõi số đo sinh lý và tình trạng bệnh nhân là ứng dụng IoT trong y tế.",
+      "explanation": "ECG đo hoạt động điện của tim. Mốc thời gian cho phép theo dõi diễn biến tín hiệu.",
       "sourceRefs": [
         {
           "sourceId": "chuong-01",
@@ -1146,27 +1146,27 @@
       "topicId": "chuong-01-muc-03",
       "type": "single_choice",
       "difficulty": "thong-hieu",
-      "prompt": "Cặp ứng dụng nào ghép đúng lĩnh vực với tình huống trong bản đồ ứng dụng IoT?",
+      "prompt": "Trạm theo dõi thời tiết và hệ thống giám sát máy trong nhà xưởng lần lượt thuộc nhóm ứng dụng nào?",
       "choices": [
         {
           "id": "A",
-          "text": "Môi trường với thanh toán cửa hàng, công nghiệp với theo dõi điều trị"
+          "text": "Công nghiệp và môi trường"
         },
         {
           "id": "B",
-          "text": "Môi trường với theo dõi thời tiết, công nghiệp với giám sát và điều khiển máy"
+          "text": "Môi trường và công nghiệp"
         },
         {
           "id": "C",
-          "text": "Nông nghiệp với điều phối bệnh nhân, y tế với phân phối điện"
+          "text": "Nông nghiệp và vận tải"
         },
         {
           "id": "D",
-          "text": "Bán lẻ với tưới tự động, nhà thông minh với quản trị giao thông"
+          "text": "Hạ tầng tiện ích và nông nghiệp"
         }
       ],
       "correctChoiceId": "B",
-      "explanation": "Các lĩnh vực dùng cảm biến và dữ liệu khác nhau theo mục tiêu vận hành.",
+      "explanation": "Trạm thời tiết theo dõi môi trường. Đo trạng thái máy để giám sát sản xuất thuộc ứng dụng công nghiệp.",
       "sourceRefs": [
         {
           "sourceId": "chuong-01",
@@ -1182,27 +1182,27 @@
       "topicId": "chuong-01-muc-03",
       "type": "single_choice",
       "difficulty": "van-dung",
-      "prompt": "Trong kịch bản mua sắm ở bài giảng, đầu đọc phát hiện món hàng đã rời vị trí trưng bày. Hành động nào phù hợp với mục tiêu quản lý bán lẻ?",
+      "prompt": "Đầu đọc phát hiện một món hàng rời kệ. Khách chưa qua quầy thanh toán. Sự kiện này đủ căn cứ cho thao tác nào?",
       "choices": [
         {
           "id": "A",
-          "text": "Tăng mức tưới cho khu vực trưng bày"
+          "text": "Ghi doanh thu cho giao dịch vừa hoàn tất"
         },
         {
           "id": "B",
-          "text": "Tạo thông tin để nhân viên bổ sung hàng"
+          "text": "Cập nhật lượng hàng quan sát được trên kệ"
         },
         {
           "id": "C",
-          "text": "Xóa định danh của toàn bộ mặt hàng"
+          "text": "Giảm tồn của toàn cửa hàng đi một sản phẩm"
         },
         {
           "id": "D",
-          "text": "Chuyển bộ điều nhiệt sang chế độ ban đêm"
+          "text": "Đánh dấu đơn hàng của khách đã thanh toán"
         }
       ],
       "correctChoiceId": "B",
-      "explanation": "Nhận biết dịch chuyển sản phẩm có thể hỗ trợ theo dõi tồn kệ và bổ sung hàng.",
+      "explanation": "Sự kiện xác nhận thay đổi trên kệ, có thể dùng để bổ sung hàng. Nó chưa chứng minh món hàng đã bán.",
       "sourceRefs": [
         {
           "sourceId": "chuong-01",
@@ -1218,27 +1218,27 @@
       "topicId": "chuong-01-muc-03",
       "type": "single_choice",
       "difficulty": "thong-hieu",
-      "prompt": "Amazon Go và kịch bản mua sắm có máy quét, đầu đọc trong bài giảng minh họa cho hướng ứng dụng nào?",
+      "prompt": "Cửa hàng tự phục vụ cần xác định khách vừa lấy mặt hàng nào. Hệ thống phải liên kết sự kiện lấy hàng với dữ liệu nào?",
       "choices": [
         {
           "id": "A",
-          "text": "Tự động nhận diện hàng hoặc hỗ trợ quy trình mua sắm thông minh"
+          "text": "Định danh mặt hàng tại điểm lấy"
         },
         {
           "id": "B",
-          "text": "Giám sát phát điện tại trung tâm điều độ"
+          "text": "Tổng lượt người vào trong ngày"
         },
         {
           "id": "C",
-          "text": "Theo dõi sức khỏe qua ECG tại bệnh viện"
+          "text": "Tổng tiền bán của ca trước"
         },
         {
           "id": "D",
-          "text": "Chẩn đoán quá tải trên đường ống"
+          "text": "Thời điểm mở cửa của quầy"
         }
       ],
       "correctChoiceId": "A",
-      "explanation": "Đây là các ví dụ bán lẻ thông minh, sử dụng thiết bị và dữ liệu để cải thiện quy trình mua hàng.",
+      "explanation": "Phải ghép sự kiện với mã của mặt hàng tại vị trí lấy thì mới nhận diện được sản phẩm trong giao dịch.",
       "sourceRefs": [
         {
           "sourceId": "chuong-01",
@@ -1254,27 +1254,27 @@
       "topicId": "chuong-01-muc-03",
       "type": "single_choice",
       "difficulty": "thong-hieu",
-      "prompt": "Điều khiển chiếu sáng, điều hòa, rèm và khóa qua thiết bị người dùng là ví dụ của ứng dụng nào?",
+      "prompt": "Chủ nhà hạ rèm từ điện thoại. Thành phần nào trực tiếp biến lệnh thành chuyển động?",
       "choices": [
         {
           "id": "A",
-          "text": "Hệ thống phân loại hàng tại kho"
+          "text": "Bộ điều khiển trung tâm"
         },
         {
           "id": "B",
-          "text": "Giám sát chất lượng dung dịch thủy canh"
+          "text": "Đầu đo độ rọi trong phòng"
         },
         {
           "id": "C",
-          "text": "Điều phối vận tải đường dài"
+          "text": "Ứng dụng trên điện thoại"
         },
         {
           "id": "D",
-          "text": "Tự động hóa tòa nhà hoặc nhà thông minh"
+          "text": "Bộ truyền động rèm"
         }
       ],
       "correctChoiceId": "D",
-      "explanation": "Các thiết bị gia dụng và hạ tầng tòa nhà được kết nối để giám sát hoặc điều khiển.",
+      "explanation": "Bộ truyền động tác động lên rèm. Các thành phần khác đo, tiếp nhận hoặc chuyển lệnh.",
       "sourceRefs": [
         {
           "sourceId": "chuong-01",
@@ -1290,27 +1290,27 @@
       "topicId": "chuong-01-muc-03",
       "type": "single_choice",
       "difficulty": "van-dung",
-      "prompt": "Trang trại muốn dùng dữ liệu tại chỗ để tưới và bón phân theo điều kiện đo được. Cấu hình nào khớp với mô hình ứng dụng trong bài giảng?",
+      "prompt": "Độ ẩm đất đã xuống dưới ngưỡng. Trang trại cần tưới tự động theo mẫu đó. Tín hiệu nào phải tới khối chấp hành?",
       "choices": [
         {
           "id": "A",
-          "text": "Cảm biến gửi số đo qua gateway để giám sát. Quyết định tưới hoặc bón phân được chuyển tới cơ cấu chấp hành."
+          "text": "Lệnh mở van của khu vừa đo"
         },
         {
           "id": "B",
-          "text": "Máy ECG → hệ thống thanh toán → camera giao thông"
+          "text": "Mẫu độ ẩm gửi vào kho lịch sử"
         },
         {
           "id": "C",
-          "text": "Công tơ điện → bộ thu phí → dịch vụ đặt chỗ"
+          "text": "Ngưỡng mới gửi về màn hình"
         },
         {
           "id": "D",
-          "text": "Máy tính người dùng → công tơ nước → robot bán lẻ"
+          "text": "Báo cáo lượng nước của ca trước"
         }
       ],
       "correctChoiceId": "A",
-      "explanation": "Dữ liệu đo đi từ thiết bị lên hệ thống giám sát. Lệnh điều khiển đi về thiết bị chấp hành.",
+      "explanation": "Van hoặc bơm nhận lệnh điều khiển để thực hiện tưới ở đúng khu vực.",
       "sourceRefs": [
         {
           "sourceId": "chuong-01",
@@ -1362,27 +1362,27 @@
       "topicId": "chuong-01-muc-03",
       "type": "single_choice",
       "difficulty": "thong-hieu",
-      "prompt": "Trong mô hình vận tải của bài giảng, sau khi thu thập dữ liệu từ phương tiện, dữ liệu được dùng thế nào?",
+      "prompt": "Điều phối viên cần xem lại hành trình của từng xe sau ca. Bản ghi nào đủ để dựng lại tuyến đường?",
       "choices": [
         {
           "id": "A",
-          "text": "Truyền và xử lý để tạo báo cáo hoặc bảng theo dõi"
+          "text": "Mã xe, thời điểm và vị trí từng mẫu"
         },
         {
           "id": "B",
-          "text": "Bỏ qua khâu xử lý và thay bằng số đo của phương tiện khác"
+          "text": "Mã xe, số chuyến và tổng quãng đường"
         },
         {
           "id": "C",
-          "text": "Đổi mọi dữ liệu thành tín hiệu điều khiển đèn nhà"
+          "text": "Mã tuyến, vận tốc trung bình cả đội"
         },
         {
           "id": "D",
-          "text": "Lưu riêng ở từng cảm biến và xóa khi xe dừng"
+          "text": "Mã ca, tổng nhiên liệu và số lần dừng"
         }
       ],
       "correctChoiceId": "A",
-      "explanation": "Dữ liệu đội xe được truyền về hệ thống, xử lý rồi trình bày cho người vận hành.",
+      "explanation": "Các vị trí có dấu thời gian và cùng định danh xe cho phép dựng lại hành trình.",
       "sourceRefs": [
         {
           "sourceId": "chuong-01",
@@ -1398,27 +1398,27 @@
       "topicId": "chuong-01-muc-03",
       "type": "single_choice",
       "difficulty": "van-dung",
-      "prompt": "Nhà máy theo dõi thiết bị và mức tiêu thụ để giảm phế phẩm, tối ưu tài nguyên và giảm rủi ro cho người vận hành. Các mục tiêu này thuộc ứng dụng nào?",
+      "prompt": "Quản đốc muốn phát hiện máy nào tiêu thụ điện bất thường trong từng ca. Cách thu thập nào cho phép truy về đúng máy và ca?",
       "choices": [
         {
           "id": "A",
-          "text": "IoT trong thiết bị đeo thể thao"
+          "text": "Ghi tổng điện năng nhà xưởng theo ca"
         },
         {
           "id": "B",
-          "text": "IoT cho mua sắm không tiếp xúc"
+          "text": "Ghi điện năng theo máy mỗi cuối năm"
         },
         {
           "id": "C",
-          "text": "IoT trong sản xuất công nghiệp"
+          "text": "Ghi điện năng theo máy và theo ca"
         },
         {
           "id": "D",
-          "text": "IoT cho ví thanh toán"
+          "text": "Ghi sản lượng theo tổ và tổng điện tháng"
         }
       ],
       "correctChoiceId": "C",
-      "explanation": "Bài giảng nêu tối ưu tài nguyên, giảm lãng phí, tăng an toàn cơ sở và sản phẩm.",
+      "explanation": "Cần giữ cả định danh máy và khoảng thời gian tương ứng để so sánh mức tiêu thụ.",
       "sourceRefs": [
         {
           "sourceId": "chuong-01",
@@ -1434,27 +1434,27 @@
       "topicId": "chuong-01-muc-03",
       "type": "single_choice",
       "difficulty": "thong-hieu",
-      "prompt": "Tập hợp lợi ích nào phù hợp với nhóm ứng dụng sản xuất trong slide?",
+      "prompt": "Nhà máy lắp cảm biến để giảm phế phẩm. Chỉ số nào kiểm chứng trực tiếp mục tiêu khi sản lượng giữa các ca khác nhau?",
       "choices": [
         {
           "id": "A",
-          "text": "Tăng phát thải, giữ nguyên sản phẩm, giảm theo dõi nhu cầu"
+          "text": "Số bản tin đo trung bình mỗi phút"
         },
         {
           "id": "B",
-          "text": "Tăng chất thải, tách dữ liệu vận hành, bỏ cảnh báo an toàn"
+          "text": "Số máy đã có cảm biến trong ca"
         },
         {
           "id": "C",
-          "text": "Tắt giám sát, chỉ kiểm tra tồn kho và thay công tơ nước"
+          "text": "Tỷ lệ thời gian dashboard có kết nối"
         },
         {
           "id": "D",
-          "text": "Cải tiến sản phẩm, đáp ứng nhu cầu, giảm chi phí, nâng an toàn"
+          "text": "Tỷ lệ sản phẩm lỗi trên số đã sản xuất"
         }
       ],
       "correctChoiceId": "D",
-      "explanation": "IoT hỗ trợ cải tiến sản phẩm và phản ứng linh hoạt theo nhu cầu thị trường.",
+      "explanation": "So sánh tỷ lệ phế phẩm trước và sau triển khai đánh giá trực tiếp hiệu quả sản xuất. Chương còn nêu an toàn, chi phí, sử dụng tài nguyên và cải tiến sản phẩm.",
       "sourceRefs": [
         {
           "sourceId": "chuong-01",
@@ -1516,27 +1516,27 @@
       "topicId": "chuong-01-muc-03",
       "type": "single_choice",
       "difficulty": "thong-hieu",
-      "prompt": "Cặp nào ghép đúng sản phẩm thương mại trong slide với công dụng chính?",
+      "prompt": "Thành phố muốn thu gom theo trạng thái thực tế của từng thùng rác thông minh. Đầu vào nào sát mục tiêu nhất?",
       "choices": [
         {
           "id": "A",
-          "text": "Smart Lighting theo dõi giá điện lưới, Smart Gardening kiểm soát xe ra vào"
+          "text": "Dân số và diện tích của cả phường"
         },
         {
           "id": "B",
-          "text": "Smart Weather Station đo môi trường, Smart Garbage Can hỗ trợ quản lý rác"
+          "text": "Mức đầy và định danh từng thùng"
         },
         {
           "id": "C",
-          "text": "Smart Slow Cooker đo độ ẩm đất, Smart Weather Station mở khóa cửa"
+          "text": "Tổng số xe và lịch giao ca tài xế"
         },
         {
           "id": "D",
-          "text": "Smart A/C đo đường huyết, Smart Sleep System giám sát cấp nước"
+          "text": "Tổng lượng rác tại bãi cuối tháng"
         }
       ],
       "correctChoiceId": "B",
-      "explanation": "Trạm thời tiết thu số đo môi trường. Thùng rác thông minh hỗ trợ quản lý chất thải.",
+      "explanation": "Cần biết thùng nào sắp đầy để bố trí thu gom theo nhu cầu.",
       "sourceRefs": [
         {
           "sourceId": "chuong-01",
@@ -1556,19 +1556,19 @@
       "choices": [
         {
           "id": "A",
-          "text": "Trùng lặp đơn vị đo trên một dashboard"
+          "text": "Sự khác biệt về tần suất sao lưu"
         },
         {
           "id": "B",
-          "text": "Có nhiều chuẩn công nghệ khác nhau"
+          "text": "Sự khác biệt giữa các chuẩn giao tiếp"
         },
         {
           "id": "C",
-          "text": "Thiếu chỉ số đo của một cảm biến hỏng"
+          "text": "Sự khác biệt về số ngày lưu lịch sử"
         },
         {
           "id": "D",
-          "text": "Thay đổi lịch bảo trì tại một tòa nhà"
+          "text": "Sự khác biệt về lịch hiệu chuẩn đầu đo"
         }
       ],
       "correctChoiceId": "B",
@@ -1592,7 +1592,7 @@
       "choices": [
         {
           "id": "A",
-          "text": "Độ sáng giao diện và hình thức enclosure"
+          "text": "Độ trễ và tính sẵn sàng"
         },
         {
           "id": "B",
@@ -1600,11 +1600,11 @@
         },
         {
           "id": "C",
-          "text": "Độ phân giải hình ảnh và dung lượng pin"
+          "text": "Liên thông và khả năng mở rộng"
         },
         {
           "id": "D",
-          "text": "Kích cỡ anten và sơ đồ chân"
+          "text": "Định tuyến và chất lượng dịch vụ"
         }
       ],
       "correctChoiceId": "B",
@@ -1624,27 +1624,27 @@
       "topicId": "chuong-01-muc-03",
       "type": "single_choice",
       "difficulty": "thong-hieu",
-      "prompt": "Nhận định nào phản ánh thách thức quản trị IoT theo bài giảng?",
+      "prompt": "Nhiều hãng vận hành thiết bị trong một đô thị. Khi một bên đổi chuẩn kết nối, việc nào thuộc quản trị phối hợp?",
       "choices": [
         {
           "id": "A",
-          "text": "Chỉ thiết bị ngoài Internet mới cần chính sách quản trị"
+          "text": "Thay anten của riêng một cảm biến"
         },
         {
           "id": "B",
-          "text": "Công nghệ đổi nhanh, quản trị phải thích ứng trong khi thiếu cơ quan điều hành chung"
+          "text": "Thống nhất quy trình chuyển đổi giữa các bên"
         },
         {
           "id": "C",
-          "text": "Quản trị chủ yếu là xác định màu giao diện người dùng"
+          "text": "Hiệu chỉnh đầu đo ở một điểm lắp"
         },
         {
           "id": "D",
-          "text": "Chuẩn kỹ thuật thống nhất toàn cầu nên việc quản trị đã hoàn tất"
+          "text": "Đổi chu kỳ lấy mẫu của một nút thử nghiệm"
         }
       ],
       "correctChoiceId": "B",
-      "explanation": "Slide chỉ ra tốc độ đổi mới nhanh, thiếu điều phối chung và rủi ro qua Internet.",
+      "explanation": "Thay đổi chuẩn liên quan đến nhiều bên, nên cần thống nhất quy trình và trách nhiệm chuyển đổi.",
       "sourceRefs": [
         {
           "sourceId": "chuong-01",

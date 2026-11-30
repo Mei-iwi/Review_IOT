@@ -86,23 +86,23 @@
       "topicId": "chuong-02-muc-01",
       "type": "single_choice",
       "difficulty": "thong-hieu",
-      "prompt": "Kiến trúc có fog khác mô hình thiết bị kết nối trực tiếp với cloud ở điểm nào?",
+      "prompt": "Đường truyền lên cloud có độ trễ cao. Với kiến trúc fog, phép tổng hợp số đo ban đầu có thể chạy ở đâu để bớt phụ thuộc đường truyền này?",
       "choices": [
         {
           "id": "A",
-          "text": "Thay nút cloud bằng một cảm biến vật lý"
+          "text": "Tại ứng dụng sau khi đọc kho cloud"
         },
         {
           "id": "B",
-          "text": "Có tầng cảm biến phía sau giao diện người dùng"
+          "text": "Tại dịch vụ sau khi cloud nhận mẫu"
         },
         {
           "id": "C",
-          "text": "Có nút trung gian gần thiết bị để xử lý hoặc tổng hợp dữ liệu"
+          "text": "Tại nút gần các cảm biến"
         },
         {
           "id": "D",
-          "text": "Chuyển toàn bộ xử lý về trình duyệt người dùng"
+          "text": "Tại trình duyệt đọc báo cáo từ cloud"
         }
       ],
       "correctChoiceId": "C",
@@ -198,15 +198,15 @@
       "choices": [
         {
           "id": "A",
-          "text": "Ethernet"
+          "text": "Wi-Fi hạ tầng"
         },
         {
           "id": "B",
-          "text": "GSM"
+          "text": "LTE-A"
         },
         {
           "id": "C",
-          "text": "LTE-A"
+          "text": "GSM"
         },
         {
           "id": "D",
@@ -236,19 +236,19 @@
       "topicId": "chuong-02-muc-01",
       "type": "single_choice",
       "difficulty": "thong-hieu",
-      "prompt": "Công nghệ nào trong slide hỗ trợ kết nối ngang hàng giữa hai thiết bị Wi-Fi?",
+      "prompt": "Hai thiết bị cần truyền dữ liệu trực tiếp qua Wi-Fi khi không có access point riêng. Công nghệ nào ở slide đáp ứng yêu cầu?",
       "choices": [
         {
           "id": "A",
-          "text": "NFC tag thụ động"
+          "text": "Wi-Fi hạ tầng"
         },
         {
           "id": "B",
-          "text": "GSM"
+          "text": "Bluetooth Low Energy"
         },
         {
           "id": "C",
-          "text": "LTE-A"
+          "text": "Mạng di động GSM"
         },
         {
           "id": "D",
@@ -272,23 +272,23 @@
       "topicId": "chuong-02-muc-01",
       "type": "single_choice",
       "difficulty": "nhan-biet",
-      "prompt": "RFID hoạt động theo nguyên lý tổng quát nào?",
+      "prompt": "Kho gắn thẻ RFID lên từng kiện. Khi kiện đi qua cổng, thao tác nào tạo dữ liệu nhận dạng?",
       "choices": [
         {
           "id": "A",
-          "text": "Đầu đọc trao đổi tín hiệu vô tuyến với thẻ để nhận dạng đối tượng"
+          "text": "Đầu đọc thu định danh vô tuyến của thẻ"
         },
         {
           "id": "B",
-          "text": "Thiết bị nhận dạng dựa vào số cổng mạng"
+          "text": "Camera giải mã nhãn in trên mặt kiện"
         },
         {
           "id": "C",
-          "text": "Cảm biến khí suy ra đối tượng từ nồng độ CO₂"
+          "text": "Gateway suy mã kiện từ thời điểm đi qua"
         },
         {
           "id": "D",
-          "text": "Máy chủ suy ra đối tượng từ màu màn hình"
+          "text": "Máy chủ suy mã kiện từ cường độ Wi-Fi"
         }
       ],
       "correctChoiceId": "A",
@@ -384,11 +384,11 @@
       "choices": [
         {
           "id": "A",
-          "text": "Luôn dưới 0,2 m"
+          "text": "2 cm đến 20 cm"
         },
         {
           "id": "B",
-          "text": "Chỉ từ 1 đến 100 m"
+          "text": "1 m đến 10 m"
         },
         {
           "id": "C",
@@ -396,7 +396,7 @@
         },
         {
           "id": "D",
-          "text": "Luôn chính xác 200 m"
+          "text": "10 m đến 100 m"
         }
       ],
       "correctChoiceId": "C",
@@ -416,23 +416,23 @@
       "topicId": "chuong-02-muc-01",
       "type": "single_choice",
       "difficulty": "van-dung",
-      "prompt": "Kho cần đọc thẻ hàng ở khoảng cách lớn hơn thao tác chạm thẻ thanh toán. Cách chọn nào phù hợp?",
+      "prompt": "Kho muốn kiểm kê từ xa vài mét, còn quầy cần thao tác chạm gần. Cặp triển khai nào phù hợp theo thứ tự?",
       "choices": [
         {
           "id": "A",
-          "text": "Dùng NFC đọc hàng từ xa hàng trăm mét, dùng RFID chỉ khi chạm"
+          "text": "NFC cho kho, RFID UHF cho quầy"
         },
         {
           "id": "B",
-          "text": "Dùng GSM để thay thẻ NFC trong ví chạm"
+          "text": "NFC cho kho, NFC cho quầy"
         },
         {
           "id": "C",
-          "text": "Chọn NFC vì phạm vi luôn bằng phạm vi mọi loại RFID"
+          "text": "RFID LF tầm ngắn cho kho, NFC cho quầy"
         },
         {
           "id": "D",
-          "text": "Dùng RFID thích hợp cho kiểm kê, dùng NFC 13,56 MHz cho thao tác chạm gần"
+          "text": "RFID UHF cho kho, NFC cho quầy"
         }
       ],
       "correctChoiceId": "D",
@@ -524,27 +524,27 @@
       "topicId": "chuong-02-muc-01",
       "type": "single_choice",
       "difficulty": "thong-hieu",
-      "prompt": "Thông số nào phản ánh các dải Wi-Fi và phạm vi được minh họa trong slide?",
+      "prompt": "Theo thông số minh họa của slide, cặp dải tần và khoảng cách nào được liệt kê cho Wi-Fi?",
       "choices": [
         {
           "id": "A",
-          "text": "120–150 kHz, phạm vi đúng 200 m"
+          "text": "2,4 GHz và khoảng 1 km"
         },
         {
           "id": "B",
-          "text": "2,4 GHz, 3,6 GHz và 4,9/5 GHz, phạm vi thường gặp tới khoảng 100 m"
+          "text": "2,4 GHz và khoảng 100 m"
         },
         {
           "id": "C",
-          "text": "13,56 MHz, phạm vi luôn dưới 0,2 m"
+          "text": "13,56 MHz và khoảng 100 m"
         },
         {
           "id": "D",
-          "text": "900 MHz và 1,8 GHz, phạm vi cố định 1 km"
+          "text": "900 MHz và khoảng 10 m"
         }
       ],
       "correctChoiceId": "B",
-      "explanation": "Các dải và phạm vi này là giá trị minh họa, phụ thuộc môi trường và cấu hình thực tế.",
+      "explanation": "Slide liệt kê 2,4 GHz, 3,6 GHz và 4,9/5 GHz, với khoảng cách minh họa cỡ 100 m. Khoảng phủ thực tế phụ thuộc môi trường và thiết bị.",
       "sourceRefs": [
         {
           "sourceId": "chuong-02",
@@ -668,27 +668,27 @@
       "topicId": "chuong-02-muc-01",
       "type": "single_choice",
       "difficulty": "thong-hieu",
-      "prompt": "Nhận định nào phân biệt đúng các công nghệ bổ sung trong slide?",
+      "prompt": "Một nút dùng PLC trong tòa nhà, nút khác dùng Ethernet qua cáp xoắn đôi. Môi trường truyền của hai nút lần lượt là gì?",
       "choices": [
         {
           "id": "A",
-          "text": "QR Code cung cấp truyền tải TCP trên đường điện"
+          "text": "Cáp mạng và đường dây điện"
         },
         {
           "id": "B",
-          "text": "Ethernet có thể dùng cáp mạng, PLC dùng đường điện, QR Code dùng nhận dạng bằng hình ảnh"
+          "text": "Đường dây điện và cáp mạng"
         },
         {
           "id": "C",
-          "text": "Ethernet và PLC đều là ví thanh toán trường gần"
+          "text": "Cáp đồng trục và đường dây điện"
         },
         {
           "id": "D",
-          "text": "Zigbee, Z-Wave và 802.15.4 là API web đọc mã QR"
+          "text": "Đường dây điện và cáp quang"
         }
       ],
       "correctChoiceId": "B",
-      "explanation": "Các ví dụ trải từ kết nối hữu tuyến, vô tuyến đến cách nhận dạng.",
+      "explanation": "PLC tận dụng hệ thống dây điện. Liên kết Ethernet trong tình huống dùng cáp mạng xoắn đôi.",
       "sourceRefs": [
         {
           "sourceId": "chuong-02",
@@ -704,23 +704,23 @@
       "topicId": "chuong-02-muc-02",
       "type": "single_choice",
       "difficulty": "thong-hieu",
-      "prompt": "Trong sơ đồ nền tảng IoT có REST API, MQTT và CoAP, rules engine giữ vai trò gì?",
+      "prompt": "Nền tảng đã nhận mẫu nhiệt độ. Khối nào so sánh mẫu với quy tắc và quyết định tạo cảnh báo?",
       "choices": [
         {
           "id": "A",
-          "text": "Thay dải tần của tất cả mạng truy cập"
+          "text": "Endpoint nhận dữ liệu"
         },
         {
           "id": "B",
-          "text": "Thay cảm biến để trực tiếp đo nhiệt độ"
+          "text": "Kho lưu chuỗi thời gian"
         },
         {
           "id": "C",
-          "text": "Áp dụng quy tắc xử lý sau khi nền tảng nhận dữ liệu"
+          "text": "Rules engine"
         },
         {
           "id": "D",
-          "text": "Cấp nguồn cho mọi thiết bị đo"
+          "text": "Giao diện hiển thị số đo"
         }
       ],
       "correctChoiceId": "C",
@@ -780,15 +780,15 @@
       "choices": [
         {
           "id": "A",
-          "text": "CoAP và MQTT cùng dùng UDP"
+          "text": "CoAP dùng TCP, MQTT dùng UDP"
         },
         {
           "id": "B",
-          "text": "CoAP và MQTT cùng dùng NFC"
+          "text": "CoAP và MQTT cùng dùng UDP"
         },
         {
           "id": "C",
-          "text": "CoAP dùng TCP, MQTT dùng UDP"
+          "text": "CoAP và MQTT cùng dùng TCP"
         },
         {
           "id": "D",
@@ -848,23 +848,23 @@
       "topicId": "chuong-02-muc-02",
       "type": "single_choice",
       "difficulty": "thong-hieu",
-      "prompt": "Trong bảng, RESTful HTTP có mô hình và định dạng thường dùng nào?",
+      "prompt": "Client gọi REST API qua HTTP để lấy số đo. Cặp nào mô tả mô hình trao đổi và một định dạng phản hồi thường gặp?",
       "choices": [
         {
           "id": "A",
-          "text": "Publish/subscribe và chỉ dữ liệu nhị phân"
+          "text": "Phát/đăng ký và JSON"
         },
         {
           "id": "B",
-          "text": "Client–server theo yêu cầu/phản hồi, thường dùng JSON hoặc XML"
+          "text": "Yêu cầu/phản hồi và JSON"
         },
         {
           "id": "C",
-          "text": "Nhắn tin hiện diện và bắt buộc dùng MQTT payload"
+          "text": "Yêu cầu/phản hồi và khung PUBLISH"
         },
         {
           "id": "D",
-          "text": "Điều khiển tầng vật lý và chỉ tín hiệu tương tự"
+          "text": "Phát/đăng ký và khung CONNACK"
         }
       ],
       "correctChoiceId": "B",
@@ -884,11 +884,11 @@
       "topicId": "chuong-02-muc-02",
       "type": "single_choice",
       "difficulty": "van-dung",
-      "prompt": "Một nút nhỏ cần cung cấp tài nguyên trạng thái theo mô hình request/response với định dạng nhẹ. Theo bảng so sánh, giao thức nào sát yêu cầu nhất?",
+      "prompt": "Nút hạn chế tài nguyên cần cung cấp tài nguyên trạng thái theo yêu cầu/phản hồi qua UDP. Theo bảng so sánh, chọn giao thức nào?",
       "choices": [
         {
           "id": "A",
-          "text": "AMQP"
+          "text": "MQTT"
         },
         {
           "id": "B",
@@ -896,7 +896,7 @@
         },
         {
           "id": "C",
-          "text": "MQTT"
+          "text": "RESTful HTTP trên TCP"
         },
         {
           "id": "D",
@@ -924,15 +924,15 @@
       "choices": [
         {
           "id": "A",
-          "text": "Client tạo cả request và response rồi giữ lại"
-        },
-        {
-          "id": "B",
           "text": "Server gửi request, client trả response"
         },
         {
+          "id": "B",
+          "text": "Client gửi request, client tạo response"
+        },
+        {
           "id": "C",
-          "text": "Server tạo cả request và response rồi gửi cùng chiều"
+          "text": "Server gửi request, server tạo response"
         },
         {
           "id": "D",
@@ -966,27 +966,27 @@
       "topicId": "chuong-02-muc-02",
       "type": "single_choice",
       "difficulty": "thong-hieu",
-      "prompt": "Trong ví dụ Smart Locker, tổ hợp nào mô tả đúng các thành phần?",
+      "prompt": "Tủ Smart Locker cần đọc thẻ khi người dùng mở ngăn. Thành phần nào trực tiếp thu mã thẻ?",
       "choices": [
         {
           "id": "A",
-          "text": "Back-end và web front-end, bộ điều khiển Android, ATmega2560 và đầu đọc RFID"
+          "text": "Đầu đọc RFID"
         },
         {
           "id": "B",
-          "text": "Cảm biến pH, MQTTBox, máy in và cảm biến mưa"
+          "text": "Bộ điều khiển Android"
         },
         {
           "id": "C",
-          "text": "Bộ phát GSM, bộ đo điện, camera IP và GPS"
+          "text": "Dịch vụ back-end"
         },
         {
           "id": "D",
-          "text": "Flask, cảm biến khí, bơm và bộ ghi NVR"
+          "text": "Web front-end"
         }
       ],
       "correctChoiceId": "A",
-      "explanation": "Hình phân biệt ứng dụng, bộ điều khiển tủ và đầu đọc nhận dạng RFID.",
+      "explanation": "Đầu đọc RFID nhận mã từ thẻ. Bộ điều khiển Android và ATmega2560 phối hợp với phần mềm back-end và giao diện web trong ví dụ tủ.",
       "sourceRefs": [
         {
           "sourceId": "chuong-02",
@@ -1006,19 +1006,19 @@
       "choices": [
         {
           "id": "A",
-          "text": "PUT với Content-Type text/css"
+          "text": "POST, application/x-www-form-urlencoded, UTF-8"
         },
         {
           "id": "B",
-          "text": "POST với Content-Type application/json và UTF-8"
+          "text": "POST, application/json, UTF-8"
         },
         {
           "id": "C",
-          "text": "DELETE với Content-Type audio/wav"
+          "text": "GET, application/json, UTF-8"
         },
         {
           "id": "D",
-          "text": "GET với Content-Type image/png"
+          "text": "POST, text/plain, UTF-16"
         }
       ],
       "correctChoiceId": "B",
@@ -1038,27 +1038,27 @@
       "topicId": "chuong-02-muc-02",
       "type": "single_choice",
       "difficulty": "thong-hieu",
-      "prompt": "Connect timeout và read timeout kiểm soát hai khoảng nào?",
+      "prompt": "Một lần gọi HTTP thiết lập kết nối thành công nhưng máy chủ chậm trả nội dung. Tham số nào giới hạn thời gian đợi đọc?",
       "choices": [
         {
           "id": "A",
-          "text": "Số lần đăng ký topic và số queue"
+          "text": "Connect timeout"
         },
         {
           "id": "B",
-          "text": "Chu kỳ lấy mẫu và số mẫu trong bộ lọc"
+          "text": "Thời gian lưu cache"
         },
         {
           "id": "C",
-          "text": "Thời gian chờ thiết lập kết nối và thời gian chờ đọc dữ liệu"
+          "text": "Read timeout"
         },
         {
           "id": "D",
-          "text": "Số trường JSON và chiều dài từng trường"
+          "text": "Chu kỳ gửi số đo"
         }
       ],
       "correctChoiceId": "C",
-      "explanation": "Hai timeout áp dụng cho hai giai đoạn của kết nối HTTP.",
+      "explanation": "Connect timeout áp dụng khi thiết lập kết nối. Read timeout liên quan đến thời gian chờ dữ liệu trong bước đọc.",
       "sourceRefs": [
         {
           "sourceId": "chuong-02",
@@ -1078,19 +1078,19 @@
       "choices": [
         {
           "id": "A",
-          "text": "deviceId, qrCodeId và qrCodeValue"
+          "text": "deviceId, qrCodeId, qrCodeValue"
         },
         {
           "id": "B",
-          "text": "ssid, pin và dutyCycle"
+          "text": "deviceId, qrCodeId, statusCode"
         },
         {
           "id": "C",
-          "text": "routingKey, exchange và callback"
+          "text": "deviceId, statusCode, responseBody"
         },
         {
           "id": "D",
-          "text": "hostname, qos và topic"
+          "text": "qrCodeId, responseBody, qrCodeValue"
         }
       ],
       "correctChoiceId": "A",
@@ -1110,27 +1110,27 @@
       "topicId": "chuong-02-muc-02",
       "type": "single_choice",
       "difficulty": "van-dung",
-      "prompt": "Ứng dụng cần gửi JSON rồi đọc nội dung khi nhận HTTP_OK. Luồng nào khớp ví dụ?",
+      "prompt": "Ứng dụng Android đã ghi JSON vào output stream. Theo ví dụ, trước khi đọc nội dung thành công, cần kiểm tra giá trị nào?",
       "choices": [
         {
           "id": "A",
-          "text": "Đọc input stream trước, bỏ kiểm tra phản hồi, rồi ghi mã HTTP vào JSON"
+          "text": "Độ dài JSON đã ghi"
         },
         {
           "id": "B",
-          "text": "Đăng ký topic để thay việc đọc phản hồi HTTP"
+          "text": "Cổng nguồn của client"
         },
         {
           "id": "C",
-          "text": "Ghi JSON vào output stream, kiểm tra mã phản hồi, đọc input stream khi thành công"
+          "text": "Mã phản hồi HTTP"
         },
         {
           "id": "D",
-          "text": "Ghi JSON vào input stream rồi đợi callback GPIO"
+          "text": "Dung lượng bộ đệm gửi"
         }
       ],
       "correctChoiceId": "C",
-      "explanation": "Output stream ghi thân request. Input stream đọc nội dung phản hồi thành công.",
+      "explanation": "Ví dụ kiểm tra mã phản hồi bằng HTTP_OK rồi mới đọc input stream ở nhánh thành công.",
       "sourceRefs": [
         {
           "sourceId": "chuong-02",
@@ -1182,23 +1182,23 @@
       "topicId": "chuong-02-muc-03",
       "type": "single_choice",
       "difficulty": "nhan-biet",
-      "prompt": "Mô hình trao đổi dùng trong MQTT là gì?",
+      "prompt": "Cảm biến gửi một số đo lên broker dù không biết địa chỉ các màn hình cần nhận. Kiểu trao đổi nào mô tả trường hợp này?",
       "choices": [
         {
           "id": "A",
-          "text": "Client chỉ đọc tệp dùng chung"
+          "text": "Yêu cầu/phản hồi trực tiếp"
         },
         {
           "id": "B",
-          "text": "Kết nối điểm-điểm bằng lời gọi hàm"
+          "text": "Thăm dò từng nguồn theo lịch"
         },
         {
           "id": "C",
-          "text": "Chỉ yêu cầu và phản hồi mỗi lần tải trang"
+          "text": "Truyền điểm-điểm tới từng màn hình"
         },
         {
           "id": "D",
-          "text": "Publish/subscribe qua broker"
+          "text": "Publish/subscribe"
         }
       ],
       "correctChoiceId": "D",
@@ -1218,23 +1218,23 @@
       "topicId": "chuong-02-muc-03",
       "type": "single_choice",
       "difficulty": "thong-hieu",
-      "prompt": "Vì sao MQTT thích hợp cho nhiều bài toán có băng thông hạn chế?",
+      "prompt": "Trên đường truyền hẹp, hệ thống có số đo thường và sự kiện quan trọng. Đặc điểm nào của MQTT cho phép cân nhắc chi phí xác nhận cho từng loại bản tin?",
       "choices": [
         {
           "id": "A",
-          "text": "Giao thức nhẹ và cho phép chọn mức chất lượng dịch vụ"
+          "text": "Chọn QoS cho bản tin"
         },
         {
           "id": "B",
-          "text": "Bắt buộc gửi toàn bộ cơ sở dữ liệu sau mỗi số đo"
+          "text": "Đặt tên topic ngắn hơn"
         },
         {
           "id": "C",
-          "text": "Yêu cầu duy trì luồng video liên tục"
+          "text": "Dùng chung một client ID"
         },
         {
           "id": "D",
-          "text": "Bảo đảm truyền ngay cho thiết bị không bao giờ kết nối"
+          "text": "Đổi cổng nghe của broker"
         }
       ],
       "correctChoiceId": "A",
@@ -1254,19 +1254,19 @@
       "topicId": "chuong-02-muc-03",
       "type": "single_choice",
       "difficulty": "van-dung",
-      "prompt": "A và B đều đang kết nối với broker MQTT, mỗi client có một đăng ký thường cho topic nhà/nhiet-do. Nếu C gửi thành công một bản tin tới topic đó, ai sẽ nhận được?",
+      "prompt": "A và B đã đăng ký độc lập cùng topic trên broker. A đăng ký trước B. Cả hai còn kết nối khi một bản tin phù hợp được phân phối thành công. Ai nhận bản tin?",
       "choices": [
         {
           "id": "A",
-          "text": "Mọi client dù theo dõi topic khác"
+          "text": "Riêng A"
         },
         {
           "id": "B",
-          "text": "Yêu cầu C kết nối thẳng tới A và B"
+          "text": "Riêng B"
         },
         {
           "id": "C",
-          "text": "Chỉ client subscribe sau cùng"
+          "text": "A hoặc B theo lượt"
         },
         {
           "id": "D",
@@ -1298,19 +1298,19 @@
       "choices": [
         {
           "id": "A",
-          "text": "Máy tính gửi thẳng tới cảm biến để cảm biến phát tiếp"
+          "text": "Broker phát, cảm biến phân phối"
         },
         {
           "id": "B",
-          "text": "Cảm biến phát lên broker, broker phân phối cho thiết bị đã đăng ký"
+          "text": "Cảm biến phát, broker phân phối"
         },
         {
           "id": "C",
-          "text": "Broker tự đo nhiệt độ, cảm biến chuyển tiếp cho điện thoại"
+          "text": "Máy tính phát, broker phân phối"
         },
         {
           "id": "D",
-          "text": "Điện thoại phát lên máy tính, máy tính cập nhật cảm biến"
+          "text": "Cảm biến phát, điện thoại phân phối"
         }
       ],
       "correctChoiceId": "B",
@@ -1340,15 +1340,15 @@
       "topicId": "chuong-02-muc-03",
       "type": "single_choice",
       "difficulty": "nhan-biet",
-      "prompt": "Công cụ nào được slide dùng để minh họa thao tác MQTT?",
+      "prompt": "Trong buổi thực hành ở slide, công cụ nào được dùng như MQTT client để thử publish và subscribe?",
       "choices": [
         {
           "id": "A",
-          "text": "RPi.GPIO"
+          "text": "RabbitMQ Management"
         },
         {
           "id": "B",
-          "text": "Boards Manager"
+          "text": "Arduino Serial Monitor"
         },
         {
           "id": "C",
@@ -1356,7 +1356,7 @@
         },
         {
           "id": "D",
-          "text": "Flask"
+          "text": "Bảng Network của trình duyệt"
         }
       ],
       "correctChoiceId": "C",
@@ -1382,23 +1382,23 @@
       "topicId": "chuong-02-muc-03",
       "type": "single_choice",
       "difficulty": "nhan-biet",
-      "prompt": "QoS 0 có nghĩa gì ở lớp giao thức MQTT?",
+      "prompt": "Một bản PUBLISH QoS 0 bị mất trước khi đến broker. Ở lớp MQTT, bên gửi chờ phản hồi nào cho bản tin đó?",
       "choices": [
         {
           "id": "A",
-          "text": "Gửi đúng một lần theo cơ chế bốn bước"
+          "text": "Chờ PUBACK rồi kết thúc"
         },
         {
           "id": "B",
-          "text": "Chỉ gửi lại sau khi client nhận đúng hai bản sao"
+          "text": "Chờ PUBREC để gửi PUBREL"
         },
         {
           "id": "C",
-          "text": "Gửi tối đa một lần, không có xác nhận MQTT cho bản tin publish đó"
+          "text": "Không chờ xác nhận"
         },
         {
           "id": "D",
-          "text": "Gửi ít nhất một lần và bắt buộc có phản hồi ứng dụng"
+          "text": "Chờ PUBCOMP để gửi lại PUBLISH"
         }
       ],
       "correctChoiceId": "C",
@@ -1418,27 +1418,27 @@
       "topicId": "chuong-02-muc-03",
       "type": "single_choice",
       "difficulty": "van-dung",
-      "prompt": "Một hệ thống nhận số đo với QoS 1. Tình huống nào cần tính đến?",
+      "prompt": "Dịch vụ cộng số kiện từ từng sự kiện MQTT QoS 1, mỗi sự kiện có mã riêng. Muốn tránh cộng thừa khi nối lại, nên xử lý thế nào?",
       "choices": [
         {
           "id": "A",
-          "text": "Client đang kết nối ổn định sẽ không nhận được dữ liệu"
+          "text": "Cộng theo số lần callback được gọi"
         },
         {
           "id": "B",
-          "text": "Một bản tin luôn đến đúng một lần do có xác nhận"
+          "text": "Bỏ sự kiện đầu của mọi phiên mới"
         },
         {
           "id": "C",
-          "text": "Mỗi bản tin bắt buộc đi qua bốn bước bắt tay"
+          "text": "Gộp các sự kiện có cùng tên topic"
         },
         {
           "id": "D",
-          "text": "Một bản tin có thể đến nhiều lần, nên xử lý trùng khi cần"
+          "text": "Kiểm tra mã sự kiện đã xử lý"
         }
       ],
       "correctChoiceId": "D",
-      "explanation": "QoS 1 đảm bảo ít nhất một lần trên chặng truyền và có thể tạo bản sao khi gửi lại.",
+      "explanation": "QoS 1 cho phép giao trùng. Dùng mã sự kiện giúp phân biệt bản gửi lại với một sự kiện mới cùng topic.",
       "sourceRefs": [
         {
           "sourceId": "chuong-02",
@@ -1454,11 +1454,11 @@
       "topicId": "chuong-02-muc-03",
       "type": "single_choice",
       "difficulty": "thong-hieu",
-      "prompt": "QoS nào đảm bảo chuyển giao đúng một lần trên chặng MQTT với cơ chế bốn bước?",
+      "prompt": "Đối với một lần publish tới bên nhận kế tiếp, QoS nào của MQTT dùng đúng chuỗi PUBLISH, PUBREC, PUBREL, PUBCOMP?",
       "choices": [
         {
           "id": "A",
-          "text": "QoS 0"
+          "text": "QoS 1 với retain"
         },
         {
           "id": "B",
@@ -1466,15 +1466,15 @@
         },
         {
           "id": "C",
-          "text": "QoS 3"
+          "text": "QoS 0 với retain"
         },
         {
           "id": "D",
-          "text": "QoS 1"
+          "text": "QoS 1 không retain"
         }
       ],
       "correctChoiceId": "B",
-      "explanation": "QoS 2 thêm lượt trao đổi để đạt ngữ nghĩa exactly once của giao thức.",
+      "explanation": "QoS 2 dùng bốn gói PUBLISH, PUBREC, PUBREL, PUBCOMP để chuyển giao đúng một lần trên chặng MQTT. Retain điều khiển lưu bản tin theo topic.",
       "sourceRefs": [
         {
           "sourceId": "chuong-02",
@@ -1490,23 +1490,23 @@
       "topicId": "chuong-02-muc-03",
       "type": "single_choice",
       "difficulty": "van-dung",
-      "prompt": "Ứng dụng gửi telemetry rất dày, mẫu mới nhanh chóng thay mẫu cũ và có thể bỏ lỡ vài mẫu. QoS nào giảm số trao đổi MQTT nhất?",
+      "prompt": "Hệ thống gửi 100 mẫu nhiệt độ, mỗi mẫu thay thế nhanh mẫu cũ. Cấu hình nào có ít trao đổi xác nhận MQTT nhất cho 100 lần publish?",
       "choices": [
         {
           "id": "A",
-          "text": "Buộc subscriber trả mã nghiệp vụ sau từng bản tin"
+          "text": "90 mẫu QoS 0, 10 mẫu QoS 1"
         },
         {
           "id": "B",
-          "text": "QoS 2"
+          "text": "90 mẫu QoS 1, 10 mẫu QoS 0"
         },
         {
           "id": "C",
-          "text": "QoS 0"
+          "text": "100 mẫu ở QoS 0"
         },
         {
           "id": "D",
-          "text": "QoS 1"
+          "text": "100 mẫu ở QoS 1"
         }
       ],
       "correctChoiceId": "C",
@@ -1562,27 +1562,27 @@
       "topicId": "chuong-02-muc-04",
       "type": "single_choice",
       "difficulty": "nhan-biet",
-      "prompt": "RabbitMQ đóng vai trò nào trong ví dụ AMQP?",
+      "prompt": "Tại RabbitMQ, producer đã gửi xong nhưng consumer tạm ngừng đọc. Nếu bản tin đã được định tuyến và còn hiệu lực, nó chờ ở đâu?",
       "choices": [
         {
           "id": "A",
-          "text": "Bộ điều khiển nhiệt độ nhận tín hiệu analog"
+          "text": "Binding của exchange"
         },
         {
           "id": "B",
-          "text": "Broker trung gian điều phối và lưu thông điệp theo hàng đợi"
+          "text": "Queue đã nhận bản tin"
         },
         {
           "id": "C",
-          "text": "Giao diện người dùng thay vai trò producer"
+          "text": "Routing key của producer"
         },
         {
           "id": "D",
-          "text": "Đầu đọc RFID tại cửa"
+          "text": "Bộ đệm hiển thị của consumer"
         }
       ],
       "correctChoiceId": "B",
-      "explanation": "Producer gửi bản tin, broker định tuyến vào hàng đợi và consumer nhận. Lưu được qua lần khởi động lại còn phụ thuộc cấu hình hàng đợi và bản tin.",
+      "explanation": "Queue giữ bản tin đợi consumer. Binding xác định đường định tuyến vào queue.",
       "sourceRefs": [
         {
           "sourceId": "chuong-02",
@@ -1602,7 +1602,7 @@
       "choices": [
         {
           "id": "A",
-          "text": "Consumer"
+          "text": "Producer"
         },
         {
           "id": "B",
@@ -1610,7 +1610,7 @@
         },
         {
           "id": "C",
-          "text": "Trình duyệt"
+          "text": "Consumer"
         },
         {
           "id": "D",
@@ -1644,27 +1644,27 @@
       "topicId": "chuong-02-muc-04",
       "type": "single_choice",
       "difficulty": "nhan-biet",
-      "prompt": "Bốn kiểu exchange được chương giới thiệu là gì?",
+      "prompt": "Một hệ thống dùng đủ bốn kiểu exchange trong slide. Ba kiểu đầu là direct, topic và headers. Kiểu thứ tư là gì?",
       "choices": [
         {
           "id": "A",
-          "text": "direct, queue, broadcast, consumer"
+          "text": "default queue"
         },
         {
           "id": "B",
-          "text": "headers, client, server, IP"
+          "text": "routing key"
         },
         {
           "id": "C",
-          "text": "fanout, publisher, QoS, REST"
+          "text": "binding"
         },
         {
           "id": "D",
-          "text": "direct, topic, fanout, headers"
+          "text": "fanout"
         }
       ],
       "correctChoiceId": "D",
-      "explanation": "Đây là bốn kiểu exchange trong slide.",
+      "explanation": "Bốn kiểu là direct, topic, fanout và headers. Binding nối exchange với queue, routing key là khóa dùng khi định tuyến.",
       "sourceRefs": [
         {
           "sourceId": "chuong-02",
@@ -1716,27 +1716,27 @@
       "topicId": "chuong-02-muc-04",
       "type": "single_choice",
       "difficulty": "thong-hieu",
-      "prompt": "Khi nào nên chọn direct exchange thay cho topic exchange?",
+      "prompt": "Exchange nhận các routing key kho.a.nhiet và kho.b.nhiet. Queue phải nhận theo mẫu kho.*.nhiet. Loại exchange nào hỗ trợ mẫu này?",
       "choices": [
         {
           "id": "A",
-          "text": "Khi chỉ dựa vào thuộc tính header"
+          "text": "direct"
         },
         {
           "id": "B",
-          "text": "Khi cần gửi tới tất cả queue đã bind"
+          "text": "fanout"
         },
         {
           "id": "C",
-          "text": "Khi routing key phải khớp chính xác khóa binding"
+          "text": "topic"
         },
         {
           "id": "D",
-          "text": "Khi routing key phải khớp mẫu có ký tự đại diện"
+          "text": "headers"
         }
       ],
       "correctChoiceId": "C",
-      "explanation": "Direct khớp chính xác. Topic hỗ trợ khớp theo mẫu.",
+      "explanation": "Topic exchange so khớp các phần phân cách bằng dấu chấm. Dấu * khớp đúng một phần, còn direct so khớp toàn bộ khóa.",
       "sourceRefs": [
         {
           "sourceId": "chuong-02",
@@ -1792,19 +1792,19 @@
       "choices": [
         {
           "id": "A",
-          "text": "Tạo callback nhận và tắt kết nối"
+          "text": "Tạo exchange, rồi bind queue vào exchange"
         },
         {
           "id": "B",
-          "text": "Khai báo queue và gửi thông điệp qua exchange"
+          "text": "Khai báo queue, rồi publish qua exchange"
         },
         {
           "id": "C",
-          "text": "Cài Python và khai báo chân GPIO"
+          "text": "Bind queue, rồi xác nhận một delivery"
         },
         {
           "id": "D",
-          "text": "Đọc header của consumer và hủy đăng ký"
+          "text": "Khai báo consumer, rồi đọc từ queue"
         }
       ],
       "correctChoiceId": "B",
@@ -1832,15 +1832,15 @@
         },
         {
           "id": "B",
-          "text": "Chỉ consumer có tên đăng nhập hello"
+          "text": "Mọi queue của cùng virtual host"
         },
         {
           "id": "C",
-          "text": "Mọi queue của broker"
+          "text": "Queue có consumer đăng nhập tên hello"
         },
         {
           "id": "D",
-          "text": "Topic MQTT hello"
+          "text": "Queue được khai báo gần nhất trên channel"
         }
       ],
       "correctChoiceId": "A",
@@ -1860,27 +1860,27 @@
       "topicId": "chuong-02-muc-04",
       "type": "single_choice",
       "difficulty": "thong-hieu",
-      "prompt": "DeliverCallback trong Recv.java có vai trò gì?",
+      "prompt": "Consumer nhận delivery có body được producer mã hóa UTF-8. DeliverCallback của ví dụ làm gì với body?",
       "choices": [
         {
           "id": "A",
-          "text": "Chặn producer gửi qua default exchange"
+          "text": "Mã hóa UTF-8 rồi publish lại vào queue"
         },
         {
           "id": "B",
-          "text": "Xử lý delivery, chẳng hạn giải mã body UTF-8 để in thông điệp"
+          "text": "Giải mã UTF-8 rồi in thông điệp"
         },
         {
           "id": "C",
-          "text": "Tạo một queue mới cho từng byte nhận được"
+          "text": "Dùng body làm tên queue để đăng ký"
         },
         {
           "id": "D",
-          "text": "Mã hóa request HTTP thành JSON"
+          "text": "Dùng body làm routing key cho exchange"
         }
       ],
       "correctChoiceId": "B",
-      "explanation": "Callback được gọi khi có bản tin chuyển tới consumer.",
+      "explanation": "Producer chuyển chuỗi thành byte UTF-8. Callback nhận delivery, giải mã body với UTF-8 rồi in nội dung.",
       "sourceRefs": [
         {
           "sourceId": "chuong-02",
@@ -1904,15 +1904,15 @@
         },
         {
           "id": "B",
-          "text": "Mã hóa TLS cho kết nối đã mở"
+          "text": "Xác nhận thủ công sau callback"
         },
         {
           "id": "C",
-          "text": "Kiểm tra chữ ký firmware"
+          "text": "Khai báo queue ở chế độ exclusive"
         },
         {
           "id": "D",
-          "text": "Tự động khóa tất cả queue"
+          "text": "Xóa queue khi consumer ngắt kết nối"
         }
       ],
       "correctChoiceId": "A",
@@ -1932,27 +1932,27 @@
       "topicId": "chuong-02-muc-04",
       "type": "single_choice",
       "difficulty": "nhan-biet",
-      "prompt": "Trong danh sách ví dụ lịch sử về IoT Cloud Platforms của bài giảng, nhóm nào xuất hiện đầy đủ?",
+      "prompt": "Trong danh sách nền tảng cloud của bài giảng, Azure IoT thuộc nhà cung cấp nào?",
       "choices": [
         {
           "id": "A",
-          "text": "AWS IoT, DHT11, ESP32, Azure IoT"
+          "text": "IBM"
         },
         {
           "id": "B",
-          "text": "Google Cloud IoT, TCP, AMQP, RPi.GPIO"
+          "text": "Google"
         },
         {
           "id": "C",
-          "text": "IBM BlueMix, NFC, RFID, RabbitMQ"
+          "text": "Amazon"
         },
         {
           "id": "D",
-          "text": "IBM BlueMix, AWS IoT, Google Cloud IoT, Azure IoT"
+          "text": "Microsoft"
         }
       ],
       "correctChoiceId": "D",
-      "explanation": "Slide liệt kê bốn nền tảng này. Google Cloud IoT Core đã ngừng cung cấp.",
+      "explanation": "Slide liệt kê Azure IoT cùng IBM BlueMix, Google Cloud IoT và AWS IoT.",
       "sourceRefs": [
         {
           "sourceId": "chuong-02",

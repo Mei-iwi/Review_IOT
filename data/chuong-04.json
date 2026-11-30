@@ -36,23 +36,23 @@
       "topicId": "chuong-04-muc-01",
       "type": "single_choice",
       "difficulty": "thong-hieu",
-      "prompt": "Vì sao một thiết bị ban đầu chỉ chạy trong mạng chuyên dụng có thể phải đánh giá lại bảo mật khi đưa lên mạng IP hoặc Internet?",
+      "prompt": "Một bộ điều khiển trước đây nằm trong mạng chuyên dụng, nay cho phép quản trị qua Internet. Khi đánh giá rủi ro, thông tin nào thay đổi trực tiếp nhất?",
       "choices": [
         {
           "id": "A",
-          "text": "Thiết bị tự chuyển sang chế độ ngoại tuyến ngay khi có IP"
+          "text": "Dung lượng bộ nhớ vật lý của bộ điều khiển"
         },
         {
           "id": "B",
-          "text": "Định danh thiết bị biến mất khi chuyển sang mạng IP"
+          "text": "Số cảm biến gắn sẵn trên bo mạch"
         },
         {
           "id": "C",
-          "text": "Mọi cập nhật firmware lập tức trở nên tự động và đồng nhất"
+          "text": "Ngưỡng kích hoạt của từng đầu đo"
         },
         {
           "id": "D",
-          "text": "Môi trường kết nối mở rộng và phát sinh thêm giao diện, đường truy cập và yêu cầu phòng vệ"
+          "text": "Các bên có thể tiếp cận dịch vụ quản trị"
         }
       ],
       "correctChoiceId": "D",
@@ -72,27 +72,27 @@
       "topicId": "chuong-04-muc-01",
       "type": "single_choice",
       "difficulty": "van-dung",
-      "prompt": "Nhiều thiết bị đời cũ vẫn đang vận hành và khó nâng firmware. Biện pháp quản lý nào phù hợp để giảm rủi ro?",
+      "prompt": "Thiết bị cũ còn phải vận hành nhưng chưa thể nâng firmware. Biện pháp nào giảm ngay khả năng truy cập ngoài nhu cầu vận hành?",
       "choices": [
         {
           "id": "A",
-          "text": "Tăng số cổng mở để thuận tiện quản trị mọi nơi"
+          "text": "Tăng số bản sao lưu của dashboard"
         },
         {
           "id": "B",
-          "text": "Coi mọi thiết bị đang chạy là đã an toàn"
+          "text": "Rút ngắn chu kỳ hiệu chuẩn đầu đo"
         },
         {
           "id": "C",
-          "text": "Bỏ kiểm kê và chỉ đổi giao diện dashboard"
+          "text": "Tăng dung lượng lưu nhật ký cục bộ"
         },
         {
           "id": "D",
-          "text": "Kiểm kê phiên bản, hạn chế đường kết nối và quản lý cập nhật hoặc thay thế theo vòng đời"
+          "text": "Giới hạn đường mạng tới thiết bị"
         }
       ],
       "correctChoiceId": "D",
-      "explanation": "Kiểm kê xác định thiết bị nào cần bảo vệ, cập nhật hoặc thay thế.",
+      "explanation": "Giới hạn kết nối đến những luồng thật sự cần giúp giảm mức phơi bày ngay. Kiểm kê phiên bản hỗ trợ kế hoạch cập nhật hoặc thay thế.",
       "sourceRefs": [
         {
           "sourceId": "chuong-04",
@@ -108,27 +108,27 @@
       "topicId": "chuong-04-muc-01",
       "type": "single_choice",
       "difficulty": "nhan-biet",
-      "prompt": "Ba nhóm nguy cơ tổng quát trong slide là gì?",
+      "prompt": "Hệ thống ghi nhận bốn sự cố độc lập. Sự cố nào thuộc nhóm Capture trong phân loại của bài giảng?",
       "choices": [
         {
           "id": "A",
-          "text": "Capture, Disrupt, Manipulate"
+          "text": "Bản ghi bị đọc bởi một bên không có quyền"
         },
         {
           "id": "B",
-          "text": "Confidentiality, Availability, Integrity"
+          "text": "Giá trị đo bị sửa trước khi vào kho lưu"
         },
         {
           "id": "C",
-          "text": "Connect, Publish, Subscribe"
+          "text": "Dịch vụ cảnh báo bị gián đoạn trong ca"
         },
         {
           "id": "D",
-          "text": "Sensing, Network, Middleware"
+          "text": "Lệnh điều khiển bị đổi trên đường truyền"
         }
       ],
       "correctChoiceId": "A",
-      "explanation": "Ba nhóm phân biệt thu giữ thông tin, gián đoạn và thao túng.",
+      "explanation": "Capture liên quan đến thu lấy thông tin trái phép. Sửa nội dung thuộc Manipulate, gián đoạn thuộc Disrupt.",
       "sourceRefs": [
         {
           "sourceId": "chuong-04",
@@ -180,27 +180,27 @@
       "topicId": "chuong-04-muc-01",
       "type": "single_choice",
       "difficulty": "nhan-biet",
-      "prompt": "Tập yêu cầu bảo mật nào được slide liệt kê?",
+      "prompt": "Dữ liệu cần giữ kín, sẵn sàng, toàn vẹn và có thể kiểm tra nguồn gửi. Thuật ngữ nào tương ứng riêng với yêu cầu cuối?",
       "choices": [
         {
           "id": "A",
-          "text": "Availability, Authentication, Compression, Redundancy"
+          "text": "Availability"
         },
         {
           "id": "B",
-          "text": "Confidentiality, Availability, Integrity, Authenticity"
+          "text": "Authenticity"
         },
         {
           "id": "C",
-          "text": "Integrity, Interoperability, Encoding, Logging"
+          "text": "Integrity"
         },
         {
           "id": "D",
-          "text": "Confidentiality, Convenience, Scalability, Latency"
+          "text": "Confidentiality"
         }
       ],
       "correctChoiceId": "B",
-      "explanation": "Bốn yêu cầu lần lượt là bí mật, sẵn sàng, toàn vẹn và xác thực nguồn hoặc danh tính.",
+      "explanation": "Authenticity liên quan đến việc xác minh thực thể hoặc nguồn dữ liệu có đúng như khai báo.",
       "sourceRefs": [
         {
           "sourceId": "chuong-04",
@@ -328,7 +328,7 @@
       "choices": [
         {
           "id": "A",
-          "text": "Cảm biến trong thiết bị"
+          "text": "Configuration App"
         },
         {
           "id": "B",
@@ -336,11 +336,11 @@
         },
         {
           "id": "C",
-          "text": "Configuration App"
+          "text": "Ứng dụng điều khiển trên điện thoại"
         },
         {
           "id": "D",
-          "text": "Cổng nguồn của thiết bị"
+          "text": "Thiết bị chấp hành tại hiện trường"
         }
       ],
       "correctChoiceId": "B",
@@ -370,23 +370,23 @@
       "topicId": "chuong-04-muc-02",
       "type": "single_choice",
       "difficulty": "thong-hieu",
-      "prompt": "Trong hạ tầng minh họa, ứng dụng cấu hình phục vụ việc nào?",
+      "prompt": "Trong sơ đồ hạ tầng, kỹ thuật viên muốn đổi tham số vận hành của một thiết bị. Thành phần nào đảm nhận tác vụ này?",
       "choices": [
         {
           "id": "A",
-          "text": "Thiết lập thông số hoặc cập nhật firmware cho thiết bị theo quyền quản trị"
+          "text": "Configuration App"
         },
         {
           "id": "B",
-          "text": "Thay toàn bộ vai trò của cảm biến"
+          "text": "Control Server ở vai trò chuyển lệnh"
         },
         {
           "id": "C",
-          "text": "Tự tắt dịch vụ điều khiển khi người dùng rời mạng"
+          "text": "Ứng dụng đọc số liệu lịch sử"
         },
         {
           "id": "D",
-          "text": "Giữ dữ liệu cảm biến thay cho mọi máy chủ"
+          "text": "Dịch vụ lưu nhật ký cảm biến"
         }
       ],
       "correctChoiceId": "A",
@@ -410,19 +410,19 @@
       "choices": [
         {
           "id": "A",
-          "text": "Chỉ thu thập thêm dữ liệu vị trí"
+          "text": "Xác minh chữ ký gói firmware lúc cài"
         },
         {
           "id": "B",
-          "text": "Xác thực danh tính máy chủ trong kết nối"
+          "text": "Xác minh danh tính máy chủ khi kết nối"
         },
         {
           "id": "C",
-          "text": "Chỉ mã hóa dữ liệu lưu trên dashboard"
+          "text": "Xác minh quyền xem lịch sử trên dashboard"
         },
         {
           "id": "D",
-          "text": "Chỉ tăng kích thước bản tin"
+          "text": "Xác minh mã thiết bị khi nhập kho"
         }
       ],
       "correctChoiceId": "B",
@@ -442,27 +442,27 @@
       "topicId": "chuong-04-muc-02",
       "type": "single_choice",
       "difficulty": "thong-hieu",
-      "prompt": "Điểm khác nhau giữa rủi ro cổng mạng mở ở thiết bị và cổng mở ở máy chủ điều khiển là gì?",
+      "prompt": "Đợt kiểm kê phát hiện dịch vụ thừa trên chính bộ điều khiển hiện trường. Dịch vụ vẫn nghe khi đã tắt ứng dụng cloud. Đội nào cần sửa cấu hình tại nguồn?",
       "choices": [
         {
           "id": "A",
-          "text": "Dịch vụ bị phơi bày thuộc hai thành phần khác nhau của hạ tầng"
+          "text": "Đội quản trị thiết bị hiện trường"
         },
         {
           "id": "B",
-          "text": "Cổng thiết bị luôn là cổng vật lý USB, cổng máy chủ luôn là HDMI"
+          "text": "Đội quản trị cổng web của cloud"
         },
         {
           "id": "C",
-          "text": "Hai trường hợp lần lượt thuộc quyền riêng tư và đo nhiệt độ"
+          "text": "Đội phát triển ứng dụng di động"
         },
         {
           "id": "D",
-          "text": "Chỉ cổng thiết bị có liên quan đến kết nối IP"
+          "text": "Đội quản trị kho dữ liệu lịch sử"
         }
       ],
       "correctChoiceId": "A",
-      "explanation": "Rà soát dịch vụ trên cả thiết bị lẫn máy chủ.",
+      "explanation": "Cần xử lý tại thành phần đang chạy dịch vụ. Tắt một ứng dụng khác không đóng cổng ở thiết bị.",
       "sourceRefs": [
         {
           "sourceId": "chuong-04",
@@ -482,23 +482,23 @@
       "choices": [
         {
           "id": "A",
-          "text": "Chỉ đổi tên topic giữ nguyên đường truy cập"
+          "text": "Đổi tên hiển thị của dịch vụ"
         },
         {
           "id": "B",
-          "text": "Mở thêm dịch vụ để phân tán kết nối"
+          "text": "Tăng thời hạn lưu log truy cập"
         },
         {
           "id": "C",
-          "text": "Tắt dịch vụ nếu không cần, giới hạn đường truy cập tới dịch vụ còn sử dụng"
+          "text": "Tắt dịch vụ quản trị dư thừa"
         },
         {
           "id": "D",
-          "text": "Bật truy cập công cộng trước để dễ kiểm tra"
+          "text": "Rút ngắn thời gian sao lưu cấu hình"
         }
       ],
       "correctChoiceId": "C",
-      "explanation": "Giảm cổng và dịch vụ thừa giúp thu hẹp bề mặt rủi ro.",
+      "explanation": "Tắt dịch vụ thừa loại bỏ một điểm truy cập.",
       "sourceRefs": [
         {
           "sourceId": "chuong-04",
@@ -520,27 +520,27 @@
       "topicId": "chuong-04-muc-02",
       "type": "single_choice",
       "difficulty": "van-dung",
-      "prompt": "Nhóm vận hành xác nhận một thông tin xác thực đã bị lộ. Tổ hợp xử lý nào trực tiếp hạn chế việc dùng tiếp thông tin đó?",
+      "prompt": "Khóa truy cập của một thiết bị đã bị lộ. Thao tác nào khiến máy chủ ngừng chấp nhận yêu cầu mới dùng chính khóa này?",
       "choices": [
         {
           "id": "A",
-          "text": "Tăng băng thông và giữ nguyên tài khoản"
+          "text": "Đổi tên thiết bị trên dashboard"
         },
         {
           "id": "B",
-          "text": "Ẩn biểu tượng đăng nhập trên dashboard"
+          "text": "Mã hóa lại tệp sao lưu chứa khóa"
         },
         {
           "id": "C",
-          "text": "Chỉ đổi múi giờ hiển thị nhật ký"
+          "text": "Giảm thời gian lưu nhật ký kết nối"
         },
         {
           "id": "D",
-          "text": "Thu hồi hoặc đổi thông tin đã lộ, vô hiệu phiên liên quan và kiểm tra nhật ký"
+          "text": "Thu hồi khóa trên máy chủ"
         }
       ],
       "correctChoiceId": "D",
-      "explanation": "Việc thu hồi chặn tiếp tục sử dụng thông tin cũ và nhật ký hỗ trợ điều tra phạm vi sự cố.",
+      "explanation": "Sau khi thu hồi, khóa cũ không còn hợp lệ.",
       "sourceRefs": [
         {
           "sourceId": "chuong-04",
@@ -560,19 +560,19 @@
       "choices": [
         {
           "id": "A",
-          "text": "Ký bản cập nhật và xác minh chữ ký trước khi cài"
+          "text": "Xác minh chữ ký firmware từ khóa tin cậy"
         },
         {
           "id": "B",
-          "text": "Chỉ đặt mật khẩu cho dashboard"
+          "text": "Đối chiếu dung lượng với bản phát hành trước"
         },
         {
           "id": "C",
-          "text": "Chỉ đổi tên tệp mỗi lần phát hành"
+          "text": "So sánh tên tệp với tên trên lịch cập nhật"
         },
         {
           "id": "D",
-          "text": "Chỉ chuyển firmware đi bằng tệp nén"
+          "text": "Kiểm tra còn đủ bộ nhớ trước khi ghi gói"
         }
       ],
       "correctChoiceId": "A",
@@ -602,19 +602,19 @@
       "choices": [
         {
           "id": "A",
-          "text": "Chỉ đổi đuôi tệp lưu trữ"
+          "text": "Mã hóa bản sao lưu sau khi nhận"
         },
         {
           "id": "B",
-          "text": "Dùng TLS được cấu hình đúng và xác minh đối tác kết nối"
+          "text": "Dùng TLS và xác minh đối tác"
         },
         {
           "id": "C",
-          "text": "Chỉ thêm logo lên dashboard"
+          "text": "Hạn chế người được đọc bản lưu"
         },
         {
           "id": "D",
-          "text": "Đổi tên VLAN nhưng vẫn gửi dữ liệu rõ"
+          "text": "Kiểm tra kích thước bản tin nhận được"
         }
       ],
       "correctChoiceId": "B",
@@ -676,27 +676,27 @@
       "topicId": "chuong-04-muc-03",
       "type": "single_choice",
       "difficulty": "thong-hieu",
-      "prompt": "Nhóm vận hành phát hiện trang quản trị dùng tài khoản mặc định và thiếu giới hạn đăng nhập sai. Kiểm soát nào phù hợp với slide I1?",
+      "prompt": "Web quản trị đã đổi mật khẩu mặc định nhưng một tài khoản vẫn bị thử sai liên tiếp. Biện pháp nào nhắm trực tiếp vào tình huống này?",
       "choices": [
         {
           "id": "A",
-          "text": "Chỉ đổi màu nút đăng nhập và giữ nguyên chính sách"
+          "text": "Rút ngắn thời gian lưu telemetry"
         },
         {
           "id": "B",
-          "text": "Tăng số lần thử và giữ chung mật khẩu mặc định"
+          "text": "Đổi thời hạn lưu bản sao cấu hình"
         },
         {
           "id": "C",
-          "text": "Chỉ bật thêm cổng USB và đóng nhật ký"
+          "text": "Rút ngắn phiên đã đăng nhập thành công"
         },
         {
           "id": "D",
-          "text": "Cho đổi thông tin mặc định, giới hạn đăng nhập sai và đánh giá bảo mật ứng dụng web"
+          "text": "Giới hạn tần suất thử đăng nhập"
         }
       ],
       "correctChoiceId": "D",
-      "explanation": "Slide nêu đổi thông tin mặc định, account lockout và đánh giá web. XSS, CSRF và SQL injection là ví dụ lỗi web cần nhận biết.",
+      "explanation": "Giới hạn lượt thử hoặc khóa tạm thời làm giảm số lần đoán trên một tài khoản. Slide I1 cũng đề cập đổi thông tin mặc định và đánh giá giao diện web.",
       "sourceRefs": [
         {
           "sourceId": "chuong-04",
@@ -712,27 +712,27 @@
       "topicId": "chuong-04-muc-03",
       "type": "single_choice",
       "difficulty": "thong-hieu",
-      "prompt": "Trong I2, xác thực và phân quyền giải quyết hai câu hỏi nào?",
+      "prompt": "Thiết bị đăng nhập hợp lệ nhưng chỉ có quyền gửi dữ liệu. Khi thiết bị yêu cầu xóa lịch sử, kiểm tra nào phải từ chối thao tác?",
       "choices": [
         {
           "id": "A",
-          "text": "Bản tin dài bao nhiêu và dùng QoS nào"
+          "text": "Kiểm tra chứng thư của máy chủ"
         },
         {
           "id": "B",
-          "text": "Thiết bị dùng tần số nào và còn bao nhiêu pin"
+          "text": "Kiểm tra tính toàn vẹn đường truyền"
         },
         {
           "id": "C",
-          "text": "Ai đang truy cập và người hoặc thiết bị đó được phép làm gì"
+          "text": "Phân quyền cho hành động xóa"
         },
         {
           "id": "D",
-          "text": "Bản ghi nằm ở bảng nào và hiển thị màu gì"
+          "text": "Đối chiếu định dạng bản tin JSON"
         }
       ],
       "correctChoiceId": "C",
-      "explanation": "Authentication xác minh danh tính. Authorization giới hạn hành động theo quyền.",
+      "explanation": "Xác thực nhận diện bên truy cập. Phân quyền quyết định hành động mà danh tính này được phép thực hiện.",
       "sourceRefs": [
         {
           "sourceId": "chuong-04",
@@ -790,23 +790,23 @@
       "topicId": "chuong-04-muc-03",
       "type": "single_choice",
       "difficulty": "thong-hieu",
-      "prompt": "I3 tập trung vào thành phần nào và kiểm soát điển hình nào?",
+      "prompt": "Thiết bị có dịch vụ không sử dụng vẫn lắng nghe trên mạng. Theo danh mục trong slide, hạng mục nào cần rà soát?",
       "choices": [
         {
           "id": "A",
-          "text": "Dịch vụ mạng. Giảm cổng không cần và rà soát dịch vụ được phép"
+          "text": "I3. Dịch vụ mạng"
         },
         {
           "id": "B",
-          "text": "CSS. Đổi mọi màu của dashboard"
+          "text": "I2. Xác thực và phân quyền"
         },
         {
           "id": "C",
-          "text": "Dữ liệu cá nhân. Tăng thu thập mọi trường thông tin"
+          "text": "I8. Khả năng cấu hình bảo mật"
         },
         {
           "id": "D",
-          "text": "GPIO. Tăng số chân đầu ra mặc định"
+          "text": "I9. Phần mềm và firmware"
         }
       ],
       "correctChoiceId": "A",
@@ -832,23 +832,23 @@
       "topicId": "chuong-04-muc-03",
       "type": "single_choice",
       "difficulty": "thong-hieu",
-      "prompt": "Slide I3 khuyến nghị gì đối với việc công bố cổng mạng thông qua UPnP?",
+      "prompt": "Sau khi lắp thiết bị, router xuất hiện ánh xạ cổng do UPnP tạo dù vận hành nội bộ không cần truy cập từ ngoài. Nên điều chỉnh gì?",
       "choices": [
         {
           "id": "A",
-          "text": "Bật UPnP để công bố tất cả dịch vụ"
+          "text": "Đổi tên hiển thị của cổng trên router"
         },
         {
           "id": "B",
-          "text": "Dùng UPnP để ẩn dữ liệu cá nhân trong cơ sở dữ liệu"
+          "text": "Tăng thời gian hiệu lực của ánh xạ"
         },
         {
           "id": "C",
-          "text": "Tránh tự động lộ cổng bằng UPnP khi không cần"
+          "text": "Tắt cơ chế tự mở cổng cho dịch vụ này"
         },
         {
           "id": "D",
-          "text": "Dùng UPnP như cơ chế xác minh chữ ký firmware"
+          "text": "Cố định cổng ngoài ở một số khác"
         }
       ],
       "correctChoiceId": "C",
@@ -910,27 +910,27 @@
       "topicId": "chuong-04-muc-03",
       "type": "single_choice",
       "difficulty": "van-dung",
-      "prompt": "Hệ thống có thiết bị, web và ứng dụng di động. Đối với dữ liệu nhạy cảm truyền qua mạng, cách xử lý nào phù hợp thông điệp của slide I4?",
+      "prompt": "Thiết bị gửi số đo đến cloud qua TLS, nhưng ứng dụng di động tải số đo nhạy cảm từ cloud qua HTTP thuần. Chặng nào còn cần bảo vệ dữ liệu khi truyền?",
       "choices": [
         {
           "id": "A",
-          "text": "Bảo vệ kết nối giữa các thành phần, duy trì cấu hình TLS và dùng cơ chế mã hóa chuẩn"
+          "text": "Cloud tới ứng dụng di động"
         },
         {
           "id": "B",
-          "text": "Dùng thuật toán riêng không thẩm định cho từng thiết bị"
+          "text": "Thiết bị tới đầu vào TLS của cloud"
         },
         {
           "id": "C",
-          "text": "Chỉ mã hóa ở một màn hình quản trị, giữ các chặng khác ở dạng rõ"
+          "text": "Cơ sở dữ liệu tới bản sao lưu trên đĩa"
         },
         {
           "id": "D",
-          "text": "Bỏ xác minh bên nhận vì thiết bị nằm trong cùng tổ chức"
+          "text": "Bộ nhớ ứng dụng tới màn hình điện thoại"
         }
       ],
       "correctChoiceId": "A",
-      "explanation": "Bảo vệ đường truyền cần bao phủ các chặng nhạy cảm chứ không chỉ một giao diện.",
+      "explanation": "TLS cần bảo vệ cả chặng cloud đến điện thoại.",
       "sourceRefs": [
         {
           "sourceId": "chuong-04",
@@ -950,19 +950,19 @@
       "choices": [
         {
           "id": "A",
-          "text": "Đưa dữ liệu cá nhân toàn bộ lên dashboard dùng chung"
+          "text": "Ghi tên cư dân rồi hạn chế quyền xem tên"
         },
         {
           "id": "B",
-          "text": "Thu tối thiểu dữ liệu cần dùng và ẩn danh khi có thể"
+          "text": "Ghi nhiệt độ theo phòng, bỏ định danh cư dân"
         },
         {
           "id": "C",
-          "text": "Bắt buộc gửi cả dữ liệu vị trí cá nhân ngoài mục đích đã định"
+          "text": "Ghi vị trí từng người rồi mã hóa bản lưu"
         },
         {
           "id": "D",
-          "text": "Thu mọi thông tin nhận dạng rồi giữ vô thời hạn"
+          "text": "Ghi số điện thoại rồi rút ngắn thời hạn lưu"
         }
       ],
       "correctChoiceId": "B",
@@ -1034,27 +1034,27 @@
       "topicId": "chuong-04-muc-03",
       "type": "single_choice",
       "difficulty": "van-dung",
-      "prompt": "Điểm cần rà soát nằm ở API và giao diện dịch vụ cloud quản lý thiết bị. Nhóm nào và biện pháp nào khớp slide?",
+      "prompt": "Cần xác định phạm vi rà soát theo I6 trong danh mục của bài giảng. Đối tượng nào thuộc phạm vi này?",
       "choices": [
         {
           "id": "A",
-          "text": "I7. Chỉ đổi giao diện của ứng dụng trên điện thoại"
+          "text": "Ứng dụng di động cài trên điện thoại"
         },
         {
           "id": "B",
-          "text": "I10. Chỉ bịt cổng vật lý trên thiết bị"
+          "text": "Cổng bảo trì vật lý trên vỏ thiết bị"
         },
         {
           "id": "C",
-          "text": "I4. Chỉ nén các bản tin gửi lên cloud"
+          "text": "Bộ nạp firmware của vi điều khiển"
         },
         {
           "id": "D",
-          "text": "I6. Đánh giá bảo mật giao diện cloud, dùng mật khẩu mạnh và xác thực hai yếu tố khi phù hợp"
+          "text": "API quản lý thiết bị trên cloud"
         }
       ],
       "correctChoiceId": "D",
-      "explanation": "I6 tập trung vào API và giao diện cloud.",
+      "explanation": "I6 bao gồm API và giao diện quản trị cloud.",
       "sourceRefs": [
         {
           "sourceId": "chuong-04",
@@ -1118,27 +1118,27 @@
       "topicId": "chuong-04-muc-03",
       "type": "single_choice",
       "difficulty": "thong-hieu",
-      "prompt": "Cách phân biệt I6 và I7 trong danh mục bài giảng là gì?",
+      "prompt": "Hệ thống có API quản lý trên cloud và ứng dụng trên điện thoại. Trong danh mục ở slide, hai giao diện này lần lượt thuộc nhóm nào?",
       "choices": [
         {
           "id": "A",
-          "text": "I6 xét cổng vật lý. I7 xét giao thức vô tuyến"
+          "text": "I7 rồi I6"
         },
         {
           "id": "B",
-          "text": "I6 và I7 lần lượt chỉ thiếu mã hóa và thu thập quá mức"
+          "text": "I6 rồi I8"
         },
         {
           "id": "C",
-          "text": "I6 xét bộ nguồn. I7 xét dung lượng pin"
+          "text": "I8 rồi I7"
         },
         {
           "id": "D",
-          "text": "I6 xét API hoặc giao diện cloud. I7 xét giao diện ứng dụng di động"
+          "text": "I6 rồi I7"
         }
       ],
       "correctChoiceId": "D",
-      "explanation": "I6 xét cloud. I7 xét ứng dụng di động.",
+      "explanation": "I6 xét cloud, I7 xét ứng dụng di động.",
       "sourceRefs": [
         {
           "sourceId": "chuong-04",
@@ -1158,23 +1158,23 @@
       "choices": [
         {
           "id": "A",
-          "text": "Thay màu biểu tượng nhưng giữ nguyên tùy chọn"
+          "text": "Cho phép đổi chu kỳ lấy mẫu mặc định"
         },
         {
           "id": "B",
-          "text": "Cung cấp cấu hình nhật ký bảo mật và khả năng báo sự kiện liên quan"
+          "text": "Cho phép cấu hình ghi nhận sự kiện bảo mật"
         },
         {
           "id": "C",
-          "text": "Tăng kích thước tệp firmware mà không thay cấu hình"
+          "text": "Cho phép đặt giới hạn dung lượng telemetry"
         },
         {
           "id": "D",
-          "text": "Dùng thêm cảm biến ánh sáng cho dashboard"
+          "text": "Cho phép đổi địa chỉ máy chủ nhận số đo"
         }
       ],
       "correctChoiceId": "B",
-      "explanation": "I8 xét khả năng cấu hình mật khẩu, mã hóa, nhật ký và cảnh báo.",
+      "explanation": "I8 bao gồm cấu hình nhật ký và cảnh báo.",
       "sourceRefs": [
         {
           "sourceId": "chuong-04",
@@ -1242,27 +1242,27 @@
       "topicId": "chuong-04-muc-03",
       "type": "single_choice",
       "difficulty": "van-dung",
-      "prompt": "Cách tổ chức cập nhật nào giải quyết trực tiếp các vấn đề trong slide I9?",
+      "prompt": "Đội phát triển ký gói firmware. Trong hệ thống phát hành, tài sản nào cần kiểm soát quyền sử dụng chặt nhất để ngăn phát hành gói giả có chữ ký hợp lệ?",
       "choices": [
         {
           "id": "A",
-          "text": "Tắt xác minh chữ ký khi cập nhật từ xa"
+          "text": "Khóa công khai đã nạp trên thiết bị"
         },
         {
           "id": "B",
-          "text": "Tải mọi gói từ nguồn bất kỳ rồi chỉ so tên tệp"
+          "text": "Số phiên bản hiển thị trong ứng dụng"
         },
         {
           "id": "C",
-          "text": "Chỉ tăng dung lượng bộ nhớ mà giữ gói không ký"
+          "text": "Bản thông báo lịch cập nhật cho người dùng"
         },
         {
           "id": "D",
-          "text": "Bảo vệ máy chủ cập nhật, mã hóa kênh truyền khi phù hợp, ký gói và xác minh trước khi cài"
+          "text": "Khóa riêng dùng ký firmware"
         }
       ],
       "correctChoiceId": "D",
-      "explanation": "I9 nêu rủi ro từ máy chủ cập nhật yếu, truyền thiếu bảo vệ và gói không được ký.",
+      "explanation": "Khóa riêng cho phép tạo chữ ký của bên phát hành. Thiết bị dùng khóa công khai tin cậy để kiểm tra.",
       "sourceRefs": [
         {
           "sourceId": "chuong-04",
@@ -1278,23 +1278,23 @@
       "topicId": "chuong-04-muc-03",
       "type": "single_choice",
       "difficulty": "van-dung",
-      "prompt": "Một thiết bị nhận gói cập nhật qua TLS nhưng chưa có bước kiểm tra chữ ký của gói. Kiểm soát nào bổ sung để xác minh nguồn của chính gói trước khi cài?",
+      "prompt": "Gói firmware được tải qua TLS rồi lưu vào bộ nhớ trước khi cài. Phép kiểm tra nào xác minh nguồn phát hành và tính toàn vẹn của chính gói đã lưu?",
       "choices": [
         {
           "id": "A",
-          "text": "Thu thêm dữ liệu vị trí để đi kèm gói cập nhật"
+          "text": "Đọc lại phiên bản TLS của lần tải gói"
         },
         {
           "id": "B",
-          "text": "Chuyển trình hiển thị từ web sang ứng dụng di động"
+          "text": "So sánh số byte với dung lượng dự kiến"
         },
         {
           "id": "C",
-          "text": "Đặt lại tên gói và thay màu biểu tượng cập nhật"
+          "text": "Kiểm tra chứng thư của cổng quản trị web"
         },
         {
           "id": "D",
-          "text": "Xác minh chữ ký số của gói firmware bằng khóa công khai tin cậy"
+          "text": "Xác minh chữ ký bằng khóa công khai tin cậy"
         }
       ],
       "correctChoiceId": "D",
@@ -1366,23 +1366,23 @@
       "choices": [
         {
           "id": "A",
-          "text": "Chỉ mã hóa dữ liệu khi truyền qua HTTP"
+          "text": "Đổi mật khẩu ứng dụng điều khiển từ xa"
         },
         {
           "id": "B",
-          "text": "Giảm cổng ngoài không cần, bảo vệ hệ điều hành và giới hạn quyền quản trị"
+          "text": "Khóa hoặc loại bỏ cổng vật lý thừa"
         },
         {
           "id": "C",
-          "text": "Mở thêm cổng để dễ hỗ trợ tại chỗ"
+          "text": "Rút ngắn thời hạn phiên đăng nhập cloud"
         },
         {
           "id": "D",
-          "text": "Chỉ đổi mật khẩu Wi-Fi trên điện thoại"
+          "text": "Siết quyền đọc kho lưu dữ liệu cảm biến"
         }
       ],
       "correctChoiceId": "B",
-      "explanation": "I10 tập trung bảo vệ thiết bị trước truy cập trực tiếp qua cổng hoặc bộ nhớ tháo rời.",
+      "explanation": "I10 bao gồm bảo vệ cổng và bộ nhớ tháo rời.",
       "sourceRefs": [
         {
           "sourceId": "chuong-04",
